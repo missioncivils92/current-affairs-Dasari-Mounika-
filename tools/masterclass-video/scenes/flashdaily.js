@@ -16,7 +16,7 @@
   function header(ctx, c, side) {
     kt(ctx, 'FLASH CARD ' + c.n + '/' + N, 100, 228, { font: F.ui(34, 900), color: '#FFFFFF' });
     kt(ctx, c.t, W - 100, 228, { font: F.ui(40, 900), color: '#FFFFFF', align: 'right', maxW: 620 });
-    exChip(ctx, side, W / 2 - (side.length * 13), 290, side === 'QUESTIONS' ? '#FFD60A' : '#06D6A0', '#1B0B45', 34, 1);
+    if (side) exChip(ctx, side, W / 2 - (side.length * 13), 290, side === 'QUESTIONS' ? '#FFD60A' : '#06D6A0', '#1B0B45', 34, 1);
   }
   function front(c) {
     return (ctx, s) => {
@@ -44,5 +44,24 @@
       kt(ctx, c.trap, 140, H - 130 - h + 80, { font: F.ui(31, 800), color: '#1F2937', maxW: W - 300, lh: 46 });
     };
   }
-  FC.forEach((c, i) => { SCENES['S' + (101 + 2 * i)] = front(c); SCENES['S' + (102 + 2 * i)] = back(c); });
+  // FACT mode (owner, 28 Nov 2026: "direct data content is ok, no questions needed"): ONE card per topic,
+  // picture on top, key facts as ticks, the Prelims Trap at the bottom. Rows S101.. = one per topic.
+  function fact(c) {
+    return (ctx, s) => {
+      cardBg(ctx, c.col); header(ctx, c, null);
+      let y = c.pic ? 600 : 350;
+      if (c.pic) { const b = [170, 310, 740, 220]; ctx.save(); ctx.fillStyle = '#FFF'; ctx.shadowColor = 'rgba(0,0,0,0.25)'; ctx.shadowBlur = 16; ctx.fillRect(b[0] - 10, b[1] - 10, b[2] + 20, b[3] + 20); ctx.shadowBlur = 0;
+        ctx.beginPath(); ctx.rect(b[0], b[1], b[2], b[3]); ctx.clip(); const st = { ...s, t: s.d };
+        if (c.pic[0] === 'sat') satView(ctx, st, b, c.pic[1], c.pic[2], c.pic[3], {});
+        else exMap(ctx, st, b, PAL.world, { bounds: c.pic[1], focus: c.pic[2], highlight: c.pic[3], credit: 'Survey of India outline' });
+        ctx.restore(); }
+      c.facts.forEach(t => { ctx.beginPath(); ctx.arc(128, y - 9, 9, 0, 7); ctx.fillStyle = c.col; ctx.fill();
+        y += kt(ctx, t, 160, y, { font: F.ui(c.pic ? 29 : 34, 800), color: NV, maxW: 790, lh: c.pic ? 38 : 46 }) + (c.pic ? 20 : 40); });
+      const h = 150; rr(ctx, 110, H - 130 - h - 20, W - 220, h, 22); ctx.fillStyle = '#FFE3EE'; ctx.fill();
+      kt(ctx, '⚠ Prelims Trap', 140, H - 130 - h + 6, { font: F.ui(34, 800), color: '#B91C1C' });
+      kt(ctx, c.trap, 140, H - 130 - h + 52, { font: F.ui(29, 800), color: '#1F2937', maxW: W - 300, lh: 40 });
+    };
+  }
+  if (DAILY.mode === 'facts') FC.forEach((c, i) => { SCENES['S' + (101 + i)] = fact(c); });
+  else FC.forEach((c, i) => { SCENES['S' + (101 + 2 * i)] = front(c); SCENES['S' + (102 + 2 * i)] = back(c); });
 })();
