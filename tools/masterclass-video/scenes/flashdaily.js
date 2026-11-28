@@ -11,7 +11,7 @@
     ctx.strokeStyle = 'rgba(70,130,200,0.18)'; ctx.lineWidth = 2; for (let y = 330; y < H - 110; y += 54) { ctx.beginPath(); ctx.moveTo(60, y); ctx.lineTo(W - 60, y); ctx.stroke(); }
     ctx.strokeStyle = 'rgba(220,60,60,0.35)'; ctx.beginPath(); ctx.moveTo(140, 270); ctx.lineTo(140, H - 110); ctx.stroke(); ctx.restore();
     kt(ctx, '@decodeupscwithmounika', W / 2, 90, { font: F.ui(34, 900), color: '#FFD60A', align: 'center' });
-    kt(ctx, 'Decode UPSC with Mounika · Daily flash cards · ' + DAILY.date, W / 2, H - 50, { font: F.ui(26, 800), color: 'rgba(255,255,255,0.8)', align: 'center' });
+    kt(ctx, 'Decode UPSC with Mounika · ' + (DAILY.label || 'Daily flash cards') + ' · ' + DAILY.date, W / 2, H - 50, { font: F.ui(26, 800), color: 'rgba(255,255,255,0.8)', align: 'center' });
   }
   function header(ctx, c, side) {
     kt(ctx, 'FLASH CARD ' + c.n + '/' + N, 100, 228, { font: F.ui(34, 900), color: '#FFFFFF' });

@@ -14,3 +14,5 @@ node render.js <assets> scenes/daily/tl-6cards.json scenes/weekly48.js,scenes/pe
 | Date | Topics |
 |---|---|
 | 28 Nov 2026 | Constitution (132nd Amendment) Bill / delimitation · RBI daily CRR back to 90% · Vindhyagiri completes Project 17A |
+
+| Nov 4th week (weekly) | 12 W48 topics as fact cards: `scenes/daily/w48-facts.js` with `label: 'Weekly flash cards'`, rendered on `wk48/tl_flash.json`; images in `weeks/2026-W48/flash-cards-facts/` |
