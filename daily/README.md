@@ -21,3 +21,8 @@ node render.js <assets> scenes/daily/tl-6cards.json scenes/weekly48.js,scenes/pe
 1. RAPP-8, Rawatbhata: first criticality 30 Nov (DAE/NPCIL, as reported)
 2. Great Nicobar township: ₹14,700 crore Cabinet approval (reported 3 Dec; PIB text not yet found)
 3. Urban Challenge Fund: ₹6,100 crore cleared by the 6th National Apex Committee, 2 Dec (DD India)
+
+## 5 Dec 2026 (`2026-12-05/`, news of 4 Dec)
+1. RBI repo raised to 6% on 4 Dec (as reported; MPC vote split not stated because reports differ)
+2. Panchayat Advancement Index 3.0, MoPR workshop 3–4 Dec
+3. UN 2026 Water Conference, Abu Dhabi, 8–10 Dec (preview)
