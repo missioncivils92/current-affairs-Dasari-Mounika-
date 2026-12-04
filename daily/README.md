@@ -16,3 +16,8 @@ node render.js <assets> scenes/daily/tl-6cards.json scenes/weekly48.js,scenes/pe
 | 28 Nov 2026 | Constitution (132nd Amendment) Bill / delimitation · RBI daily CRR back to 90% · Vindhyagiri completes Project 17A |
 
 | Nov 4th week (weekly) | 12 W48 topics as fact cards: `scenes/daily/w48-facts.js` with `label: 'Weekly flash cards'`, rendered on `wk48/tl_flash.json`; images in `weeks/2026-W48/flash-cards-facts/` |
+
+## 4 Dec 2026 (`2026-12-04/`)
+1. RAPP-8, Rawatbhata: first criticality 30 Nov (DAE/NPCIL, as reported)
+2. Great Nicobar township: ₹14,700 crore Cabinet approval (reported 3 Dec; PIB text not yet found)
+3. Urban Challenge Fund: ₹6,100 crore cleared by the 6th National Apex Committee, 2 Dec (DD India)
