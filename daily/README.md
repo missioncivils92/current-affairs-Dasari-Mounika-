@@ -26,3 +26,6 @@ node render.js <assets> scenes/daily/tl-6cards.json scenes/weekly48.js,scenes/pe
 1. RBI repo raised to 6% on 4 Dec (as reported; MPC vote split not stated because reports differ)
 2. Panchayat Advancement Index 3.0, MoPR workshop 3–4 Dec
 3. UN 2026 Water Conference, Abu Dhabi, 8–10 Dec (preview)
+
+## 5 Dec 2026: HDI carousel (`2026-12-05-hdi-carousel/`)
+Five-slide Instagram carousel in a newspaper-style layout (owner asked for this format): news, how India moved up, key markers, HDI basics, Prelims traps. Built from `tools/carousel/2026-12-05-hdi.html` with `shot.js` (Playwright; fonts from the asset kit). Figures: UNDP HDR 2026 as reported by The Hindu.
