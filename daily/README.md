@@ -29,3 +29,9 @@ node render.js <assets> scenes/daily/tl-6cards.json scenes/weekly48.js,scenes/pe
 
 ## 5 Dec 2026: HDI carousel (`2026-12-05-hdi-carousel/`)
 Five-slide Instagram carousel in a newspaper-style layout (owner asked for this format): news, how India moved up, key markers, HDI basics, Prelims traps. Built from `tools/carousel/2026-12-05-hdi.html` with `shot.js` (Playwright; fonts from the asset kit). Figures: UNDP HDR 2026 as reported by The Hindu.
+
+## 6 Dec 2026 (`2026-12-06/`, news of 4–5 Dec) · new newspaper-style cards
+Owner liked the newspaper-style layout (5 Dec), so daily cards now use it: headline, Why in News, key facts, Prelims Trap. Source: `tools/carousel/2026-12-06-flash.html`.
+1. NavIC restored: NVS-03 operational (ISRO, as reported 4 Dec)
+2. Project Cheetah: 66 cheetahs, 47 India-born (MoEFCC, as reported by ANI)
+3. RBI Single Access Route for FPI corporate debt (RBI, 4 Dec; detailed instructions awaited)
