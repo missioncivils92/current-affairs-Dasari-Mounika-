@@ -19,6 +19,8 @@ script, audio, out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 
 # pronunciations for names and terms missing from the CMU dictionary (ARPAbet, approximate)
 OOV = {
+    "cusecs": "K Y UW S EH K S", "farakka": "F AH R AE K AH", "ganga": "G AA NG G AA", "hooghly": "HH UW G L IY", "kolkata": "K OW L K AA T AH",
+    "murshidabad": "M ER SH IY D AA B AA D", "padma": "P AA D M AH",
     "oleshky": "OW L EH SH K IY", "dnipro": "D N IY P R OW", "kherson": "K EH R S AO N", "zaporizhzhia": "Z AA P AO R IH ZH Y AH",
     "kakhovka": "K AH K OW F K AH", "kalanchak": "K AE L AH N CH AE K", "enerhodar": "EH N ER HH OW D AA R",
     "lubinets": "L UW B IY N EH T S", "lantratova": "L AE N T R AA T OW V AH", "dmytro": "D M IY T R OW", "valdai": "V AE L D AY",
