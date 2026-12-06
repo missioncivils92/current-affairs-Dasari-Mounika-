@@ -1,7 +1,7 @@
 # W49 weekly masterclass: upload pack
 
 **Week covered:** Mon 30 Nov – Sat 5 Dec 2026. **Release:** Sun 6 Dec 2026, 6:00 PM IST. **Length:** 29:45.
-**Files:** `Weekly-Dec-1st-Week.mp4` (sent in chat), `Thumbnail-Weekly-Dec-1st-Week.png`, `Weekly-Dec-1st-Week-captions-EN.srt` (upload as English subtitles; Telugu lines are given in English in brackets).
+**Files:** `Weekly-Dec-1st-Week.mp4` (sent in chat), `Thumbnail-Weekly-Dec-1st-Week.jpg (1920×1080)`, `Weekly-Dec-1st-Week-captions-EN.srt` (upload as English subtitles; Telugu lines are given in English in brackets).
 
 ## Title (pick one)
 
