@@ -45,13 +45,17 @@ SCENES.S101 = (ctx, s) => {                                   // Parliament vote
 
 SCENES.S102 = (ctx, s) => {                                   // up to 850 seats
   ctx.save(); push(ctx, s, 0.04); ctx.fillStyle = '#EFF4EA'; ctx.fillRect(0, 0, W, H);
-  const k = span(s.t, Q(s, 'maximum', 2) - 0.3, Q(s, 'maximum', 2) + 2.5), cols = 34, rows = 25, tot = 850, shown = Math.floor(tot * Math.max(0.64, k));
-  for (let i = 0; i < tot; i++) { const r = Math.floor(i / cols), c = i % cols, x = 330 + c * 38, y = 360 + r * 26; ctx.fillStyle = i < 543 ? '#2E7D4F' : i < shown ? '#86C99A' : 'rgba(0,0,0,0.06)'; rr(ctx, x, y, 30, 18, 5); ctx.fill(); }
+  // 543 today (dark) · +50% ≈ 815 (light, grows on "every") · the new ceiling of 850 shown as outlined seats (on "maximum")
+  const cols = 34, tot = 850, grow = span(s.t, Q(s, 'every', 9) - 0.2, Q(s, 'every', 9) + 2.2), shown = 543 + Math.round(272 * grow), ceil = eia(s, Q(s, 'maximum', 2));
+  for (let i = 0; i < tot; i++) { const r = Math.floor(i / cols), c = i % cols, x = 330 + c * 38, y = 360 + r * 26; rr(ctx, x, y, 30, 18, 5);
+    if (i < 543) { ctx.fillStyle = '#2E7D4F'; ctx.fill(); } else if (i < shown) { ctx.fillStyle = '#86C99A'; ctx.fill(); }
+    else if (ceil > 0) { ctx.save(); ctx.globalAlpha = ceil; ctx.setLineDash([5, 4]); ctx.lineWidth = 2; ctx.strokeStyle = '#2E7D4F'; ctx.stroke(); ctx.restore(); } }
   ctx.restore();
-  kt(ctx, 'today: 543', 330, 1040, { font: F.ui(34, 800), color: '#2E7D4F' });
+  kt(ctx, 'today: 543 (ceiling now 550)', 470, 1045, { font: F.ui(32, 800), color: '#2E7D4F' });
+  kt(ctx, 'dotted = new ceiling, 850', 1620, 1045, { font: F.ui(32, 800), color: '#2E7D4F', align: 'right', alpha: ceil });
   slam(ctx, s, 'UP TO 850 SEATS', W / 2, 150, Q(s, 'maximum', 2), { size: 104 });
-  hand(ctx, s, 'every state +50%', 1000, 1040, Q(s, 'every', 9), { size: 62 });
-  hand(ctx, s, "then: women's reservation", W / 2, 280, Q(s, 'women', 22), { size: 62, align: 'center', color: '#7B1F5A' });
+  hand(ctx, s, 'every state +50% → about 815', W / 2, 330, Q(s, 'every', 9), { size: 58, align: 'center' });
+  hand(ctx, s, "then: women's reservation", W / 2, 260, Q(s, 'women', 22), { size: 58, align: 'center', color: '#7B1F5A' });
   brand(ctx);
 };
 
@@ -90,7 +94,7 @@ SCENES.S105 = (ctx, s) => {                                   // the Ganga split
   pole(ctx, 260, 820, 220); flagIndia(ctx, 265, 820, 150); pole(ctx, 1640, 760, 220); flagBangladesh(ctx, 1645, 760, 150);
   ctx.restore();
   kt(ctx, 'FARAKKA', 760, 470, { font: F.ui(40, 900), color: INKS, align: 'center' });
-  kt(ctx, 'Hooghly → Kolkata port', 540, 1050, { font: F.ui(34, 800), color: '#0B3D6B' });
+  kt(ctx, 'Feeder canal → Hooghly → Kolkata port', 540, 1050, { font: F.ui(34, 800), color: '#0B3D6B' });
   kt(ctx, 'Padma → Bangladesh', 1880, 560, { font: F.ui(34, 800), color: '#0B3D6B', align: 'right' });
   hand(ctx, s, 'signed 12 Dec 1996 · for 30 years', W / 2, 300, Q(s, 'signed', 3), { size: 58, align: 'center' });
   slam(ctx, s, 'EXPIRES 12 DEC 2026', W / 2, 150, Q(s, 'expires', 7), { size: 100 });
@@ -126,6 +130,7 @@ SCENES.S108 = (ctx, s) => {
   ctx.save(); push(ctx, s, 0.04); office(ctx, s); ctx.restore();
   hand(ctx, s, 'police = State List, entry 2', W / 2, 300, Q(s, 'police', 1), { size: 64, align: 'center' });
   slam(ctx, s, 'NO "ACTING DGP"', W / 2, 150, Q(s, 'repeated', 8), { size: 108, color: '#B91C1C' });
+  hand(ctx, s, 'till the regular DGP: senior-most holds charge', W / 2, 420, Q(s, 'repeated', 8) + 1.2, { size: 50, align: 'center', color: '#3B2410' });
   brand(ctx);
 };
 
