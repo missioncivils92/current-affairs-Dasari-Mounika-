@@ -358,7 +358,7 @@ Optional secondary tags: `[ON-SCREEN TEXT]` (exact words, at most 8), `[SFX]`, `
 
 ### 6.2 Strict prohibitions
 
-- **No cartoon icons or clip art:** doves, hourglasses, generic house or factory icons, emoji, flat vector people.
+- **No cartoon icons or clip art:** doves, hourglasses, generic house or factory icons, emoji, flat vector people. **Exception (decisions 54–55):** our own drawn cartoon story scenes with generic figures (never a real person) are allowed in Shorts and reels, and in the weekly masterclass over each part's opening story lines; study slides (maps, tables, traps, MCQs) keep this rule.
 - **No karaoke subtitles:** no word-by-word highlighted boxes and no full script on screen. Keyword overlays on maps and footage carry at most 8 words. `[KINETIC TEXT]` cards may carry exact legal wording, PYQ stems, MCQs and model questions. Minimum on-screen text size: 24 px at 1080p (readable on a phone). Viewers get full verbatim captions as a separate, human-corrected `.srt` file they can switch on; auto-captions garble Indian proper nouns.
 - **Numbers appear at their final value** on any card a viewer might pause and copy. No count-up animations on revision numbers. A paused frame must never show a wrong figure.
 - **No decorative visuals.** Apply the **information test**: if removing an image loses no information, cut it, or hold it under 3 s as a transition.
