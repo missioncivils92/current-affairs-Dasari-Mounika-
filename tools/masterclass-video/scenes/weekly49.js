@@ -469,3 +469,9 @@ const MCQS = [
 ];
 MCQS.forEach(m => { const id = 'S' + String(m.n).padStart(2, '0'); SCENES[id + '8'] = mcqScene(m, false); SCENES[id + '9'] = mcqScene(m, true); });
 })();
+// The channel handle sits bottom-left (story49 override); on FACE rows that strip holds the lower-third, so only the logo shows there.
+function brand(ctx) {
+  const r = (typeof TL !== 'undefined' && typeof GT !== 'undefined') ? TL.rows.find(x => GT >= x.start && GT < x.end) : null;
+  if (r && r.layout === 'FACE') return;
+  exLogo(ctx, 70, H - 62, 38); kt(ctx, '@decodeupscwithmounika', 122, H - 52, { font: F.ui(26, 800), color: '#FFFFFF', shadow: 8 });
+}
