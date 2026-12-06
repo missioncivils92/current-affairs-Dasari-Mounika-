@@ -1,232 +1,232 @@
 # Shorts Pack — 2026-W49: 12 daily story reels (2 a day, Mon 7 – Sat 12 Dec 2026)
 
 **Week covered:** Mon 30 Nov – Sat 5 Dec 2026. **Release:** two reels a day, Mon 7 – Sat 12 Dec, as YouTube Shorts and Instagram reels (owner, 6 Dec: "everyday 2 topics, two reels, with animations").
-**Format:** cartoon story reels (decision 54) in 6 points (decision 47): hook on camera → points 1–5 in her voice over animated story scenes and fact cards → point 6, the Prelims trap, on camera → close on camera. English with Telugu on the key lines (decision 42). Generic figures only, never a real person; no figures in the Bhopal reel. **Facts:** all from the verified W49 research brief, except reel 10's monazite trap and reel 11's 40% benchmark line (static, checked against the Acts and DAE). Each reel links to the weekly in "Related video". The Ganga treaty already has its own reel (`short-ganga-story`).
+**Format:** cartoon story reels (decision 54) in 6 points (decision 47): hook on camera → points 1–5 in her voice over animated story scenes and fact cards → point 6, the Prelims trap, on camera → close on camera. English with Telugu on the key lines (decision 42). Generic figures only, never a real person; no figure of Khudiram Bose or any victim in reel 10. **Topics:** fresh, widely searched exam topics of 30 Nov – 6 Dec that the weekly did not cover (owner, 6 Dec: "search more exam related"). **Facts:** checked against the sources named under each reel (PIB, ISRO, WMO, RBI, NPCI, court listings); items marked reported are said as reported on air. Each reel links to the weekly in "Related video".
 
-## Reel 1 · Mon 7 Dec · 850 Lok Sabha Seats: What Do AP and TG Get?
+## Reel 1 · Mon 7 Dec · Who Appoints India's Election Commissioners?
 
-**Tags:** #UPSC-Pre #UPSC-Mains-GS2 #APPSC-G1-Pre #TGPSC-G1-Pre · **Facts:** 132nd Amendment Bill: LS 1 Dec (363–166), RS 3 Dec (177–65); max 850 = 815 states + 35 UTs; uniform +50%; AP 25→~38, TG 17→~26 (reported projections); Delimitation Commission on Census 2011; women's one-third (Art 330A, 332A, 334A) after delimitation; ratification by half the states under the proviso to Art 368(2), then assent.
+**Tags:** #UPSC-Pre #UPSC-Mains-GS2 #APPSC-G1-Pre #TGPSC-G1-Pre · **Facts:** 5-judge Bench (Justice M.M. Sundresh) from 8 Dec 2026; CEC and Other ECs (Appointment, Conditions of Service and Term of Office) Act, 2023: committee = PM, LoP (Lok Sabha), Union Cabinet Minister nominated by the PM; Anoop Baranwal (2 Mar 2023): PM, LoP, CJI until a law; Art 324(2). Sub judice: report the hearing only, no prediction.
 
 | # | Visual cue | Narration (verbatim) |
 |---|---|---|
-| 1.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | The Lok Sabha can now grow to eight hundred and fifty seats. Mana AP, Telangana ki enni seats vastayi? |
-| 1.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | On December first and third, both Houses of Parliament passed the Constitution one hundred and thirty-second Amendment Bill with a special majority. |
-| 1.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | It raises the Lok Sabha's maximum strength to eight hundred and fifty: up to eight hundred and fifteen members from the states and thirty-five from the Union Territories. |
-| 1.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | Every state gets fifty per cent more seats, so every state's share stays exactly the same. |
-| 1.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | Andhra Pradesh would go from twenty-five seats to about thirty-eight, and Telangana from seventeen to about twenty-six. These are reported projections. |
-| 1.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | A new Delimitation Commission will redraw the constituencies on the twenty eleven Census, and after that the one-third reservation for women can begin. |
-| 1.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: it is not law yet. Because it changes the representation of states, at least half of the state legislatures must ratify it, and then the President gives assent. Idi gurtupettukondi! |
+| 1.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | Who should choose the people who run our elections? From tomorrow, five judges will hear this question. Meeru em antaru? |
+| 1.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | A five-judge Constitution Bench of the Supreme Court, led by Justice M M Sundresh, starts hearing the case on December eighth. |
+| 1.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | The challenge is to the twenty twenty-three law on appointing the Chief Election Commissioner and the Election Commissioners. |
+| 1.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | Under that law, a committee of the Prime Minister, the Leader of the Opposition in the Lok Sabha and a Union Cabinet Minister chosen by the Prime Minister picks the names. |
+| 1.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | Earlier, in the Anoop Baranwal case of March twenty twenty-three, the court had said the committee should include the Chief Justice of India, until Parliament made a law. |
+| 1.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | The petitioners say leaving out the Chief Justice hurts the commission's independence; the government says Parliament's law must prevail. |
+| 1.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: Article 324 two lets Parliament make this law. The Constitution itself does not fix the selection committee. Idi gurtupettukondi! |
 | 1.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
 
-*174 words · about 72 s*
+*171 words · about 71 s*
 
-**YouTube Shorts title:** 850 Lok Sabha Seats: What Do AP and TG Get? #UPSC #Shorts
+**YouTube Shorts title:** Who Appoints India's Election Commissioners? #UPSC #Shorts
 
-## Reel 2 · Mon 7 Dec · Growth Is 7.9%, So Why Did the RBI Hike?
+## Reel 2 · Mon 7 Dec · The Strongest El Niño Ever Recorded: Our Monsoon?
 
-**Tags:** #UPSC-Pre #UPSC-Mains-GS3 #RBI-ESI #APPSC-G1-Pre · **Facts:** MPC 4 Dec: repo 5.50→6.00 (+50 bps); Oct +25 → 75 bps in two meetings; CPI Oct 6.09%; GDP Q2 7.9%; target 4% ± 2% (RBI Act s.45ZA); SDF 5.75% is the floor since Apr 2022.
+**Tags:** #UPSC-Pre #UPSC-Mains-GS1 #UPSC-Mains-GS3 #APPSC-G1-Pre · **Facts:** WMO, 3 Dec 2026: strongest El Niño since records began (1950), conditions near-certain through Mar 2027; El Niño = warm central/eastern equatorial Pacific; weakens Walker circulation; usually weaker Indian monsoon; positive IOD can offset; La Niña = cool phase.
 
 | # | Visual cue | Narration (verbatim) |
 |---|---|---|
-| 2.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | Our economy is growing at seven point nine per cent, so why did the RBI raise interest rates? Enduku ila chesaru? |
-| 2.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | On December fourth, the Monetary Policy Committee raised the repo rate by fifty basis points, from five point five per cent to six per cent. |
-| 2.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | That makes seventy-five basis points in two meetings, after a twenty-five point hike in October. |
-| 2.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | The reason is prices: retail inflation in October was six point zero nine per cent, above the upper limit of the target band. |
-| 2.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | Growth is strong, seven point nine per cent in July to September, so the RBI can tighten without much fear of a slowdown. |
-| 2.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | The target is four per cent inflation, with a band of two per cent either side, set by the government. |
-| 2.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: the floor of the corridor is the Standing Deposit Facility, now five point seven five per cent, not the reverse repo. Idi gurtupettukondi! |
+| 2.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | The strongest El Niño ever recorded is here. Mana monsoon ki emavutundi? |
+| 2.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | On December third, the World Meteorological Organization said this El Niño is the strongest since records began in nineteen fifty. |
+| 2.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | It expects El Niño conditions to continue until at least March twenty twenty-seven. |
+| 2.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | El Niño means the central and eastern Pacific Ocean, near Peru, becomes unusually warm. |
+| 2.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | That weakens the Walker circulation, the loop of winds that normally helps bring rain to our side of the world. |
+| 2.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | So an El Niño year often brings a weaker monsoon to India, though a positive Indian Ocean Dipole can soften the blow. |
+| 2.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: El Niño warms the eastern Pacific, near South America. La Niña is the cool phase, and it usually helps our monsoon. Ee rendu kalapakandi! |
 | 2.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
 
-*165 words · about 69 s*
+*140 words · about 58 s*
 
-**YouTube Shorts title:** Growth Is 7.9%, So Why Did the RBI Hike? #UPSC #Shorts
+**YouTube Shorts title:** The Strongest El Niño Ever Recorded: Our Mon #UPSC #Shorts
 
-## Reel 3 · Tue 8 Dec · India Is Now "High" Human Development. The Catch?
+## Reel 3 · Tue 8 Dec · NavIC Is Back: India's Own GPS Explained
 
-**Tags:** #UPSC-Pre #UPSC-Mains-GS2 #UPSC-Mains-GS3 #APPSC-G1-Pre · **Facts:** HDR 2026 (UNDP, 1 Dec): India 127/193 (from 130), HDI 0.700 (high starts at 0.700), IHDI 0.490 (~30% loss), life expectancy ~72.5; dimensions: life expectancy, mean + expected years of schooling, GNI per capita (PPP).
+**Tags:** #UPSC-Pre #UPSC-Mains-GS3 #APPSC-G1-Pre #TGPSC-G1-Pre · **Facts:** ISRO, 3 Dec 2026: NVS-03 operational (launched 30 Oct 2026), geosynchronous orbit, 111.75°E; four satellites restore standalone PNT; NavIC = IRNSS, regional, India + ~1,500 km.
 
 | # | Visual cue | Narration (verbatim) |
 |---|---|---|
-| 3.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | For the first time ever, India is a high human development country. Kaani, oka warning undi! |
-| 3.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | On December first, the United Nations Development Programme released the Human Development Report twenty twenty-six. |
-| 3.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | India ranks one hundred and twenty-seventh out of one hundred and ninety-three countries, up from one hundred and thirtieth. |
-| 3.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | Our HDI value is zero point seven zero zero, exactly where the high group begins. |
-| 3.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | Here is the warning: adjusted for inequality, the value falls to zero point four nine zero, a loss of about thirty per cent. |
-| 3.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | The index has three parts: a long and healthy life, knowledge through years of schooling, and income per person. |
-| 3.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: the HDI uses Gross National Income per capita, not GDP per capita. Ee trap lo padakandi! |
+| 3.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | India's own GPS had stopped giving positions on its own. Now it is back! Ela? |
+| 3.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | On December third, ISRO declared its new navigation satellite, NVS-zero-three, operational. |
+| 3.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | It was launched on October thirtieth, and it completed its tests in orbit. |
+| 3.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | A navigation system needs at least four working satellites to fix your position on its own. |
+| 3.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | With NVS-zero-three, NavIC has four again, so its standalone positioning service is restored. |
+| 3.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | NavIC is India's regional navigation system, also called IRNSS, built and run by ISRO. |
+| 3.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: NavIC is regional, not global like GPS. It covers India and about fifteen hundred kilometres around it. Idi gurtupettukondi! |
 | 3.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
 
-*138 words · about 58 s*
+*116 words · about 48 s*
 
-**YouTube Shorts title:** India Is Now "High" Human Development. The C #UPSC #Shorts
+**YouTube Shorts title:** NavIC Is Back: India's Own GPS Explained? #UPSC #Shorts
 
-## Reel 4 · Tue 8 Dec · Who Picks Your State's DGP: UPSC or the State?
+## Reel 4 · Tue 8 Dec · India Ranks 52nd: The New Global Governance Index
 
-**Tags:** #UPSC-Pre #UPSC-Mains-GS2 #APPSC-G1-Pre #TGPSC-G1-Pre · **Facts:** SC, 1 Dec 2026, 3-judge Bench (CJI Surya Kant), Odisha DGP case; Level 16 first, Level 15 only if none eligible/suitable, reasons in writing; UPSC to update guidelines in 8 weeks; no acting DGP; Prakash Singh (2006): 2-year tenure, panel of 3 by UPSC; police = State List entry 2.
+**Tags:** #UPSC-Pre #UPSC-Mains-GS2 #APPSC-G1-Pre · **Facts:** IIAS (Brussels, founded 1930) first Governance Index, released at the Seoul conference (17–20 Nov 2026); India 52/164, Denmark first (as reported by several digests; mark "reported"); index proposed under India's IIAS presidency.
 
 | # | Visual cue | Narration (verbatim) |
 |---|---|---|
-| 4.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | Who chooses a state's police chief, UPSC or the state government? Meeku telusa? |
-| 4.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | On December first, a three-judge Bench of the Supreme Court, headed by Chief Justice Surya Kant, ruled in a case about Odisha's police chief. |
-| 4.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | States can no longer send UPSC one mixed list of senior and junior officers. |
-| 4.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | Officers at the DGP rank, Level sixteen, must be considered first, and Additional DGPs only if none is suitable, with reasons in writing. |
-| 4.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | The court repeated that there is no such thing as an acting DGP. |
-| 4.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | The base is the Prakash Singh judgment of two thousand and six, which gave the DGP a minimum tenure of two years. |
-| 4.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: UPSC only prepares the panel of three. The state government makes the appointment, because police is in the State List. Idi gurtupettukondi! |
+| 4.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | A brand-new global index ranks countries on governance. Mana rank entha? |
+| 4.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | The International Institute of Administrative Sciences has brought out its first Governance Index. |
+| 4.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | India is reported at fifty-second out of one hundred and sixty-four countries, and Denmark is at the top. |
+| 4.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | It was released at the institute's conference in Seoul, South Korea, in November. |
+| 4.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | The idea of the index was proposed under India's presidency of the institute. |
+| 4.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | The institute was founded in nineteen thirty and is based in Brussels, Belgium. |
+| 4.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: know who publishes which index. The Governance Index is from the International Institute of Administrative Sciences, not from the World Bank or the UNDP. Gurtupettukondi! |
 | 4.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
+
+*121 words · about 50 s*
+
+**YouTube Shorts title:** India Ranks 52nd: The New Global Governance? #UPSC #Shorts
+
+## Reel 5 · Wed 9 Dec · Rafale Marine Jets Will Live in Vizag: INS Dega
+
+**Tags:** #UPSC-Pre #UPSC-Mains-GS3 #APPSC-G1-Pre #APPSC-Pre-Jan27 #CAPF · **Facts:** ENC (Vice Adm Sanjay Bhalla), early Dec 2026: INS Dega = home base for Rafale M once inducted; 26 jets (22 single-seat + 4 twin-seat); to operate from INS Vikrant (commissioned 2 Sep 2022); INS Dega commissioned 21 Oct 1991; ENC Visakhapatnam, WNC Mumbai, SNC Kochi.
+
+| # | Visual cue | Narration (verbatim) |
+|---|---|---|
+| 5.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | The Navy's new Rafale fighter jets will have their home in our own Visakhapatnam! Proud ga undi kada? |
+| 5.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | Ahead of Navy Day, the Eastern Naval Command said INS Dega in Visakhapatnam will be the home base of the Rafale Marine jets. |
+| 5.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | India is buying twenty-six of these jets from France: twenty-two single-seat fighters and four twin-seat trainers. |
+| 5.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | They will fly from INS Vikrant, India's first indigenous aircraft carrier. |
+| 5.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | INS Dega is the naval air station of Visakhapatnam, commissioned in nineteen ninety-one. |
+| 5.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | The jets are not yet in service, and the base is being prepared for them. |
+| 5.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: the Eastern Naval Command is headquartered in Visakhapatnam, the Western in Mumbai, and the Southern in Kochi. APPSC lo idi raavachu! |
+| 5.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
+
+*132 words · about 55 s*
+
+**YouTube Shorts title:** Rafale Marine Jets Will Live in Vizag: INS D? #UPSC #Shorts
+
+## Reel 6 · Wed 9 Dec · COP31 Ended With No Deal: What Survived?
+
+**Tags:** #UPSC-Pre #UPSC-Mains-GS3 #UPSC-Mains-GS2 · **Facts:** COP31 Antalya, Türkiye, closed 22 Nov 2026 without an overarching outcome; Antalya Pact draft rejected by 32+ countries incl. EU; first since Copenhagen 2009; second Global Stocktake launched; Adaptation Fund share of proceeds from the Paris Agreement Crediting Mechanism (Art 6.4); GST every 5 years (Art 14), first concluded at COP28 Dubai (2023).
+
+| # | Visual cue | Narration (verbatim) |
+|---|---|---|
+| 6.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | The world's climate summit ended without a deal for the first time in seventeen years. Enduku? |
+| 6.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | COP31, the UN climate conference, was held in Antalya, Türkiye, and closed on November twenty-second. |
+| 6.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | The draft Antalya Pact was rejected by at least thirty-two countries, including the European Union, for leaving out fossil fuels and firm finance. |
+| 6.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | It is the first COP since Copenhagen in two thousand and nine to end without an overall political agreement. |
+| 6.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | But some decisions survived: the second Global Stocktake of the Paris Agreement was formally launched. |
+| 6.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | And the UN's Adaptation Fund can now get a share of the proceeds from the Paris Agreement's carbon-credit mechanism. |
+| 6.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: the Global Stocktake happens every five years under Article 14 of the Paris Agreement. The first one ended at COP28 in Dubai. Idi gurtupettukondi! |
+| 6.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
 
 *146 words · about 61 s*
 
-**YouTube Shorts title:** Who Picks Your State's DGP: UPSC or the Stat #UPSC #Shorts
+**YouTube Shorts title:** COP31 Ended With No Deal: What Survived? #UPSC #Shorts
 
-## Reel 5 · Wed 9 Dec · 20 Warships Guarding Our Oil: Operation Urja Suraksha
+## Reel 7 · Thu 10 Dec · How Good Is Your Gram Panchayat? PAI 3.0
 
-**Tags:** #UPSC-Pre #UPSC-Mains-GS3 #CAPF #APPSC-G1-Pre · **Facts:** Navy Day 4 Dec = Operation Trident 1971 (Karachi); Op Urja Suraksha: 20 ships, Western Arabian Sea, since Mar 2026, crude/LPG/LNG via Hormuz and Gulf of Oman, 33 vessels (Navy Chief press conference, 2 Dec, as reported); Army Day 15 Jan, Air Force Day 8 Oct.
+**Tags:** #APPSC-G1-Pre #APPSC-Pre-Jan27 #TGPSC-G1-Pre #AP-G2 #TS-G2 #UPSC-Pre · **Facts:** MoPR launched PAI 3.0 (FY 2025-26) on 4 Dec 2026, New Delhi; 9 LSDG themes; grades A (Front Runner) to D (Beginner); PAI 2.0 (FY 2023-24): ~2.6 lakh GPs (2,59,867).
 
 | # | Visual cue | Narration (verbatim) |
 |---|---|---|
-| 5.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | Twenty Indian warships are guarding our oil tankers right now. Ee operation peru enti? |
-| 5.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | December fourth is Navy Day. It marks Operation Trident in nineteen seventy-one, when Indian missile boats struck Karachi harbour. |
-| 5.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | This year the Navy has a live mission: Operation Urja Suraksha, which means energy security. |
-| 5.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | Twenty ships have been deployed in the Western Arabian Sea since March twenty twenty-six. |
-| 5.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | They protect India-bound tankers carrying crude oil, LPG and LNG through the Strait of Hormuz and the Gulf of Oman. |
-| 5.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | The Navy reports that thirty-three vessels have crossed Hormuz safely under its watch. |
-| 5.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: learn the three service days together. Army Day is January fifteenth, Air Force Day is October eighth, and Navy Day is December fourth. Gurtupettukondi! |
-| 5.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
+| 7.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | Mee village panchayat ki kooda oka score untundi! Did you know? |
+| 7.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | On December fourth, the Ministry of Panchayati Raj launched the Panchayat Advancement Index three point zero, for the year twenty twenty-five twenty-six. |
+| 7.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | The index scores every Gram Panchayat on nine themes, built from the Sustainable Development Goals. |
+| 7.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | The themes include poverty-free villages, health, water, clean and green villages, good governance and women-friendly villages. |
+| 7.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | Each panchayat gets a grade, from A for Front Runner down to D for Beginner. |
+| 7.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | The last round, PAI two point zero, covered about two point six lakh Gram Panchayats. |
+| 7.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: the index scores Gram Panchayats, not states, and it comes from the Ministry of Panchayati Raj, not NITI Aayog. Group-one lo idi raavachu! |
+| 7.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
+
+*132 words · about 55 s*
+
+**YouTube Shorts title:** How Good Is Your Gram Panchayat? PAI 3.0? #UPSC #Shorts
+
+## Reel 8 · Thu 10 Dec · RBI's New Door for Foreign Money in Bonds
+
+**Tags:** #UPSC-Pre #UPSC-Mains-GS3 #RBI-ESI · **Facts:** RBI, 4 Dec 2026: Single Access Route for FPI in corporate debt (excl. money market instruments), replacing the General Route and VRR for fresh investment; ceilings, issue-wise limits, minimum residual maturity removed; existing VRR commitments honoured; NRIs/OCIs on repatriation basis without FPI registration; FPI < 10%, FDI ≥ 10% of a listed company.
+
+| # | Visual cue | Narration (verbatim) |
+|---|---|---|
+| 8.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | The RBI has opened one simple door for foreign investors in Indian company bonds. Idi enduku important? |
+| 8.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | On December fourth, the RBI announced a Single Access Route for foreign portfolio investors in corporate bonds. |
+| 8.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | It replaces two older routes, the General Route and the Voluntary Retention Route, for fresh investment. |
+| 8.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | It removes the investment ceilings, the limits on each issue and the minimum maturity rules. |
+| 8.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | Money already invested through the old Voluntary Retention Route keeps its old terms. |
+| 8.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | NRIs and OCIs can now invest in these bonds without registering as foreign portfolio investors. |
+| 8.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: an investment of less than ten per cent in a listed company is portfolio investment; ten per cent or more is foreign direct investment. Idi gurtupettukondi! |
+| 8.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
 
 *134 words · about 56 s*
 
-**YouTube Shorts title:** 20 Warships Guarding Our Oil: Operation Urja? #UPSC #Shorts
+**YouTube Shorts title:** RBI's New Door for Foreign Money in Bonds? #UPSC #Shorts
 
-## Reel 6 · Wed 9 Dec · Our Mehndi Is on UNESCO's List: Which List?
+## Reel 9 · Fri 11 Dec · A New Shark Found Off Kerala: Hiding for Decades
 
-**Tags:** #UPSC-Pre #UPSC-Mains-GS1 #APPSC-G1-Pre · **Facts:** 21st session of the ICH Committee, Xiamen (Fujian), 3 Dec 2026; henna inscribed Dec 2024 (16 Arab states), India joins; India's 17th element; 16th Deepavali (Dec 2025, Red Fort); 2003 Convention, India ratified 2005; Sangeet Natak Akademi (Ministry of Culture).
-
-| # | Visual cue | Narration (verbatim) |
-|---|---|---|
-| 6.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | Mana mehndi ippudu UNESCO list lo undi! But which list, and what number is it for India? |
-| 6.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | On December third, at UNESCO's committee meeting in Xiamen, China, India was added to the henna element. |
-| 6.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | It is on the Representative List of the Intangible Cultural Heritage of Humanity. |
-| 6.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | Henna was first inscribed in twenty twenty-four by sixteen Arab countries, and India has now joined it. |
-| 6.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | This is India's seventeenth element. The sixteenth was Deepavali, last year. |
-| 6.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | These lists come from UNESCO's two thousand and three Convention, and in India the nodal body is the Sangeet Natak Akademi. |
-| 6.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: intangible heritage is a living practice, like Garba or Yoga. The World Heritage List is for places, like Hampi. Ee rendu kalapakandi! |
-| 6.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
-
-*133 words · about 55 s*
-
-**YouTube Shorts title:** Our Mehndi Is on UNESCO's List: Which List? #UPSC #Shorts
-
-## Reel 7 · Thu 10 Dec · Two Types of HIV: Why the Right Test Matters
-
-**Tags:** #UPSC-Pre #UPSC-Mains-GS2 #UPSC-Mains-GS3 · **Facts:** ICMR-NITVAR Pune; DNA PCR test for HIV-2 on whole blood, no HIV-1 cross-reaction, can replace Western Blot; HIV-2 mainly West Africa, naturally resistant to NNRTIs (nevirapine, efavirenz); HIV-1 causes most infections.
+**Tags:** #UPSC-Pre #UPSC-Mains-GS3 #APPSC-G1-Pre · **Facts:** Echinorhinus roinee (Indian bramble shark), ZSI + ICAR-CMFRI (PIB, Nov 2026); Sakthikulangara, Kollam; 350–450 m; up to 3 m; long misidentified as E. brucus; DNA barcoding; named after Roinee, daughter of ZSI Director Dhriti Banerjee; Records of the ZSI (2026). ZSI: MoEFCC; CMFRI: ICAR (Agriculture).
 
 | # | Visual cue | Narration (verbatim) |
 |---|---|---|
-| 7.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | There are two types of HIV, and the wrong test can mean the wrong medicine. Enduku? |
-| 7.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | Around World AIDS Day, December first, the Indian Council of Medical Research announced a new test made in India. |
-| 7.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | Its Pune institute, ICMR-NITVAR, developed a DNA-based PCR test that confirms HIV-two. |
-| 7.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | It works on whole blood, does not mix up HIV-two with HIV-one, and can replace the costly Western Blot test. |
-| 7.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | HIV-two is found mainly in West Africa, and it is naturally resistant to some common AIDS medicines, such as nevirapine. |
-| 7.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | So a clear test means the right medicine for the patient. |
-| 7.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: HIV-two is the rarer type. Most infections in the world are HIV-one. Idi gurtupettukondi! |
-| 7.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
-
-*127 words · about 53 s*
-
-**YouTube Shorts title:** Two Types of HIV: Why the Right Test Matters? #UPSC #Shorts
-
-## Reel 8 · Thu 10 Dec · AP Local Body Polls: Which Article Runs Them?
-
-**Tags:** #APPSC-G1-Pre #APPSC-Pre-Jan27 #TGPSC-G1-Pre #AP-G2 #UPSC-Pre · **Facts:** AP SEC lifted MCC from 1 pm, 3 Dec (after phase 2); MPP elections 10 Dec (reported); Art 243K (panchayats), 243ZA (municipalities); SEC removable like a HC judge (243K(2) proviso); Art 324 = ECI.
-
-| # | Visual cue | Narration (verbatim) |
-|---|---|---|
-| 8.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | AP local body elections are over. Kaani, State Election Commission ki power ekkada nundi vastundi? |
-| 8.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | Andhra Pradesh's local body elections are complete after the second phase. |
-| 8.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | The State Election Commission lifted the Model Code of Conduct across the state from one p.m. on December third. |
-| 8.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | Elections to the posts of Mandal Parishad President are reported for December tenth. |
-| 8.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | The State Election Commission is created by Article 243K of the Constitution, for panchayats. |
-| 8.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | Article 243ZA applies it to municipalities, and the State Election Commissioner can be removed only like a High Court judge. |
-| 8.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: Article three hundred and twenty-four is the Election Commission of India, not the state commission. APPSC Group-one lo idi raavachu! |
-| 8.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
-
-*127 words · about 53 s*
-
-**YouTube Shorts title:** AP Local Body Polls: Which Article Runs Them #UPSC #Shorts
-
-## Reel 9 · Fri 11 Dec · Why Is 2 December Pollution Control Day?
-
-**Tags:** #UPSC-Pre #UPSC-Mains-GS3 #UPSC-Mains-GS4 #APPSC-G1-Pre · **Facts:** Bhopal, night of 2–3 Dec 1984, methyl isocyanate (MIC), Union Carbide; National Pollution Control Day 2 Dec; Environment (Protection) Act 1986: s.3 standards, s.5 directions incl. closure. No figures in this reel (decision 55): map and fact cards only.
-
-| # | Visual cue | Narration (verbatim) |
-|---|---|---|
-| 9.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | Why is December second called National Pollution Control Day? Daani venaka oka vishaadam undi. |
-| 9.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | On the night of December second and third, nineteen eighty-four, gas leaked from the Union Carbide plant in Bhopal. |
-| 9.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | The gas was methyl isocyanate, and it became the world's worst industrial disaster. |
-| 9.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | December second is observed as National Pollution Control Day, in memory of the victims. |
-| 9.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | The tragedy led Parliament to pass the Environment Protection Act of nineteen eighty-six. |
-| 9.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | That Act lets the Centre set standards for emissions and order a polluting unit to close. |
-| 9.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: the Bhopal gas was methyl isocyanate, not carbon monoxide or chlorine. Idi gurtupettukondi! |
+| 9.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | A three-metre shark was hiding in plain sight for decades. Ela miss ayyaru? |
+| 9.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | Scientists of the Zoological Survey of India and ICAR-CMFRI have described a new deep-sea shark, Echinorhinus roinee, the Indian bramble shark. |
+| 9.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | Its specimens came from Sakthikulangara fishing harbour in Kollam, Kerala, caught by deep-sea shrimp trawlers. |
+| 9.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | It lives three hundred and fifty to four hundred and fifty metres deep, and can grow up to three metres long. |
+| 9.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | For decades it was recorded as the Atlantic bramble shark, until DNA barcoding showed it is a separate species. |
+| 9.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | It is named after Roinee, the daughter of the Zoological Survey's Director, Dhriti Banerjee. |
+| 9.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: the Zoological Survey of India works under the Environment Ministry, but CMFRI is an ICAR institute under the Agriculture Ministry. Gurtupettukondi! |
 | 9.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
 
-*117 words · about 49 s*
+*139 words · about 58 s*
 
-**YouTube Shorts title:** Why Is 2 December Pollution Control Day? #UPSC #Shorts
+**YouTube Shorts title:** A New Shark Found Off Kerala: Hiding for Dec? #UPSC #Shorts
 
-## Reel 10 · Fri 11 Dec · The Treasure in AP's Beach Sand
+## Reel 10 · Fri 11 Dec · Khudiram Bose: Hanged at 18
 
-**Tags:** #APPSC-G1-Pre #APPSC-Pre-Jan27 #UPSC-Pre #UPSC-Mains-GS3 #AP-G2 · **Facts:** Critical mineral processing parks: AP, Gujarat, Maharashtra, Odisha; AP: rare earths, titanium, zirconium from beach sands; Mines Ministry: AP at an advanced stage of land (this week, as reported); monazite (thorium) = atomic mineral, Department of Atomic Energy (IREL).
+**Tags:** #UPSC-Pre #UPSC-Mains-GS1 #APPSC-G1-Pre #TGPSC-G1-Pre #CAPF · **Facts:** Khudiram Bose b. 3 Dec 1889, Midnapore (Bengal); Muzaffarpur bombing 30 Apr 1908 with Prafulla Chaki, target Kingsford, two British women killed; Chaki shot himself; hanged 11 Aug 1908 (aged 18); Alipore Bomb Case followed, Aurobindo acquitted (1909). Story scenes: no figure of Khudiram or any victim (decision 55); places and dates only.
 
 | # | Visual cue | Narration (verbatim) |
 |---|---|---|
-| 10.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | What is hiding in our beach sand? Mana AP beach sand lo oka treasure undi! |
-| 10.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | The Centre has chosen four states for critical mineral processing parks: Andhra Pradesh, Gujarat, Maharashtra and Odisha. |
-| 10.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | Andhra Pradesh's park is to focus on rare earths, titanium and zirconium. |
-| 10.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | These minerals come from the heavy sands along our coast. |
-| 10.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | A Mines Ministry official said this week that the state is at an advanced stage of securing land. |
-| 10.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | Processing is the step that turns sand into magnets, aircraft metal and electronics, so the value stays in India. |
-| 10.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: monazite in beach sand contains thorium, so it is an atomic mineral under the Department of Atomic Energy. APPSC lo idi raavachu! |
+| 10.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | He was only eighteen when the British hanged him. Aayana evaro meeku telusa? |
+| 10.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | December third was the birth anniversary of Khudiram Bose, born in eighteen eighty-nine in Midnapore district of Bengal. |
+| 10.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | On April thirtieth, nineteen hundred and eight, he and Prafulla Chaki threw a bomb at a carriage in Muzaffarpur. |
+| 10.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | Their target was the magistrate Douglas Kingsford, but the carriage carried two British women, who were killed. |
+| 10.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | Prafulla Chaki shot himself before arrest, and Khudiram was hanged on August eleventh, nineteen hundred and eight. |
+| 10.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | The investigation that followed led to the Alipore Bomb Case, in which Aurobindo Ghosh was tried and acquitted. |
+| 10.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: Muzaffarpur is in Bihar, not in Bengal. Idi gurtupettukondi! |
 | 10.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
 
-*128 words · about 53 s*
+*126 words · about 52 s*
 
-**YouTube Shorts title:** The Treasure in AP's Beach Sand? #UPSC #Shorts
+**YouTube Shorts title:** Khudiram Bose: Hanged at 18? #UPSC #Shorts
 
-## Reel 11 · Sat 12 Dec · 7 or 21? Disabilities in Indian Law
+## Reel 11 · Sat 12 Dec · Will UPI Payments Have Charges From April?
 
-**Tags:** #UPSC-Pre #UPSC-Mains-GS2 #UPSC-Mains-GS4 #APPSC-G1-Pre · **Facts:** International Day of Persons with Disabilities 3 Dec; RPwD Act 2016: 21 disabilities (7 in the 1995 Act), 4% reservation in government jobs, benchmark disability = at least 40% (s.2(r)).
+**Tags:** #UPSC-Pre #UPSC-Mains-GS3 #RBI-ESI #APPSC-G1-Pre · **Facts:** NPCI FAQ (updated 15 Oct 2026): 0.4% MDR on P2M above ₹2,000; P2P and P2M up to ₹2,000 free; cap ₹300 on ₹75,000+; ~96% of P2M volume exempt; likely from 1 Apr 2027 (reported, 3 Dec; not yet notified). MDR paid by the merchant.
 
 | # | Visual cue | Narration (verbatim) |
 |---|---|---|
-| 11.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | How many types of disability does Indian law recognise? Seven aa, twenty-one aa? |
-| 11.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | December third is the International Day of Persons with Disabilities. |
-| 11.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | Our law is the Rights of Persons with Disabilities Act of twenty sixteen. |
-| 11.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | It recognises twenty-one types of disability, up from seven in the nineteen ninety-five Act. |
-| 11.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | It reserves four per cent of government jobs for persons with benchmark disabilities. |
-| 11.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | A benchmark disability means at least forty per cent of a specified disability. |
-| 11.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: seven was the old nineteen ninety-five Act. The twenty sixteen Act has twenty-one. Idi gurtupettukondi! |
+| 11.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | Will your UPI payments start costing money? Mana pocket meeda bharam padutunda? |
+| 11.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | NPCI's framework proposes a merchant discount rate of zero point four per cent on payments to shops above two thousand rupees. |
+| 11.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | Reports this week say it is likely to start from April first, twenty twenty-seven, though it is not yet notified. |
+| 11.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | Payments between two people, and shop payments up to two thousand rupees, stay free. |
+| 11.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | On very large payments, of seventy-five thousand rupees or more, the charge is capped at three hundred rupees. |
+| 11.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | NPCI estimates that about ninety-six per cent of shop transactions by number will stay free. |
+| 11.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: the merchant discount rate is paid by the shopkeeper to the bank, not by you, the customer. Idi gurtupettukondi! |
 | 11.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
 
-*106 words · about 44 s*
+*134 words · about 56 s*
 
-**YouTube Shorts title:** 7 or 21? Disabilities in Indian Law? #UPSC #Shorts
+**YouTube Shorts title:** Will UPI Payments Have Charges From April? #UPSC #Shorts
 
-## Reel 12 · Sat 12 Dec · 4 Places in News: How Many Do You Know?
+## Reel 12 · Sat 12 Dec · DRDO Gets a Full-Time Chief From Hyderabad
 
-**Tags:** #UPSC-Pre #APPSC-G1-Pre #TGPSC-G1-Pre #CAPF · **Facts:** Anini (Dibang Valley, Arunachal): NE's first astro-tourism observatory; Xiamen (Fujian): 21st ICH Committee; Farakka (Murshidabad, WB); Kisama near Kohima: Hornbill Festival 1–10 Dec; Nagaland 16th state, 1963.
+**Tags:** #UPSC-Pre #UPSC-Mains-GS3 #TGPSC-G1-Pre #CAPF · **Facts:** Jagannath Nayak appointed DRDO Chairman (~2 Dec 2026, ACC approval); earlier DG (MSS), Hyderabad; post vacant since May 2026 (Samir V. Kamat), Defence Secretary Rajesh Kumar Singh interim; roles separated, Singh stays Secretary DDR&D; DRDO formed 1958, Ministry of Defence.
 
 | # | Visual cue | Narration (verbatim) |
 |---|---|---|
-| 12.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | Four places were in the news this week. Meeku enni telusu? |
-| 12.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | Anini, in Arunachal Pradesh's Dibang Valley, has the Northeast's first astro-tourism observatory. |
-| 12.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | Xiamen, in China's Fujian province, hosted UNESCO's intangible heritage committee. |
-| 12.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | Farakka, in West Bengal's Murshidabad district, is the barrage at the heart of the Ganga treaty. |
-| 12.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | Kisama, near Kohima, is the home of Nagaland's Hornbill Festival, from December first to tenth. |
-| 12.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | And Nagaland became India's sixteenth state in nineteen sixty-three, on December first. |
-| 12.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: Farakka is in West Bengal, not in Bihar and not in Bangladesh. Idi gurtupettukondi! |
+| 12.H | `[FACE]` `[KINETIC TEXT]` Hook band with the question. *Voice: curious, bright.* | India's top defence research body has a new chief, from our own Hyderabad! Evaru aayana? |
+| 12.1 | `[STORY SCENE]` Point 1 card + animated cartoon scene, keywords landing on their words. | The Centre has appointed Jagannath Nayak as the new Chairman of the Defence Research and Development Organisation. |
+| 12.2 | `[STORY SCENE]` Point 2 card + animated cartoon scene, keywords landing on their words. | He was the Director General of Missiles and Strategic Systems, the DRDO cluster based in Hyderabad. |
+| 12.3 | `[STORY SCENE]` Point 3 card + animated cartoon scene, keywords landing on their words. | The post had been held on an interim basis for about six months by the Defence Secretary. |
+| 12.4 | `[STORY SCENE]` Point 4 card + animated cartoon scene, keywords landing on their words. | Now the two roles are separate: Nayak is a full-time chairman, and the Defence Secretary remains Secretary of the department. |
+| 12.5 | `[STORY SCENE]` Point 5 card + animated cartoon scene, keywords landing on their words. | DRDO was formed in nineteen fifty-eight, and it works under the Ministry of Defence. |
+| 12.6 | `[FACE]` `[KINETIC TEXT]` Red band "PRELIMS TRAP". *Voice: slower.* | Prelims trap: DRDO is under the Ministry of Defence, while ISRO is under the Department of Space. Ee rendu kalapakandi! |
 | 12.C | `[FACE]` Follow band. *Voice: warm.* | Two stories every day for your Prelims. Rendu stories, prathi roju! Follow cheyyandi. |
 
-*105 words · about 44 s*
+*132 words · about 55 s*
 
-**YouTube Shorts title:** 4 Places in News: How Many Do You Know? #UPSC #Shorts
+**YouTube Shorts title:** DRDO Gets a Full-Time Chief From Hyderabad? #UPSC #Shorts
