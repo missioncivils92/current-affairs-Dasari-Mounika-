@@ -1,12 +1,13 @@
 #!/bin/bash
 # Cinematic reel compose (owner, 6 Dec 2026: "edit in this format, lively" + "keep my face bright").
+# Owner, 6 Dec (2nd note): "my face is really very dull" -> stronger lift: gamma 1.35, warm balance, soft face light.
 # Lays the hook and trap camera takes into the top 1080x1500 of the rendered slides with the bright-face grade
 # from short-ganga-story/compose-bright.sh, and muxes the voice + music mix.
 # usage: compose-reel.sh slides.mp4 mix.wav out.mp4 mask.png HOOK hss hd TRAP tss td tstart
 set -e
 S=$1 A=$2 O=$3 M=$4 H=$5 HS=$6 HD=$7 T=$8 TS=$9 TD=${10} T0=${11}
-G="scale=1080:-2,crop=1080:1500:0:200,curves=master='0/0 0.25/0.33 0.5/0.62 0.75/0.85 1/1',eq=saturation=1.12:contrast=1.02,unsharp=5:5:0.6"
-L="curves=master='0/0.03 0.3/0.42 0.6/0.74 1/1',colorbalance=rm=0.02:bm=-0.015"
+G="scale=1080:-2,crop=1080:1500:0:200,eq=gamma=1.35:brightness=0.04:saturation=1.2:contrast=1.05,curves=master='0/0.02 0.3/0.45 0.6/0.78 1/1',colorbalance=rs=0.04:gs=0.01:bs=-0.03:rm=0.03:bm=-0.02,unsharp=5:5:0.5"
+L="curves=master='0/0.01 0.5/0.56 1/1'"
 TE=$(echo "$T0+$TD" | bc)
 ffmpeg -v error -y -i "$S" -ss $HS -t $HD -i "$H" -ss $TS -t $TD -i "$T" -i "$A" -loop 1 -i "$M" -filter_complex \
 "[4:v]format=gray,scale=1080:1500,split=2[k1][k2];\
