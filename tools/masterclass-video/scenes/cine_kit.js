@@ -69,3 +69,23 @@ function logoReveal(ctx, s, t0 = 0) {
   }
   dust(ctx, s.t, 30, [0, 400, W, 1000], 0.35); vignette(ctx, 0.55);
 }
+// [FACE] row of a cinematic reel: the camera fills the top 1080×1500 (compose lays it in); a keyword band sits below.
+// trap = true turns the band alert red (§6.5: red only for Prelims Trap cards).
+function faceBand(ctx, s, lines, trap = false) {
+  vBase(ctx); camSpace(ctx, CAM_FACE);
+  ctx.fillStyle = trap ? 'rgba(60,8,12,0.96)' : 'rgba(11,8,32,0.94)'; ctx.fillRect(0, CAM_FACE, W, H - CAM_FACE);
+  ctx.fillStyle = trap ? '#E5484D' : '#F5D300'; ctx.fillRect(0, CAM_FACE, W, 10);
+  let y = CAM_FACE + 60;
+  lines.forEach(([t, col, size, at], i) => {
+    y += size + 30; const yy = y, k = bounce(s.t, (at ?? 0.2 + i * 0.5) - 0.1); if (k <= 0) return;
+    ctx.save(); ctx.translate(W / 2, yy - size * 0.35); ctx.scale(k, k);
+    kt(ctx, t, 0, size * 0.35, { font: F.ui(size, 900), color: col, align: 'center' }); ctx.restore();
+  });
+}
+// a small chip that slides in mid-scene with a second fact (keeps long rows moving)
+function factChip(ctx, s, text, y, at, col = '#F5D300') {
+  const k = easeOut(span(s.t, at, at + 0.5)); if (k <= 0) return;
+  ctx.save(); ctx.globalAlpha = k; ctx.font = F.ui(40, 900); const w = ctx.measureText(text).width + 70, x = (W - w) / 2 + (1 - k) * 80;
+  ctx.fillStyle = 'rgba(10,12,18,0.82)'; rr(ctx, x, y, w, 76, 38); ctx.fill(); ctx.strokeStyle = col; ctx.lineWidth = 3; rr(ctx, x, y, w, 76, 38); ctx.stroke();
+  ctx.fillStyle = col; ctx.textAlign = 'center'; ctx.fillText(text, x + w / 2, y + 52); ctx.restore();
+}
