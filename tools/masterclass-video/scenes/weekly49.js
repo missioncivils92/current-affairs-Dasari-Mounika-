@@ -275,9 +275,51 @@ SCENES.S047 = trap('The HDI uses GDP per capita', 'It uses Gross National Income
 
 // ---------- 5 · DGP ----------
 SCENES.S050 = title(5, 'The Supreme Court tightens the rules for choosing a DGP', 'pol', '1 Dec 2026 · directions for every state');
+// Our own drawing of the Supreme Court building (no photo): it assembles piece by piece, then the scene hands over to the map.
+function scBuilding(ctx, s) {
+  const t = s.t, rise = k => easeOut(span(t, k, k + 0.8));
+  ctx.save(); push(ctx, s, 0.06);
+  sky(ctx, '#7CC6EE', '#E3F4FB', H * 0.68); cloud(ctx, 260 + t * 8, 150, 1.1); cloud(ctx, 1450 - t * 6, 120, 0.9);
+  ground(ctx, H * 0.68, '#9ED36A', '#6FAF45');
+  const cx = 960, base = 735, cream = '#F3E6CF', sand = '#B5543C', line = '#5B3A2A';
+  const block = (x, y, w, h, fill, k) => { if (k <= 0) return; ctx.save(); ctx.fillStyle = fill; ctx.strokeStyle = line; ctx.lineWidth = 4; ctx.fillRect(x, y + h * (1 - k), w, h * k); ctx.strokeRect(x, y + h * (1 - k), w, h * k); ctx.restore(); };
+  // long wings (left and right), red sandstone plinth, cream upper floors, window rows
+  const kw = rise(0.2);
+  [[cx - 760, 520], [cx + 240, 520]].forEach(([x, w]) => {
+    block(x, base - 40, w, 40, sand, kw); block(x, base - 190, w, 150, cream, kw);
+    if (kw > 0.95) { ctx.fillStyle = '#7A5A44'; for (let i = 0; i < 12; i++) { const wx = x + 20 + i * 42; ctx.fillRect(wx, base - 170, 18, 40); ctx.fillRect(wx, base - 110, 18, 40); } }
+  });
+  // central block with the colonnaded porch
+  const kc = rise(0.5); block(cx - 260, base - 60, 520, 60, sand, kc); block(cx - 240, base - 260, 480, 200, cream, kc);
+  if (kc > 0.95) {
+    ctx.fillStyle = '#FFF8EA'; ctx.strokeStyle = line; ctx.lineWidth = 3;
+    for (let i = 0; i < 9; i++) { const px = cx - 200 + i * 50; ctx.fillRect(px, base - 230, 16, 170); ctx.strokeRect(px, base - 230, 16, 170); }
+    ctx.fillStyle = cream; ctx.beginPath(); ctx.moveTo(cx - 250, base - 260); ctx.lineTo(cx, base - 330); ctx.lineTo(cx + 250, base - 260); ctx.closePath(); ctx.fill(); ctx.stroke();
+  }
+  // the dark dome drops into place, with its drum and finial
+  const kd = easeOut(span(t, 0.9, 1.6));
+  if (kd > 0) { ctx.save(); ctx.translate(0, (1 - kd) * -260); ctx.globalAlpha = kd;
+    ctx.fillStyle = cream; ctx.strokeStyle = line; ctx.lineWidth = 4; ctx.fillRect(cx - 95, base - 400, 190, 80); ctx.strokeRect(cx - 95, base - 400, 190, 80);
+    ctx.fillStyle = '#2E3A3A'; ctx.beginPath(); ctx.moveTo(cx - 110, base - 400); ctx.bezierCurveTo(cx - 110, base - 520, cx - 30, base - 560, cx, base - 565); ctx.bezierCurveTo(cx + 30, base - 560, cx + 110, base - 520, cx + 110, base - 400); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#C9A227'; ctx.fillRect(cx - 5, base - 615, 10, 52); ctx.beginPath(); ctx.arc(cx, base - 620, 10, 0, 7); ctx.fill(); ctx.restore(); }
+  // flag on the dome, lawn, fountain, bushes
+  if (t > 1.6) { pole(ctx, cx + 170, base - 470, 210); flagIndia(ctx, cx + 175, base - 470 + Math.sin(t * 3) * 3, 96); }
+  const kl = rise(1.2); if (kl > 0) { ctx.save(); ctx.globalAlpha = kl;
+    ctx.fillStyle = '#8A8A8A'; ctx.beginPath(); ctx.ellipse(cx, 875, 220, 50, 0, 0, 7); ctx.fill(); ctx.fillStyle = '#5FA8D3'; ctx.beginPath(); ctx.ellipse(cx, 870, 190, 38, 0, 0, 7); ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,0.9)'; ctx.lineWidth = 5; for (let i = -3; i <= 3; i++) { const h = 70 + 18 * Math.sin(t * 6 + i); ctx.beginPath(); ctx.moveTo(cx, 866); ctx.quadraticCurveTo(cx + i * 20, 866 - h, cx + i * 38, 866 - 10); ctx.stroke(); }
+    [[170, 790], [520, 780], [1300, 780], [1650, 790]].forEach(([x, y]) => bush(ctx, x, y, 1.1)); ctx.restore(); }
+  ctx.restore();
+  // labels (outside the push so text stays sharp)
+  exChip(ctx, 'SUPREME COURT OF INDIA · NEW DELHI', 72, 50, '#FFFFFF', INK, 40, eia(s, 0.08));
+  kt(ctx, 'Illustration · our own drawing', 1848, 1052, { font: F.ui(22, 700), color: 'rgba(0,0,0,0.55)', align: 'right' });
+  pp(ctx, s, 0.22, 410, 935, 1100, 110, YEL, [['1 Dec 2026 · 3-judge Bench · CJI Surya Kant', 38, INK]]);
+}
 SCENES.S051 = (ctx, s) => {
+  const cut = T(s, 0.6);
+  if (s.t < cut) { scBuilding(ctx, s); return; }
   SCENES.M1(ctx, s);
-  pp(ctx, s, 0.3, 1370, 150, 500, 280, '#FFFFFF', [['1 Dec 2026', 34, VIO], ['3-judge Bench · CJI Surya Kant', 38, INK], ['Odisha DGP case → directions for all states', 32, INK, 800]], { bar: YEL });
+  const fade = span(s.t, cut, cut + 0.5); if (fade < 1) { ctx.save(); ctx.globalAlpha = 1 - fade; scBuilding(ctx, s); ctx.restore(); }
+  pp(ctx, s, 0.62, 1370, 150, 500, 280, '#FFFFFF', [['1 Dec 2026', 34, VIO], ['3-judge Bench · CJI Surya Kant', 38, INK], ['Odisha DGP case → directions for all states', 32, INK, 800]], { bar: YEL });
 };
 SCENES.S052 = (ctx, s) => {
   const c = PAL.pol; exSlide(ctx, c, null, null); head(ctx, s, c, 'THE NEW ORDER OF CHOICE', 'No combined list of senior and junior officers');
@@ -472,6 +514,6 @@ MCQS.forEach(m => { const id = 'S' + String(m.n).padStart(2, '0'); SCENES[id + '
 // The channel handle sits bottom-left (story49 override); on FACE rows that strip holds the lower-third, so only the logo shows there.
 function brand(ctx) {
   const r = (typeof TL !== 'undefined' && typeof GT !== 'undefined') ? TL.rows.find(x => GT >= x.start && GT < x.end) : null;
-  if (r && (r.layout === 'FACE' || /^S3\d\d$/.test(r.scene))) return; // story scenes: keep the drawing clean
+  if (r && (r.layout === 'FACE' || /^S3\d\d$/.test(r.scene) || (r.scene === 'S051' && GT < r.start + (r.end - r.start) * 0.6))) return; // story scenes: keep the drawing clean
   exLogo(ctx, 70, H - 62, 38); kt(ctx, '@decodeupscwithmounika', 122, H - 52, { font: F.ui(26, 800), color: '#FFFFFF', shadow: 8 });
 }
