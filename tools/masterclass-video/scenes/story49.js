@@ -31,7 +31,7 @@ function hand2(ctx, x, y, s, flip, k) {                     // an open palm (gen
   ctx.restore();
 }
 
-SCENES.S101 = (ctx, s) => {                                   // Parliament votes
+SCENES.S301 = (ctx, s) => {                                   // Parliament votes
   ctx.save(); push(ctx, s, 0.04); ctx.fillStyle = '#F2E6CF'; ctx.fillRect(0, 0, W, H);
   ctx.fillStyle = '#E3D2B0'; for (let x = 0; x < W; x += 120) ctx.fillRect(x, 0, 6, 560);
   headsArc(ctx, W / 2, 1180, 360, 5, '#2E7D4F', s.t);
@@ -43,7 +43,7 @@ SCENES.S101 = (ctx, s) => {                                   // Parliament vote
   brand(ctx);
 };
 
-SCENES.S102 = (ctx, s) => {                                   // up to 850 seats
+SCENES.S302 = (ctx, s) => {                                   // up to 850 seats
   ctx.save(); push(ctx, s, 0.04); ctx.fillStyle = '#EFF4EA'; ctx.fillRect(0, 0, W, H);
   // 543 today (dark) · +50% ≈ 815 (light, grows on "every") · the new ceiling of 850 shown as outlined seats (on "maximum")
   const cols = 34, tot = 850, grow = span(s.t, Q(s, 'every', 9) - 0.2, Q(s, 'every', 9) + 2.2), shown = 543 + Math.round(272 * grow), ceil = eia(s, Q(s, 'maximum', 2));
@@ -70,13 +70,13 @@ function stall(ctx, s, k) {                                 // market stall, sho
   const by = 300 + 120 * k + Math.sin(s.t * 1.5) * 8; ctx.strokeStyle = INKS; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(1450, by + 110); ctx.lineTo(1450, 790); ctx.stroke();
   ctx.fillStyle = '#E5484D'; ctx.beginPath(); ctx.ellipse(1450, by, 95, 115, 0, 0, 7); ctx.fill(); ctx.stroke(); kt(ctx, 'PRICES', 1450, by + 14, { font: F.ui(40, 900), color: '#FFFFFF', align: 'center' });
 }
-SCENES.S103 = (ctx, s) => {
+SCENES.S303 = (ctx, s) => {
   ctx.save(); push(ctx, s, 0.04); stall(ctx, s, 0); ctx.restore();
   slam(ctx, s, 'REPO: 5.50% → 6%', W / 2, 150, Q(s, 'raised', 2), { size: 100 });
   hand(ctx, s, '+50 basis points', 1500, 560, Q(s, 'basis', 4), { size: 60, align: 'center' });
   brand(ctx);
 };
-SCENES.S104 = (ctx, s) => {
+SCENES.S304 = (ctx, s) => {
   const k = easeOut(span(s.t, Q(s, 'growth', 6) - 3, Q(s, 'growth', 6)));
   ctx.save(); push(ctx, s, 0.04); stall(ctx, s, k);
   if (k > 0.2) { ctx.save(); ctx.globalAlpha = Math.min(1, k * 2); ctx.fillStyle = '#F5D300'; rr(ctx, 1360, 700, 180, 54, 10); ctx.fill(); kt(ctx, 'REPO 6%', 1450, 740, { font: F.ui(32, 900), color: INKS, align: 'center' }); ctx.restore(); }
@@ -86,7 +86,7 @@ SCENES.S104 = (ctx, s) => {
   brand(ctx);
 };
 
-SCENES.S105 = (ctx, s) => {                                   // the Ganga splits at Farakka
+SCENES.S305 = (ctx, s) => {                                   // the Ganga splits at Farakka
   ctx.save(); push(ctx, s, 0.04); sky(ctx, '#9FD8F2', '#E6F6FC', 380); ground(ctx, 380);
   ctx.lineCap = 'round'; const flow = (pts, w) => { ctx.strokeStyle = '#4A90C2'; ctx.lineWidth = w; ctx.beginPath(); pts.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.stroke(); ctx.strokeStyle = 'rgba(255,255,255,0.6)'; ctx.lineWidth = 5; ctx.setLineDash([26, 36]); ctx.lineDashOffset = -s.t * 100; ctx.stroke(); ctx.setLineDash([]); };
   flow([[-40, 560], [760, 600], [1960, 640]], 140); flow([[640, 610], [520, 820], [470, 1120]], 70);
@@ -101,7 +101,7 @@ SCENES.S105 = (ctx, s) => {                                   // the Ganga split
   brand(ctx);
 };
 
-SCENES.S106 = (ctx, s) => {                                   // the HDI staircase
+SCENES.S306 = (ctx, s) => {                                   // the HDI staircase
   ctx.save(); push(ctx, s, 0.04); ctx.fillStyle = '#F4F0FA'; ctx.fillRect(0, 0, W, H);
   const steps = [['LOW', '#C0392B'], ['MEDIUM', '#E67E22'], ['HIGH', '#27AE60'], ['VERY HIGH', '#2E86DE']];
   steps.forEach(([l, c], i) => { const x = 260 + i * 360, h = 140 + i * 130; ctx.fillStyle = c; ctx.fillRect(x, 1080 - h, 360, h); kt(ctx, l, x + 180, 1080 - h + 60, { font: F.ui(40, 900), color: '#FFFFFF', align: 'center' }); });
@@ -120,13 +120,13 @@ function office(ctx, s) {
   [[200, 'LEVEL 15', '#F59E0B'], [420, 'LEVEL 15', '#F59E0B'], [730, 'LEVEL 16', '#4ADE80'], [950, 'LEVEL 16', '#4ADE80'], [1170, 'LEVEL 16', '#4ADE80']].forEach(([x, l, c], i) => {
     figure(ctx, x, 1030, { s: 1.05, shirt: '#C2A36B', lower: '#7A6A4F', mood: 'neutral', look: 1, t: s.t + i }); policeCap(ctx, x, 1030, 1.05); badge(ctx, l, x, 820, c); });
 }
-SCENES.S107 = (ctx, s) => {
+SCENES.S307 = (ctx, s) => {
   ctx.save(); push(ctx, s, 0.04); office(ctx, s); ctx.restore();
   hand(ctx, s, 'no mixed list to UPSC', W / 2, 300, Q(s, 'mixed', 1.5), { size: 64, align: 'center' });
   slam(ctx, s, 'LEVEL 16 FIRST', W / 2, 150, Q(s, 'considered', 5), { size: 108 });
   brand(ctx);
 };
-SCENES.S108 = (ctx, s) => {
+SCENES.S308 = (ctx, s) => {
   ctx.save(); push(ctx, s, 0.04); office(ctx, s); ctx.restore();
   hand(ctx, s, 'police = State List, entry 2', W / 2, 300, Q(s, 'police', 1), { size: 64, align: 'center' });
   slam(ctx, s, 'NO "ACTING DGP"', W / 2, 150, Q(s, 'repeated', 8), { size: 108, color: '#B91C1C' });
@@ -134,7 +134,7 @@ SCENES.S108 = (ctx, s) => {
   brand(ctx);
 };
 
-SCENES.S109 = (ctx, s) => {                                   // escort through Hormuz
+SCENES.S309 = (ctx, s) => {                                   // escort through Hormuz
   ctx.save(); push(ctx, s, 0.04); sky(ctx, '#F6B26B', '#FCE5CD', 520); sun(ctx, 1600, 400, 70, s.t); water(ctx, 520, 560, s.t, '#2F6E9E', '#1D4E79');
   const dx = (s.t * 18) % 200;
   ctx.save(); ctx.translate(820 + dx, 760); ctx.fillStyle = '#7B241C'; ctx.beginPath(); ctx.moveTo(-420, -40); ctx.lineTo(420, -40); ctx.lineTo(380, 50); ctx.lineTo(-400, 50); ctx.closePath(); ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INKS; ctx.stroke();
@@ -150,7 +150,7 @@ SCENES.S109 = (ctx, s) => {                                   // escort through 
   brand(ctx);
 };
 
-SCENES.S110 = (ctx, s) => {                                  // henna
+SCENES.S310 = (ctx, s) => {                                  // henna
   ctx.save(); push(ctx, s, 0.04); ctx.fillStyle = '#FBEFE3'; ctx.fillRect(0, 0, W, H);
   ctx.fillStyle = '#F3D9C0'; for (let i = 0; i < 12; i++) { ctx.beginPath(); ctx.arc(160 * i + 80, 1040, 60, 0, 7); ctx.fill(); }
   const k = span(s.t, Q(s, 'henna', 6) - 1, Q(s, 'henna', 6) + 5);
@@ -161,7 +161,7 @@ SCENES.S110 = (ctx, s) => {                                  // henna
   brand(ctx);
 };
 
-SCENES.S111 = (ctx, s) => {                                  // the HIV-2 test
+SCENES.S311 = (ctx, s) => {                                  // the HIV-2 test
   ctx.save(); push(ctx, s, 0.04); ctx.fillStyle = '#EAF4F4'; ctx.fillRect(0, 0, W, H); ctx.fillStyle = '#B8C7C9'; ctx.fillRect(0, 760, W, 320); ctx.fillStyle = '#9AAEB0'; ctx.fillRect(0, 760, W, 22);
   figure(ctx, 640, 1040, { s: 1.05, shirt: '#FFFFFF', lower: '#34495E', mood: 'happy', look: 1, armR: -1.2, t: s.t });
   ctx.fillStyle = '#E2E8F0'; rr(ctx, 900, 520, 420, 240, 18); ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INKS; ctx.stroke(); kt(ctx, 'PCR', 980, 600, { font: F.ui(44, 900), color: INKS });
@@ -174,7 +174,7 @@ SCENES.S111 = (ctx, s) => {                                  // the HIV-2 test
   brand(ctx);
 };
 
-SCENES.S112 = (ctx, s) => {                                  // Nagaland and the hornbill
+SCENES.S312 = (ctx, s) => {                                  // Nagaland and the hornbill
   ctx.save(); push(ctx, s, 0.04); sky(ctx, '#A7D8F0', '#EAF7FB', 600); hills(ctx, 640, '#5E9E5A'); hills(ctx, 760, '#3F7D3B'); ground(ctx, 760, '#4F8F45', '#3B6E33');
   ctx.strokeStyle = '#5B3A1E'; ctx.lineWidth = 26; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(900, 720); ctx.quadraticCurveTo(1300, 640, 1900, 680); ctx.stroke();
   ctx.save(); ctx.translate(1380, 600 + Math.sin(s.t * 2) * 3);
