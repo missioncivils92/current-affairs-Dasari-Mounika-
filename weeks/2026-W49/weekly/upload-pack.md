@@ -37,7 +37,7 @@ Earlier episodes in this story:
 
 Sources: Lok Sabha and Rajya Sabha proceedings (1 and 3 Dec); RBI Monetary Policy Statement (4 Dec); MoSPI GDP release (30 Nov); Ministry of External Affairs (1 Dec); UNDP Human Development Report 2026; Supreme Court of India, judgment of 1 Dec 2026; Indian Navy (2 Dec); UNESCO Intangible Cultural Heritage, 21st session (3 Dec); ICMR; AP State Election Commission; Ministry of Mines.
 
-Image credits: New Parliament House, Lok Sabha and Rajya Sabha chambers, Padma river, INS Vikrant (Indian Navy): Wikimedia Commons. RBI building: Source: Reserve Bank of India. Kisama Heritage Village: © Tourism Nagaland. Maps: our own, Survey of India outline.
+Image credits: New Parliament House, Lok Sabha and Rajya Sabha chambers, Padma river, INS Vikrant (Indian Navy): Wikimedia Commons. RBI building: Source: Reserve Bank of India. Kisama Heritage Village: © Tourism Nagaland. Supreme Court building: our own illustration. Maps: our own, Survey of India outline.
 
 📄 PDF notes + all 11 MCQs with answers: [PDF link]
 💬 Telegram: [Telegram link]
