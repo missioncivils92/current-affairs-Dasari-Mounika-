@@ -137,5 +137,5 @@ for r in R:
     f"🎥 **Point 6, the trap (camera):** {r['trap'][0]}", '', f"<span class='te'>{r['trap'][1]}</span>", '',
     f"🎥 **Close (camera):** {CLOSE[0]}", '', f"<span class='te'>{CLOSE[1]}</span>", '', '<div style="page-break-after: always"></div>', '']
 open('04-shorts-pack.md', 'w').write('\n'.join(master))
-open('recording-script.md', 'w').write('\n'.join(rec))
+pass  # recording PDFs: camera-lines.md + voice-over-script.md
 print('ok')
