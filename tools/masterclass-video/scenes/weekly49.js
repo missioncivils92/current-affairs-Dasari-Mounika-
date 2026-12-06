@@ -12,7 +12,7 @@ const LABEL = { eco: 'ECONOMY', pol: 'POLITY & GOVERNANCE', soc: 'SOCIETY & DEVE
 const GRP = { soc: 'pol', def: 'world', cul: 'pol', days: 'pol', misc: 'world', vault: 'trap' };
 const pal = g => PAL[g] || PAL[GRP[g]];
 const bnc = (t, a, d = 0.6) => { const x = clamp((t - a) / d); return x <= 0 ? 0 : easeOut(x) + 0.12 * Math.sin(x * Math.PI); };
-const T = (s, f) => s.d * f;
+const T = (s, f) => f <= 0.1 ? Math.min(s.d * f, 0.3 + f * 3) : s.d * f; // first items land at once: no blank opening seconds
 
 // ---------- building blocks ----------
 function zoom(ctx, k, cx, cy, fn) { if (k <= 0) return; ctx.save(); ctx.translate(cx, cy); ctx.scale(k, k); ctx.translate(-cx, -cy); fn(); ctx.restore(); }
@@ -21,7 +21,7 @@ function box(ctx, x, y, w, h, fill, lines, o = {}) {
   const left = o.left, pad = o.pad ?? 26; let total = 0; const L = [];
   for (const [t, z, c, wt] of lines) { ctx.save(); ctx.font = F.ui(z, wt || 900); const n = wrap(ctx, t, w - pad * 2).length; ctx.restore(); L.push([t, z, c, wt, n]); total += n * z * 1.18 + z * 0.25; }
   let yy = y + (o.top ?? Math.max(pad, (h - total) / 2));
-  for (const [t, z, c, wt, n] of L) { yy += z * 0.95; kt(ctx, t, left ? x + pad : x + w / 2, yy, { font: F.ui(z, wt || 900), color: c, align: left ? 'left' : 'center', maxW: w - pad * 2, lh: z * 1.18 }); yy += (n - 1) * z * 1.18 + z * 0.4; }
+  for (let [t, z, c, wt, n] of L) { if (fill === GRN && c === VIO) c = '#053B2C'; yy += z * 0.95; kt(ctx, t, left ? x + pad : x + w / 2, yy, { font: F.ui(z, wt || 900), color: c, align: left ? 'left' : 'center', maxW: w - pad * 2, lh: z * 1.18 }); yy += (n - 1) * z * 1.18 + z * 0.4; }
 }
 function arrowR(ctx, x1, y, x2, a, col = '#FFFFFF') { if (a <= 0) return; ctx.save(); ctx.globalAlpha *= a; ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(x1, y); ctx.lineTo(x2 - 18, y); ctx.stroke(); ctx.beginPath(); ctx.moveTo(x2, y); ctx.lineTo(x2 - 26, y - 16); ctx.lineTo(x2 - 26, y + 16); ctx.fill(); ctx.restore(); }
 function head(ctx, s, c, label, sub) { exChip(ctx, label, 72, 44, '#FFFFFF', c.ink, 34, eia(s, 0.05)); if (sub) kt(ctx, sub, 76, 168, { font: F.ui(34, 700), color: 'rgba(255,255,255,0.9)', maxW: 1776, alpha: eia(s, 0.2) }); }
@@ -195,7 +195,7 @@ function seatBars(ctx, s, c, label, f0) {
   vbars(ctx, s, 170, 870, 15, 300, 60, [['AP today', 25, '25', '#FFFFFF'], ['AP about', 38, '38', TEAL], ['TG today', 17, '17', '#FFFFFF'], ['TG about', 26, '26', TEAL]], f0, 0.1);
   kt(ctx, 'Reported projections · the Delimitation Commission fixes the final numbers', 72, 985, { font: F.ui(32, 800), color: YEL, alpha: eia(s, T(s, f0 + 0.4)) });
 }
-SCENES.S015 = (ctx, s) => seatBars(ctx, s, PAL.aptg, 'TELUGU STATES LENS', 0.2);
+SCENES.S015 = (ctx, s) => seatBars(ctx, s, PAL.aptg, 'TELUGU STATES LENS', 0.03);
 SCENES.S016 = (ctx, s) => {
   const c = PAL.pol; exSlide(ctx, c, null, null); head(ctx, s, c, 'NOT LAW YET', 'Proviso to Article 368(2): it changes the representation of states');
   flow(ctx, s, [{ f: 0.0, lines: [['✓ Done', 38, '#059669'], ['Both Houses of Parliament', 40, INK]] },
@@ -241,7 +241,7 @@ SCENES.S031 = (ctx, s) => {
 SCENES.S032 = (ctx, s) => SCENES.M2(ctx, s);
 SCENES.S033 = (ctx, s) => {
   const c = PAL.world; exSlide(ctx, c, null, null); head(ctx, s, c, 'THE SHARING FORMULA AT FARAKKA', 'Lean season, 1 January – 31 May · in 10-day periods');
-  const rows = [[0.12, 'Flow at Farakka 70,000 cusecs or less', 'India 50%  ·  Bangladesh 50%'], [0.32, '70,000 – 75,000 cusecs', 'Bangladesh 35,000  ·  India the rest'], [0.52, 'More than 75,000 cusecs', 'India 40,000  ·  Bangladesh the rest']];
+  const rows = [[0.03, 'Flow at Farakka 70,000 cusecs or less', 'India 50%  ·  Bangladesh 50%'], [0.32, '70,000 – 75,000 cusecs', 'Bangladesh 35,000  ·  India the rest'], [0.52, 'More than 75,000 cusecs', 'India 40,000  ·  Bangladesh the rest']];
   rows.forEach(([f, a, b], i) => { pp(ctx, s, f, 72, 230 + i * 175, 800, 150, '#FFFFFF', [[a, 38, INK]]); pp(ctx, s, f + 0.04, 912, 230 + i * 175, 936, 150, YEL, [[b, 42, INK]]); });
   pp(ctx, s, 0.75, 72, 790, 1776, 190, '#E0F2FE', [['West Bengal has a big say in any renewal', 42, INK], ['as on the Teesta deal, pending since 2011', 36, VIO, 800]]);
   source(ctx, s, 'Ganges Water Sharing Treaty, 1996 (MEA)');
@@ -277,7 +277,7 @@ SCENES.S047 = trap('The HDI uses GDP per capita', 'It uses Gross National Income
 SCENES.S050 = title(5, 'The Supreme Court tightens the rules for choosing a DGP', 'pol', '1 Dec 2026 · directions for every state');
 SCENES.S051 = (ctx, s) => {
   SCENES.M1(ctx, s);
-  pp(ctx, s, 0.3, 1330, 740, 560, 300, '#FFFFFF', [['1 Dec 2026', 34, VIO], ['3-judge Bench · CJI Surya Kant', 38, INK], ['Odisha DGP case → directions for all states', 32, INK, 800]], { bar: YEL });
+  pp(ctx, s, 0.3, 1370, 150, 500, 280, '#FFFFFF', [['1 Dec 2026', 34, VIO], ['3-judge Bench · CJI Surya Kant', 38, INK], ['Odisha DGP case → directions for all states', 32, INK, 800]], { bar: YEL });
 };
 SCENES.S052 = (ctx, s) => {
   const c = PAL.pol; exSlide(ctx, c, null, null); head(ctx, s, c, 'THE NEW ORDER OF CHOICE', 'No combined list of senior and junior officers');
@@ -293,7 +293,7 @@ SCENES.S053 = (ctx, s) => grid(ctx, s, PAL.pol, 'THE STATIC BASE · PRAKASH SING
   [0.45, '#FFFFFF', [['Police Establishment Board', 38, INK], ['transfers', 32, VIO]]],
   [0.53, '#FFFFFF', [['Police Complaints Authorities', 40, INK]]],
   [0.68, '#E9D5FF', [['2018: names to UPSC 3 months before the vacancy', 34, INK]]],
-  [0.0, '#FFE4E6', [['Police: State List, entry 2', 36, INK], ['no "acting DGP"', 34, RED]]],
+  [0.85, '#FFE4E6', [['Police: State List, entry 2', 36, INK], ['no "acting DGP"', 34, RED]]],
 ], 4, 330);
 SCENES.S057 = trap('UPSC appoints the state DGP', 'UPSC only prepares the panel of three; the state government makes the appointment');
 
@@ -325,7 +325,7 @@ SCENES.S063 = (ctx, s) => dilemma(ctx, s, PAL.world, 'TWO HALVES OF ONE STORY',
 SCENES.S067 = (ctx, s) => {
   exSlide(ctx, PAL.trap, null, null); exChip(ctx, 'PRELIMS TRAP · LEARN THEM TOGETHER', 72, 50, '#FFFFFF', '#B91C1C', 44, eia(s, 0.05));
   [['Army Day', '15 January'], ['Air Force Day', '8 October'], ['Navy Day', '4 December']].forEach(([a, b], i) =>
-    pp(ctx, s, 0.15 + i * 0.22, 72 + i * 600, 300, 576, 460, i === 2 ? YEL : '#FFFFFF', [[a, 48, VIO], [b, 64, INK]]));
+    pp(ctx, s, 0.04 + i * 0.25, 72 + i * 600, 300, 576, 460, i === 2 ? YEL : '#FFFFFF', [[a, 48, VIO], [b, 64, INK]]));
 };
 
 // ---------- 7 · Henna ----------
@@ -386,7 +386,7 @@ SCENES.S092 = (ctx, s) => {
   pp(ctx, s, 0.75, 990, 700, 860, 230, '#FFFFFF', [['It led to the', 32, VIO], ['Environment (Protection) Act, 1986', 40, INK]]);
 };
 SCENES.S093 = (ctx, s) => grid(ctx, s, PAL.pol, '3 DECEMBER · INTERNATIONAL DAY OF PERSONS WITH DISABILITIES', 'Rights of Persons with Disabilities Act, 2016', [
-  [0.25, YEL, [['Types of disability', 34, VIO], ['21', 110, INK], ['in the 2016 Act', 32, INK, 800]]],
+  [0.05, YEL, [['Types of disability', 34, VIO], ['21', 110, INK], ['in the 2016 Act', 32, INK, 800]]],
   [0.5, '#FFFFFF', [['under the 1995 Act', 34, VIO], ['7', 110, INK]]],
   [0.75, GRN, [['Government jobs reserved', 34, '#053B2C'], ['4%', 110, INK]]],
 ], 3, 500);
@@ -398,7 +398,7 @@ SCENES.S097 = trap('The Bhopal gas was chlorine or carbon monoxide', 'It was met
 
 // ---------- 10 · AP–TG Desk ----------
 SCENES.S100 = title(10, 'AP–TG Desk', 'aptg', 'Our seats · our local body elections · our beach-sand minerals');
-SCENES.S101 = (ctx, s) => seatBars(ctx, s, PAL.aptg, 'AP–TG DESK · 1 · OUR SEATS', 0.15);
+SCENES.S101 = (ctx, s) => seatBars(ctx, s, PAL.aptg, 'AP–TG DESK · 1 · OUR SEATS', 0.03);
 SCENES.S102 = (ctx, s) => {
   const c = PAL.aptg; exSlide(ctx, c, null, null); head(ctx, s, c, 'AP–TG DESK · 2 · AP LOCAL BODY ELECTIONS', 'Second phase complete');
   flow(ctx, s, [{ f: 0.03, lines: [['3 Dec · 1 p.m.', 38, VIO], ['Model Code of Conduct lifted', 40, INK]] },
@@ -409,7 +409,7 @@ SCENES.S102 = (ctx, s) => {
 };
 SCENES.S103 = (ctx, s) => {
   const c = PAL.aptg; exSlide(ctx, c, null, null); head(ctx, s, c, 'AP–TG DESK · 3 · CRITICAL MINERAL PROCESSING PARKS', 'Four states chosen by the Centre');
-  ['Andhra Pradesh', 'Gujarat', 'Maharashtra', 'Odisha'].forEach((n, i) => pp(ctx, s, 0.12 + i * 0.06, 72 + i * 450, 240, 420, 160, i === 0 ? YEL : '#FFFFFF', [[n, 40, INK]]));
+  ['Andhra Pradesh', 'Gujarat', 'Maharashtra', 'Odisha'].forEach((n, i) => pp(ctx, s, 0.02 + i * 0.08, 72 + i * 450, 240, 420, 160, i === 0 ? YEL : '#FFFFFF', [[n, 40, INK]]));
   pp(ctx, s, 0.5, 72, 450, 1776, 260, '#FFFFFF', [['AP park: from our beach sands', 36, VIO], ['rare earths · titanium · zirconium', 54, INK]]);
   pp(ctx, s, 0.8, 72, 750, 1776, 180, '#D1FAE5', [['Mines Ministry: AP at an advanced stage of securing land', 40, INK]]);
 };
@@ -472,6 +472,6 @@ MCQS.forEach(m => { const id = 'S' + String(m.n).padStart(2, '0'); SCENES[id + '
 // The channel handle sits bottom-left (story49 override); on FACE rows that strip holds the lower-third, so only the logo shows there.
 function brand(ctx) {
   const r = (typeof TL !== 'undefined' && typeof GT !== 'undefined') ? TL.rows.find(x => GT >= x.start && GT < x.end) : null;
-  if (r && r.layout === 'FACE') return;
+  if (r && (r.layout === 'FACE' || /^S3\d\d$/.test(r.scene))) return; // story scenes: keep the drawing clean
   exLogo(ctx, 70, H - 62, 38); kt(ctx, '@decodeupscwithmounika', 122, H - 52, { font: F.ui(26, 800), color: '#FFFFFF', shadow: 8 });
 }
