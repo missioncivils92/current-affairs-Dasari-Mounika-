@@ -18,5 +18,5 @@ for name, body, out in [('camera-lines', cam, 'Reels-Camera-Lines-Dec-2nd-Week.p
     open(name + '.md', 'w').write('\n'.join(body))
     html = os.path.abspath(f'../../../tools/pdf/{name}.html')
     subprocess.run(['pandoc', name + '.md', '-f', 'markdown-fancy_lists', '-t', 'html5', '-s', '--css', 'style.css', '--metadata', 'pagetitle=Decode UPSC reels', '-o', html], check=True)
-    subprocess.run(['node', 'render.js', html, os.path.abspath(out)], cwd='../../../tools/pdf', check=True); os.remove(html)
+    subprocess.run(['node', 'render.js', html, os.path.abspath(out), 'Week 49, 2026'], cwd='../../../tools/pdf', check=True); os.remove(html)
 print('ok')
