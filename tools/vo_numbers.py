@@ -91,16 +91,23 @@ def fmt(n):
 TOKEN = re.compile(r"[A-Za-z]+(?:-[A-Za-z]+)*")
 
 
-YEAR = re.compile(r"\b(nineteen|twenty|Nineteen|Twenty) (ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|"
-                  r"twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(one|two|three|four|five|six|seven|eight|nine))?\b")
+YEAR = re.compile(r"\b(seventeen|eighteen|nineteen|twenty|Seventeen|Eighteen|Nineteen|Twenty) (?:(?:oh|o)-(one|two|three|four|five|six|seven|eight|nine)\b|(ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|"
+                  r"twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:-(one|two|three|four|five|six|seven|eight|nine))?\b)")
+
+
+YEAR_H = re.compile(r"\b(seventeen|eighteen|nineteen|Seventeen|Eighteen|Nineteen) hundred and ([a-z]+(?:-[a-z]+)?)\b")
 
 
 def years(text):
-    """Spoken years: 'twenty twenty-six' -> 2026, 'nineteen sixty-seven' -> 1967."""
+    """Spoken years: 'twenty twenty-six' -> 2026, 'eighteen eighty-nine' -> 1889, 'nineteen oh-eight' -> 1908."""
     def rep(m):
-        tail = SIMPLE[m.group(2)] + (UNITS[m.group(3)] if m.group(3) else 0)
+        tail = UNITS[m.group(2)] if m.group(2) else SIMPLE[m.group(3)] + (UNITS[m.group(4)] if m.group(4) else 0)
         return str(SIMPLE[m.group(1).lower()] * 100 + tail)
-    return YEAR.sub(rep, text)
+    text = YEAR.sub(rep, text)
+    def rep2(m):                                                      # 'nineteen hundred and eight' -> 1908
+        v = value([m.group(2)])
+        return str(SIMPLE[m.group(1).lower()] * 100 + v[0]) if v and not v[1] and v[0] < 100 else m.group(0)
+    return YEAR_H.sub(rep2, text)
 
 
 def to_digits(text):
@@ -192,6 +199,12 @@ if __name__ == "__main__":
         "in January twenty twenty-six, the": "in January 2026, the",
         "the nineteen ninety-eight UN Declaration": "the 1998 UN Declaration",
         "two thousand rupees": "2,000 rupees",
+        "born in eighteen eighty-nine in": "born in 1889 in",
+        "April thirtieth, nineteen oh-eight,": "April 30th, 1908,",
+        "August eleventh, nineteen oh-eight.": "August 11th, 1908.",
+        "in nineteen fifty, the": "in 1950, the",
+        "April thirtieth, nineteen hundred and eight, he": "April 30th, 1908, he",
+        "nineteen hundred rupees": "1,900 rupees",
     }
     bad = 0
     for k, v in tests.items():

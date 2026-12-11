@@ -81,10 +81,10 @@
 
 ### Reel 10 · Fri 11 Dec · Khudiram Bose: Hanged at 18
 
-1. December third was the birth anniversary of Khudiram Bose, born in 107 in Midnapore district of Bengal.
-2. On April 30th, 1,908, he and Prafulla Chaki threw a bomb at a carriage in Muzaffarpur.
+1. December third was the birth anniversary of Khudiram Bose, born in 1889 in Midnapore district of Bengal.
+2. On April 30th, 1908, he and Prafulla Chaki threw a bomb at a carriage in Muzaffarpur.
 3. Their target was the magistrate Douglas Kingsford, but the carriage carried two British women, who were killed.
-4. Prafulla Chaki shot himself before arrest, and Khudiram was hanged on August 11th, 1,908.
+4. Prafulla Chaki shot himself before arrest, and Khudiram was hanged on August 11th, 1908.
 5. The investigation that followed led to the Alipore Bomb Case, in which Aurobindo Ghosh was tried and acquitted.
 
 ### Reel 11 · Sat 12 Dec · Will UPI Payments Have Charges From April?
