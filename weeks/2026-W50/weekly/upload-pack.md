@@ -1,7 +1,7 @@
 # W50 weekly: upload pack
 
 **Week covered:** Mon 7 – Sat 12 Dec 2026. **Release:** Sun 13 Dec 2026, 6:00 PM IST. **Length:** 22:08 (3.5 s logo intro + 21:56 + 8 s logo end card; light week; voice only, decision 56). Colourful theme (decision 57).
-**Files:** `Weekly-Dec-2nd-Week.mp4` (sent in chat), `Thumbnail-Weekly-Dec-2nd-Week.jpg` (1280×720, option A: "NIPAH IN TELANGANA" with the channel emblem as the hero; options B and C alongside; owner: no photo), `Weekly-Dec-2nd-Week-captions-EN.srt` (upload as English subtitles).
+**Files:** `Weekly-Dec-2nd-Week.mp4` (sent in chat), `Thumbnail-Weekly-Dec-2nd-Week.jpg` (1280×720, owner chose option C: navy and gold, "NIPAH · EU DEAL", the channel emblem as the hero; no photo), `Weekly-Dec-2nd-Week-captions-EN.srt` (upload as English subtitles).
 
 ## Title (pick one)
 
