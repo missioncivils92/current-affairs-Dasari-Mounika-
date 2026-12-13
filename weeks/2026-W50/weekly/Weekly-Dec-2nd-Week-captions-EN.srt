@@ -1,0 +1,1581 @@
+1
+00:00:00,100 --> 00:00:01,760
+Nipah reaches Telangana.
+
+2
+00:00:01,780 --> 00:00:05,121
+Telangana has reported its first Nipah
+outbreak,
+
+3
+00:00:05,141 --> 00:00:07,661
+in Jagtial and Karimnagar districts.
+
+4
+00:00:07,818 --> 00:00:11,728
+The state health bulletin of December 9th
+confirmed six cases,
+
+5
+00:00:11,748 --> 00:00:13,123
+including five deaths,
+
+6
+00:00:13,143 --> 00:00:18,194
+and nearly 700 people who came in contact
+with the patients are being monitored.
+
+7
+00:00:18,214 --> 00:00:22,314
+Officials suspect palm toddy that was
+contaminated by fruit bats.
+
+8
+00:00:22,334 --> 00:00:27,511
+A national joint outbreak response team from
+the Centre reviewed the situation and
+
+9
+00:00:27,531 --> 00:00:29,750
+said the outbreak is under control.
+
+10
+00:00:29,850 --> 00:00:31,496
+So what exactly is Nipah?
+
+11
+00:00:31,516 --> 00:00:36,027
+It is a zoonotic virus, which means it jumps
+from animals to people.
+
+12
+00:00:36,047 --> 00:00:39,759
+Its natural host is the fruit bat of the
+genus Pteropus,
+
+13
+00:00:39,779 --> 00:00:42,224
+the large bat we call the flying fox.
+
+14
+00:00:42,244 --> 00:00:44,490
+The bat itself does not fall sick;
+
+15
+00:00:44,510 --> 00:00:48,354
+it carries the virus and sheds it in its
+saliva and urine,
+
+16
+00:00:48,374 --> 00:00:52,419
+for example on fruit or on the sap collected
+from palm trees.
+
+17
+00:00:52,439 --> 00:00:57,150
+People can catch it from that contaminated
+food, from infected animals,
+
+18
+00:00:57,170 --> 00:01:00,349
+and then from one another through close
+contact,
+
+19
+00:01:00,369 --> 00:01:04,833
+which is why hospital staff and family
+caregivers are most at risk.
+
+20
+00:01:04,933 --> 00:01:08,181
+Now the history, because UPSC loves the
+"first".
+
+21
+00:01:08,201 --> 00:01:13,696
+Nipah was first identified in Malaysia in
+1999, in a village called Sungai Nipah,
+
+22
+00:01:13,716 --> 00:01:15,739
+which gave the virus its name.
+
+23
+00:01:15,759 --> 00:01:20,778
+There, pigs ate fruit dropped by bats and
+passed the virus to pig farmers.
+
+24
+00:01:20,798 --> 00:01:25,067
+In India, it first appeared in Siliguri in
+West Bengal in 2001,
+
+25
+00:01:25,087 --> 00:01:29,970
+then in Nadia in 2007, and Kerala has seen
+several outbreaks since 2018.
+
+26
+00:01:29,990 --> 00:01:34,075
+Telangana is the first state outside these
+two to report it.
+
+27
+00:01:34,175 --> 00:01:36,412
+Why does it worry doctors so much?
+
+28
+00:01:36,432 --> 00:01:40,261
+There is no approved vaccine and no specific
+medicine yet;
+
+29
+00:01:40,281 --> 00:01:42,186
+treatment is supportive care.
+
+30
+00:01:42,206 --> 00:01:46,566
+The World Health Organization puts the
+fatality rate at 40 to 75%,
+
+31
+00:01:46,586 --> 00:01:50,548
+and it lists Nipah among its priority
+diseases for research.
+
+32
+00:01:50,568 --> 00:01:56,123
+Samples in India are confirmed at the ICMR's
+National Institute of Virology in Pune,
+
+33
+00:01:56,143 --> 00:01:59,329
+one of India's highest-containment
+laboratories.
+
+34
+00:01:59,429 --> 00:02:02,817
+Mains Lens: Nipah is a textbook case for
+"One Health",
+
+35
+00:02:02,837 --> 00:02:07,550
+the idea that the health of people, animals
+and the environment are linked.
+
+36
+00:02:07,570 --> 00:02:11,526
+When forests shrink, bats come closer to
+farms and toddy palms,
+
+37
+00:02:11,546 --> 00:02:14,070
+and the virus gets more chances to jump.
+
+38
+00:02:14,170 --> 00:02:19,121
+Telugu States Lens: toddy tapping is a
+traditional livelihood in Telangana.
+
+39
+00:02:19,141 --> 00:02:23,960
+So the right response is not to blame the
+tappers, but to cover the pots,
+
+40
+00:02:23,980 --> 00:02:25,749
+avoid fruit bitten by bats,
+
+41
+00:02:25,769 --> 00:02:29,680
+and report fever with confusion or breathing
+trouble early.
+
+42
+00:02:29,780 --> 00:02:34,349
+Prelims trap: the natural host of Nipah is
+the fruit bat, not the pig.
+
+43
+00:02:34,369 --> 00:02:37,582
+In Malaysia, pigs were only the bridge to
+humans.
+
+44
+00:02:37,682 --> 00:02:41,135
+Question one: how many of these statements
+are correct?
+
+45
+00:02:46,410 --> 00:02:48,872
+The answer is B, only two.
+
+46
+00:02:48,892 --> 00:02:53,475
+Nipah was first identified in Malaysia, in
+1999.
+
+47
+00:02:54,070 --> 00:02:57,515
+India–EU trade deal: free trade or green
+barriers?
+
+48
+00:02:57,535 --> 00:02:58,624
+On December 9th,
+
+49
+00:02:58,644 --> 00:03:04,306
+the Council of the European Union approved
+the signing of the free trade agreement
+
+50
+00:03:04,326 --> 00:03:06,890
+between India and the European Union.
+
+51
+00:03:06,990 --> 00:03:10,281
+The signing is set for December 16th in
+Brussels.
+
+52
+00:03:10,301 --> 00:03:15,640
+The deal was concluded politically at the
+India–EU summit in January this year.
+
+53
+00:03:15,740 --> 00:03:17,271
+Why does it matter?
+
+54
+00:03:17,291 --> 00:03:22,330
+The European Union is one of India's largest
+trading partners,
+
+55
+00:03:22,350 --> 00:03:29,267
+and under this agreement India will open up
+about 93% of what it imports from the EU,
+
+56
+00:03:29,287 --> 00:03:36,060
+while the EU opens its market to our
+textiles, leather, gems and engineering
+goods.
+
+57
+00:03:36,160 --> 00:03:37,883
+But here is the subtle point.
+
+58
+00:03:37,903 --> 00:03:39,266
+Signing is not the end.
+
+59
+00:03:39,286 --> 00:03:43,955
+The agreement still needs the consent of the
+European Parliament before it can
+
+60
+00:03:43,975 --> 00:03:44,977
+enter into force.
+
+61
+00:03:44,997 --> 00:03:47,441
+And remember the three look-alike bodies:
+
+62
+00:03:47,461 --> 00:03:50,808
+the Council of the EU is the ministers of
+member states;
+
+63
+00:03:50,828 --> 00:03:53,693
+the European Council is the heads of
+government;
+
+64
+00:03:53,713 --> 00:03:57,440
+and the European Parliament is directly
+elected by the people.
+
+65
+00:03:57,540 --> 00:03:58,486
+Now the twist.
+
+66
+00:03:58,506 --> 00:03:59,660
+In the same week,
+
+67
+00:03:59,680 --> 00:04:04,698
+India is contesting the EU's green rules at
+the World Trade Organization.
+
+68
+00:04:04,718 --> 00:04:08,701
+The first is CBAM, the Carbon Border
+Adjustment Mechanism,
+
+69
+00:04:08,721 --> 00:04:14,085
+a charge on the carbon emitted in making
+imports of iron and steel, aluminium,
+
+70
+00:04:14,105 --> 00:04:17,280
+cement, fertilisers, hydrogen and
+electricity.
+
+71
+00:04:17,380 --> 00:04:21,550
+The second is the EU's deforestation
+regulation,
+
+72
+00:04:21,570 --> 00:04:25,391
+which requires proof that goods like coffee,
+
+73
+00:04:25,411 --> 00:04:30,561
+rubber and cocoa did not come from land
+cleared after 2020.
+
+74
+00:04:30,720 --> 00:04:34,442
+So the real question is not whether India
+wants free trade,
+
+75
+00:04:34,462 --> 00:04:39,580
+but whether free trade with Europe can work
+when climate rules act like new walls
+
+76
+00:04:39,600 --> 00:04:40,468
+at the border.
+
+77
+00:04:40,488 --> 00:04:44,971
+India's stated argument rests on a principle
+from the climate treaties:
+
+78
+00:04:44,991 --> 00:04:47,698
+common but differentiated responsibilities.
+
+79
+00:04:47,718 --> 00:04:50,172
+Countries that polluted first, it says,
+
+80
+00:04:50,192 --> 00:04:53,680
+should not make developing countries pay at
+the border.
+
+81
+00:04:53,780 --> 00:04:58,415
+Prelims trap: the EU says the trade deal
+gives no exemption from CBAM.
+
+82
+00:04:58,435 --> 00:05:01,474
+A free trade agreement removes customs
+duties,
+
+83
+00:05:01,494 --> 00:05:05,550
+but CBAM is treated as a climate measure,
+not a customs duty.
+
+84
+00:05:05,650 --> 00:05:09,452
+Question two: consider these pairs.
+
+85
+00:05:15,156 --> 00:05:17,196
+The answer is B, only two.
+
+86
+00:05:17,216 --> 00:05:22,843
+The European Parliament, not the European
+Council, is directly elected.
+
+87
+00:05:22,976 --> 00:05:25,840
+India to ratify the High Seas Treaty.
+
+88
+00:05:25,860 --> 00:05:27,165
+On December 10th,
+
+89
+00:05:27,185 --> 00:05:32,621
+the Union Cabinet approved India's
+ratification of the BBNJ Agreement,
+
+90
+00:05:32,641 --> 00:05:36,986
+the treaty on Biodiversity Beyond National
+Jurisdiction,
+
+91
+00:05:37,006 --> 00:05:39,578
+also called the High Seas Treaty.
+
+92
+00:05:39,733 --> 00:05:41,232
+First, the geography.
+
+93
+00:05:41,252 --> 00:05:47,091
+A country's Exclusive Economic Zone runs up
+to 200 nautical miles from its coast.
+
+94
+00:05:47,111 --> 00:05:49,261
+Beyond that lie the high seas,
+
+95
+00:05:49,281 --> 00:05:54,107
+which belong to no country and cover about
+two-thirds of the ocean.
+
+96
+00:05:54,127 --> 00:05:58,973
+Until now, there was no single law to
+protect life in these waters.
+
+97
+00:05:59,073 --> 00:06:01,772
+The treaty fills that gap with four pillars:
+
+98
+00:06:01,792 --> 00:06:06,840
+sharing the benefits of marine genetic
+resources, which can lead to new medicines;
+
+99
+00:06:06,860 --> 00:06:10,857
+area-based tools such as marine protected
+areas on the high seas;
+
+100
+00:06:10,877 --> 00:06:14,195
+environmental impact assessments for
+activities there;
+
+101
+00:06:14,215 --> 00:06:19,159
+and capacity building and transfer of marine
+technology to developing countries.
+
+102
+00:06:19,259 --> 00:06:21,378
+The timeline is very testable.
+
+103
+00:06:21,398 --> 00:06:25,513
+The treaty was adopted at the United Nations
+in June 2023.
+
+104
+00:06:25,533 --> 00:06:27,937
+India signed it in September 2024.
+
+105
+00:06:27,957 --> 00:06:33,356
+It entered into force on January 17th, 2026,
+after 60 countries ratified it.
+
+106
+00:06:33,376 --> 00:06:37,868
+In India, the nodal ministry is the Ministry
+of Earth Sciences.
+
+107
+00:06:37,968 --> 00:06:40,624
+Here is the link examiners like:
+
+108
+00:06:40,644 --> 00:06:46,311
+the BBNJ Agreement is the third implementing
+agreement under UNCLOS,
+
+109
+00:06:46,331 --> 00:06:50,074
+the 1982 UN Convention on the Law of the
+Sea.
+
+110
+00:06:50,094 --> 00:06:56,932
+The first two were the 1994 agreement on
+deep seabed mining and the 1995 agreement
+
+111
+00:06:56,952 --> 00:06:58,206
+on fish stocks.
+
+112
+00:06:58,306 --> 00:07:04,008
+Prelims trap: the BBNJ treaty covers waters
+beyond national jurisdiction.
+
+113
+00:07:04,028 --> 00:07:08,496
+It does not apply to India's own Exclusive
+Economic Zone.
+
+114
+00:07:08,659 --> 00:07:09,567
+Question three:
+
+115
+00:07:09,587 --> 00:07:14,596
+which one of the following is the nodal
+ministry for the BBNJ Agreement in India?
+
+116
+00:07:19,839 --> 00:07:25,931
+The answer is C, the Ministry of Earth
+Sciences.
+
+117
+00:07:26,286 --> 00:07:27,884
+Updates on our stories.
+
+118
+00:07:27,904 --> 00:07:31,632
+Now three updates on stories we have already
+decoded.
+
+119
+00:07:31,732 --> 00:07:35,923
+First, the Ganga Water Treaty with
+Bangladesh expires on December 12th,
+
+120
+00:07:35,943 --> 00:07:36,812
+after 30 years.
+
+121
+00:07:36,832 --> 00:07:39,778
+As of this week, no date for talks has been
+fixed.
+
+122
+00:07:39,798 --> 00:07:45,708
+India's External Affairs Ministry says river
+issues are discussed under the Joint Rivers
+Commission,
+
+123
+00:07:45,728 --> 00:07:49,445
+while Bangladesh wants a new agreement with
+a guarantee clause.
+
+124
+00:07:49,465 --> 00:07:52,173
+Remember, the water does not stop at
+midnight;
+
+125
+00:07:52,193 --> 00:07:56,641
+what ends is the agreed formula for sharing
+the dry-season flow at Farakka.
+
+126
+00:07:56,741 --> 00:07:57,166
+Second,
+
+127
+00:07:57,186 --> 00:08:02,316
+last week we said the delimitation amendment
+needed ratification by at least half
+
+128
+00:08:02,336 --> 00:08:03,015
+the states.
+
+129
+00:08:03,035 --> 00:08:03,969
+That has begun.
+
+130
+00:08:03,989 --> 00:08:06,893
+On December 7th, Andhra Pradesh, Assam,
+Bihar,
+
+131
+00:08:06,913 --> 00:08:11,471
+Madhya Pradesh and Manipur passed
+ratification resolutions, and Mizoram,
+
+132
+00:08:11,491 --> 00:08:15,094
+Meghalaya and Arunachal Pradesh followed on
+December 9th.
+
+133
+00:08:15,114 --> 00:08:19,056
+It needs 14 of the 28 states, and then the
+President's assent.
+
+134
+00:08:19,156 --> 00:08:23,756
+Third, a correction to our Monday reel on
+the Election Commissioners' law.
+
+135
+00:08:23,776 --> 00:08:24,755
+On December 8th,
+
+136
+00:08:24,775 --> 00:08:29,811
+the five-judge Constitution Bench took up
+the case but did not hear it on merits.
+
+137
+00:08:29,831 --> 00:08:37,178
+It closed the applications to recall the
+earlier reference order and listed the full
+hearing for January 19th to 21st,
+
+138
+00:08:37,198 --> 00:08:37,510
+2027.
+
+139
+00:08:37,836 --> 00:08:38,891
+Question four:
+
+140
+00:08:38,911 --> 00:08:45,036
+the ratification of a Constitution amendment
+by the states is needed under which
+
+141
+00:08:45,056 --> 00:08:45,824
+provision?
+
+142
+00:08:51,226 --> 00:08:54,426
+The answer is A, the proviso to Article
+368(two).
+
+143
+00:08:54,826 --> 00:08:57,149
+India's farms are getting smaller.
+
+144
+00:08:57,169 --> 00:09:01,353
+The 11th Agricultural Census, for the
+reference year 2021–22,
+
+145
+00:09:01,373 --> 00:09:02,958
+was released this week.
+
+146
+00:09:03,058 --> 00:09:05,450
+These are provisional figures.
+
+147
+00:09:05,470 --> 00:09:11,882
+India now has about 16.8 crore operational
+holdings, up nearly 15% from 2015–16.
+
+148
+00:09:11,902 --> 00:09:17,591
+But the average holding has shrunk from 1.08
+hectares to 0.96 hectares,
+
+149
+00:09:17,611 --> 00:09:20,566
+below one hectare for the first time.
+
+150
+00:09:20,586 --> 00:09:26,536
+About 72% of all holdings are marginal,
+which means less than one hectare.
+
+151
+00:09:26,636 --> 00:09:28,132
+There is good news too.
+
+152
+00:09:28,152 --> 00:09:33,274
+The share of holdings in the names of women
+has risen from about 14% to 19.5%.
+
+153
+00:09:33,294 --> 00:09:38,482
+The irrigated share of the area has risen to
+about 63%, and cropping intensity,
+
+154
+00:09:38,502 --> 00:09:42,108
+the number of times the same land is cropped
+in a year,
+
+155
+00:09:42,128 --> 00:09:44,106
+has gone up from 137% to 146%.
+
+156
+00:09:44,206 --> 00:09:45,616
+Now the static base.
+
+157
+00:09:45,636 --> 00:09:53,120
+The Agricultural Census is conducted every
+five years by the Ministry of Agriculture
+and Farmers Welfare,
+
+158
+00:09:53,140 --> 00:09:57,838
+following the FAO's World Programme for the
+Census of Agriculture.
+
+159
+00:09:57,858 --> 00:10:00,983
+Do not confuse it with the Livestock Census,
+
+160
+00:10:01,003 --> 00:10:06,006
+which is conducted by the Department of
+Animal Husbandry and Dairying.
+
+161
+00:10:06,106 --> 00:10:10,516
+Mains Lens: smaller farms mean less room for
+machines and credit,
+
+162
+00:10:10,536 --> 00:10:14,674
+which is why policy now pushes farmer
+producer organisations,
+
+163
+00:10:14,694 --> 00:10:18,306
+so that many small farmers can buy and sell
+together.
+
+164
+00:10:18,406 --> 00:10:24,642
+Prelims trap: cropping intensity is gross
+cropped area divided by net sown area,
+
+165
+00:10:24,662 --> 00:10:26,050
+multiplied by 100.
+
+166
+00:10:26,070 --> 00:10:29,042
+It is not the share of irrigated land.
+
+167
+00:10:29,142 --> 00:10:33,137
+Question five: how many of these statements
+are correct,
+
+168
+00:10:33,157 --> 00:10:36,599
+as per the provisional 11th Agricultural
+Census?
+
+169
+00:10:41,966 --> 00:10:44,044
+The answer is B, only two.
+
+170
+00:10:44,064 --> 00:10:50,037
+Marginal holdings are less than one hectare;
+one to two hectares is small.
+
+171
+00:10:50,137 --> 00:10:52,159
+Cabinet decisions of the week.
+
+172
+00:10:52,179 --> 00:10:55,359
+The Union Cabinet met on December 9th and
+10th,
+
+173
+00:10:55,379 --> 00:10:58,306
+and four decisions are worth your notebook.
+
+174
+00:10:58,406 --> 00:11:04,267
+First, Sagarmala 2.0, with an outlay of
+about 8,873 crore rupees over 10 years.
+
+175
+00:11:04,287 --> 00:11:05,756
+It will help states,
+
+176
+00:11:05,776 --> 00:11:10,669
+Union Territories and major ports build
+port-led industrial zones,
+
+177
+00:11:10,689 --> 00:11:14,838
+island projects and better rail and road
+links to ports,
+
+178
+00:11:14,858 --> 00:11:19,602
+and it plans a maritime research institute
+at Lothal in Gujarat,
+
+179
+00:11:19,622 --> 00:11:21,240
+the Harappan dockyard.
+
+180
+00:11:21,260 --> 00:11:26,674
+The first Sagarmala programme began in 2015,
+under the Ministry of Ports,
+
+181
+00:11:26,694 --> 00:11:28,406
+Shipping and Waterways.
+
+182
+00:11:28,506 --> 00:11:32,828
+Second, a National Policy for Heritage
+Public-Private Partnerships.
+
+183
+00:11:32,848 --> 00:11:38,142
+Private companies can now run visitor
+facilities at centrally protected monuments,
+
+184
+00:11:38,162 --> 00:11:41,059
+while conservation stays with the
+government.
+
+185
+00:11:41,079 --> 00:11:44,947
+The number of ticketed monuments is to rise
+from 144 to 500.
+
+186
+00:11:44,967 --> 00:11:46,114
+Remember the base:
+
+187
+00:11:46,134 --> 00:11:50,715
+the Archaeological Survey of India works
+under the Ministry of Culture,
+
+188
+00:11:50,735 --> 00:11:55,900
+and monuments are protected under the
+Ancient Monuments and Archaeological Sites
+
+189
+00:11:55,920 --> 00:11:57,475
+and Remains Act of 1958.
+
+190
+00:11:57,906 --> 00:12:00,987
+Third, PM-DevINE 2.0 for the North East,
+
+191
+00:12:01,007 --> 00:12:05,639
+which merges three schemes for the years
+2026–27 to 2030–31,
+
+192
+00:12:05,659 --> 00:12:07,732
+fully funded by the Centre,
+
+193
+00:12:07,752 --> 00:12:12,249
+under the Ministry of Development of North
+Eastern Region.
+
+194
+00:12:12,349 --> 00:12:16,771
+Fourth, the minimum support price for copra
+for the 2027 season:
+
+195
+00:12:16,791 --> 00:12:19,686
+12,428 rupees a quintal for milling copra.
+
+196
+00:12:19,706 --> 00:12:25,377
+MSP is approved by the Cabinet Committee on
+Economic Affairs on the recommendation
+
+197
+00:12:25,397 --> 00:12:29,006
+of the Commission for Agricultural Costs and
+Prices.
+
+198
+00:12:29,106 --> 00:12:33,918
+Prelims trap: Lothal, the site of the new
+maritime institute, is in Gujarat,
+
+199
+00:12:33,938 --> 00:12:35,591
+not in Rajasthan or Sindh.
+
+200
+00:12:35,691 --> 00:12:39,889
+Question six: consider these pairs.
+
+201
+00:12:45,682 --> 00:12:48,197
+The answer is B, only two.
+
+202
+00:12:48,217 --> 00:12:52,214
+The ASI is under the Ministry of Culture.
+
+203
+00:12:52,332 --> 00:12:54,500
+The Supreme Court on the EWS quota.
+
+204
+00:12:54,520 --> 00:13:02,879
+This week the Supreme Court made it clear
+that the 10% reservation for the
+economically weaker sections must come out
+of the 50% open,
+
+205
+00:13:02,899 --> 00:13:04,212
+or general, category.
+
+206
+00:13:04,312 --> 00:13:07,232
+It cannot cut into the seats of Scheduled
+Castes,
+
+207
+00:13:07,252 --> 00:13:09,811
+Scheduled Tribes or Other Backward Classes,
+
+208
+00:13:09,831 --> 00:13:13,171
+and candidates from those groups cannot
+claim EWS seats.
+
+209
+00:13:13,191 --> 00:13:17,570
+The Court set aside a Patna High Court
+judgment and sent the matter back.
+
+210
+00:13:17,670 --> 00:13:18,854
+The static base:
+
+211
+00:13:18,874 --> 00:13:23,969
+the EWS quota was added by the 103rd
+Constitution Amendment of 2019,
+
+212
+00:13:23,989 --> 00:13:27,278
+which inserted Articles 15(six) and 16(six).
+
+213
+00:13:27,298 --> 00:13:30,588
+In the Janhit Abhiyan case of November 2022,
+
+214
+00:13:30,608 --> 00:13:33,993
+a five-judge bench upheld it by three to
+two.
+
+215
+00:13:34,093 --> 00:13:34,929
+Prelims trap:
+
+216
+00:13:34,949 --> 00:13:40,458
+the EWS quota applies to education and to
+initial appointments in public employment,
+
+217
+00:13:40,478 --> 00:13:45,876
+but it is not available to SC, ST and OBC
+candidates who already have reservation.
+
+218
+00:13:45,976 --> 00:13:51,969
+Question seven: which Constitution amendment
+introduced the EWS reservation?
+
+219
+00:13:57,543 --> 00:14:01,164
+The answer is C, the 103rd Amendment of
+2019.
+
+220
+00:14:01,184 --> 00:14:02,944
+The 101st brought GST,
+
+221
+00:14:02,964 --> 00:14:09,416
+and the 102nd gave constitutional status to
+the National Commission for Backward
+
+222
+00:14:09,436 --> 00:14:10,083
+Classes.
+
+223
+00:14:10,183 --> 00:14:11,470
+Environment desk.
+
+224
+00:14:11,490 --> 00:14:14,182
+Five environment stories this week.
+
+225
+00:14:14,423 --> 00:14:17,770
+First, a new coral: Blastomussa angularis,
+
+226
+00:14:17,790 --> 00:14:22,740
+found about 35 metres deep off Bangaram
+Island in Lakshadweep.
+
+227
+00:14:22,760 --> 00:14:26,929
+It is the first record of this genus in
+Lakshadweep.
+
+228
+00:14:27,043 --> 00:14:27,998
+Second, ozone.
+
+229
+00:14:28,018 --> 00:14:31,687
+Remember, ozone high in the stratosphere
+protects us,
+
+230
+00:14:31,707 --> 00:14:34,542
+but ozone near the ground is a pollutant.
+
+231
+00:14:34,562 --> 00:14:36,491
+It is not released directly;
+
+232
+00:14:36,511 --> 00:14:41,991
+it forms when nitrogen oxides and volatile
+organic compounds react in sunlight,
+
+233
+00:14:42,011 --> 00:14:45,283
+which is why it peaks on hot, sunny
+afternoons.
+
+234
+00:14:45,383 --> 00:14:45,811
+Third,
+
+235
+00:14:45,831 --> 00:14:51,857
+Cyclone Kaani formed this week over the
+equatorial Indian Ocean and moved towards
+
+236
+00:14:51,877 --> 00:14:52,828
+the Maldives.
+
+237
+00:14:52,848 --> 00:14:58,053
+The IMD warned fishermen off Kerala,
+Lakshadweep and south Tamil Nadu,
+
+238
+00:14:58,073 --> 00:15:01,134
+but did not expect heavy rain over India.
+
+239
+00:15:01,235 --> 00:15:06,629
+Fourth, the UN Water Conference was held in
+Abu Dhabi from December 8th to 10th,
+
+240
+00:15:06,649 --> 00:15:08,862
+co-hosted by the UAE and Senegal,
+
+241
+00:15:08,882 --> 00:15:13,938
+to speed up Sustainable Development Goal six
+on clean water and sanitation.
+
+242
+00:15:13,958 --> 00:15:17,524
+Jal Shakti Minister C R Patil led India's
+delegation.
+
+243
+00:15:17,544 --> 00:15:21,740
+The previous UN Water Conference was held in
+New York in 2023.
+
+244
+00:15:21,840 --> 00:15:23,185
+Fifth, the Aravallis.
+
+245
+00:15:23,205 --> 00:15:32,672
+On December 8th the Supreme Court allowed
+the Uranium Corporation of India's proposal
+in the Aravallis to move ahead with its
+environmental study,
+
+246
+00:15:32,692 --> 00:15:37,370
+citing national interest, but refused the
+same relief to private miners.
+
+247
+00:15:37,470 --> 00:15:41,585
+Prelims trap: ground-level ozone is a
+secondary pollutant.
+
+248
+00:15:41,605 --> 00:15:45,455
+It is formed in the air, not emitted from
+any chimney.
+
+249
+00:15:45,555 --> 00:15:49,728
+Question eight: how many of these statements
+are correct?
+
+250
+00:15:55,093 --> 00:15:57,565
+The answer is B, only two.
+
+251
+00:15:57,585 --> 00:16:01,801
+Ground-level ozone is a secondary pollutant.
+
+252
+00:16:01,973 --> 00:16:03,182
+India and the world.
+
+253
+00:16:03,202 --> 00:16:06,152
+Three quick stories from India's foreign
+policy.
+
+254
+00:16:06,252 --> 00:16:11,151
+First, the Prime Minister began a four-
+nation tour on December 10th:
+
+255
+00:16:11,171 --> 00:16:15,347
+the Czech Republic, Canada, the United
+States and Belgium.
+
+256
+00:16:15,367 --> 00:16:20,555
+It is the first visit by an Indian Prime
+Minister to the Czech Republic.
+
+257
+00:16:20,575 --> 00:16:22,074
+In the United States,
+
+258
+00:16:22,094 --> 00:16:27,789
+he will attend the 21st G20 Leaders' Summit
+in Miami on December 14th and 15th,
+
+259
+00:16:27,809 --> 00:16:31,788
+and in Belgium the India–EU trade deal is to
+be signed.
+
+260
+00:16:31,888 --> 00:16:33,493
+Second, on December 10th,
+
+261
+00:16:33,513 --> 00:16:37,911
+India and the United States launched an
+Energy Security Partnership.
+
+262
+00:16:37,931 --> 00:16:41,940
+It covers trade in crude oil and gas, power
+grids and storage,
+
+263
+00:16:41,960 --> 00:16:44,864
+civil nuclear energy and, for the first
+time,
+
+264
+00:16:44,884 --> 00:16:47,398
+a separate pillar on critical minerals.
+
+265
+00:16:47,418 --> 00:16:52,487
+India's ambassador said the US is now
+India's largest supplier of LNG and LPG.
+
+266
+00:16:52,587 --> 00:16:56,374
+Third, the Nobel Prizes were presented on
+December 10th.
+
+267
+00:16:56,394 --> 00:17:00,929
+The Nobel Peace Prize for 2026 went to Navi
+Pillay of South Africa,
+
+268
+00:17:00,949 --> 00:17:05,824
+a former UN High Commissioner for Human
+Rights and a former judge of the
+
+269
+00:17:05,844 --> 00:17:07,796
+International Criminal Court.
+
+270
+00:17:07,816 --> 00:17:11,535
+Remember: the Peace Prize is presented in
+Oslo, Norway,
+
+271
+00:17:11,555 --> 00:17:14,410
+and the other prizes in Stockholm, Sweden.
+
+272
+00:17:14,510 --> 00:17:19,452
+Question nine: where is the Nobel Peace
+Prize presented?
+
+273
+00:17:24,907 --> 00:17:28,781
+The answer is B, Oslo.
+
+274
+00:17:29,287 --> 00:17:30,159
+AP–TG Desk.
+
+275
+00:17:30,178 --> 00:17:32,853
+Five stories from our two states.
+
+276
+00:17:32,953 --> 00:17:33,883
+First, water.
+
+277
+00:17:33,903 --> 00:17:35,052
+On December 7th,
+
+278
+00:17:35,072 --> 00:17:43,749
+the Krishna River Management Board allotted
+4.4 TMC of water each to Telangana and
+Andhra Pradesh from Nagarjuna Sagar,
+
+279
+00:17:43,769 --> 00:17:46,233
+for drinking needs until February.
+
+280
+00:17:46,253 --> 00:17:51,276
+The Krishna and Godavari boards were created
+under the Andhra Pradesh
+
+281
+00:17:51,296 --> 00:17:53,269
+Reorganisation Act of 2014.
+
+282
+00:17:53,369 --> 00:17:54,560
+Second, defence.
+
+283
+00:17:54,580 --> 00:17:55,544
+In Hyderabad,
+
+284
+00:17:55,564 --> 00:18:04,626
+the Defence Minister opened DRDO's SRIJAN
+Missile Technology Start-up Village at the
+Dr APJ Abdul Kalam Missile Complex,
+
+285
+00:18:04,646 --> 00:18:09,394
+where 19 start-ups have been given missile
+technology projects,
+
+286
+00:18:09,414 --> 00:18:15,241
+and a high-dynamic-pressure wind tunnel for
+testing missile control surfaces.
+
+287
+00:18:15,379 --> 00:18:16,561
+Third, investment.
+
+288
+00:18:16,581 --> 00:18:22,105
+The Invest Telangana Global Summit was held
+at Bharat Future City from December 7th
+
+289
+00:18:22,125 --> 00:18:22,706
+to ninth.
+
+290
+00:18:22,726 --> 00:18:29,051
+The state government says it received
+investment commitments worth about 9.7 lakh
+crore rupees;
+
+291
+00:18:29,071 --> 00:18:30,808
+that is the state's claim.
+
+292
+00:18:30,908 --> 00:18:32,004
+Fourth, sport.
+
+293
+00:18:32,024 --> 00:18:37,663
+The eighth Khelo India Youth Games began in
+Telangana on December 11th,
+
+294
+00:18:37,683 --> 00:18:41,888
+across six cities including Hyderabad and
+Karimnagar.
+
+295
+00:18:41,908 --> 00:18:43,821
+The mascot is Neelamani.
+
+296
+00:18:43,990 --> 00:18:45,031
+Fifth, drought.
+
+297
+00:18:45,051 --> 00:18:49,768
+Telangana has declared 365 mandals drought-
+hit, 111 of them severe,
+
+298
+00:18:49,788 --> 00:18:55,494
+and a central team that toured the state has
+reportedly found the drought severe.
+
+299
+00:18:55,514 --> 00:19:00,817
+The state has sought central help from the
+National Disaster Response Fund.
+
+300
+00:19:00,917 --> 00:19:02,511
+And remember Part 4:
+
+301
+00:19:02,531 --> 00:19:09,288
+Andhra Pradesh was among the first five
+states to ratify the delimitation amendment,
+
+302
+00:19:09,308 --> 00:19:10,599
+on December 7th.
+
+303
+00:19:10,735 --> 00:19:12,352
+Group-one style question:
+
+304
+00:19:12,372 --> 00:19:16,758
+the Krishna River Management Board was
+constituted under which law?
+
+305
+00:19:22,087 --> 00:19:29,592
+The answer is C, the Andhra Pradesh
+Reorganisation Act, 2014.
+
+306
+00:19:29,947 --> 00:19:31,011
+Days of the week.
+
+307
+00:19:31,031 --> 00:19:33,009
+Three days with testable facts.
+
+308
+00:19:33,109 --> 00:19:35,204
+December 10th was Human Rights Day.
+
+309
+00:19:35,224 --> 00:19:41,490
+It marks the day in 1948 when the UN General
+Assembly adopted the Universal Declaration
+of Human Rights,
+
+310
+00:19:41,510 --> 00:19:42,034
+in Paris.
+
+311
+00:19:42,054 --> 00:19:42,577
+In India,
+
+312
+00:19:42,597 --> 00:19:48,440
+the National Human Rights Commission was set
+up under the Protection of Human Rights Act
+of 1993,
+
+313
+00:19:48,460 --> 00:19:53,476
+and Vice President C P Radhakrishnan was the
+chief guest at its function this year.
+
+314
+00:19:53,576 --> 00:19:58,254
+December 11th was International Mountain
+Day, coordinated by the FAO.
+
+315
+00:19:58,274 --> 00:20:01,591
+This year's theme is about mountain
+pastoralists,
+
+316
+00:20:01,611 --> 00:20:06,377
+because 2026 is the International Year of
+Rangelands and Pastoralists.
+
+317
+00:20:06,477 --> 00:20:10,910
+And on December 7th, the Health Minister
+launched Swasthya Sangam,
+
+318
+00:20:10,930 --> 00:20:15,497
+a national digital register for allied and
+healthcare professionals,
+
+319
+00:20:15,517 --> 00:20:21,097
+covering 57 professions such as
+physiotherapists, lab technicians and
+optometrists,
+
+320
+00:20:21,117 --> 00:20:26,514
+under the National Commission for Allied and
+Healthcare Professions Act of 2021.
+
+321
+00:20:27,097 --> 00:20:32,695
+Question 11: the Universal Declaration of
+Human Rights was adopted in which year?
+
+322
+00:20:38,024 --> 00:20:41,598
+The answer is B, 1948.
+
+323
+00:20:42,497 --> 00:20:44,550
+Trap Vault: quick revision.
+
+324
+00:20:44,570 --> 00:20:49,847
+Before we finish, five quick traps, from
+this week and earlier weeks.
+
+325
+00:20:49,867 --> 00:20:52,477
+Say each answer aloud before I do.
+
+326
+00:20:52,577 --> 00:20:55,146
+One: what is the natural host of the Nipah
+virus?
+
+327
+00:20:55,166 --> 00:20:56,593
+The fruit bat, not the pig.
+
+328
+00:20:56,693 --> 00:21:02,494
+Two: does the BBNJ treaty apply inside
+India's Exclusive Economic Zone?
+
+329
+00:21:02,514 --> 00:21:06,450
+No, only to waters beyond national
+jurisdiction.
+
+330
+00:21:06,647 --> 00:21:10,474
+Three, from last week: in which state is the
+Farakka Barrage?
+
+331
+00:21:10,494 --> 00:21:12,827
+West Bengal, in Murshidabad district.
+
+332
+00:21:12,927 --> 00:21:14,601
+Four, also from last week:
+
+333
+00:21:14,621 --> 00:21:19,945
+under which Article can orders of the
+Delimitation Commission not be questioned in
+
+334
+00:21:19,965 --> 00:21:20,597
+any court?
+
+335
+00:21:20,617 --> 00:21:21,399
+Article 329.
+
+336
+00:21:21,717 --> 00:21:25,491
+Five, from five weeks ago: under Article
+22(two),
+
+337
+00:21:25,511 --> 00:21:31,298
+when does the twenty-four-hour clock to
+produce an arrested person before a
+
+338
+00:21:31,318 --> 00:21:32,614
+magistrate start?
+
+339
+00:21:32,634 --> 00:21:37,047
+From the moment of detention, not from the
+formal arrest.
+
+340
+00:21:37,147 --> 00:21:41,433
+If you got four out of five, you are
+revising well.
+
