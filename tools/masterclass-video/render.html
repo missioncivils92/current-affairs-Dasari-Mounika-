@@ -104,9 +104,11 @@ window.renderAt = (t) => {
   const s = drawRow(bufB, row, t);
   ctx.clearRect(0, 0, W, H);
   const into = t - row.start;
-  if (i > 0 && into < XF) {
+  const XFL = window.XF_LEN || XF;
+  if (i > 0 && into < XFL) {
     drawRow(bufA, rows[i - 1], rows[i - 1].end - 0.001);
-    ctx.drawImage(bufA, 0, 0); ctx.globalAlpha = ease(into / XF); ctx.drawImage(bufB, 0, 0); ctx.globalAlpha = 1;
+    if (window.TRANS) window.TRANS(ctx, bufA, bufB, into / XFL, rows[i - 1], row);
+    else { ctx.drawImage(bufA, 0, 0); ctx.globalAlpha = ease(into / XF); ctx.drawImage(bufB, 0, 0); ctx.globalAlpha = 1; }
   } else ctx.drawImage(bufB, 0, 0);
   if (!window.NO_PUSH) grain(ctx, t);   // grain over text costs bitrate and sharpness
   // chrome

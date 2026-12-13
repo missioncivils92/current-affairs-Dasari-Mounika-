@@ -5,17 +5,45 @@
 // Every build lands on a fraction of its row (rows are timed to her recording); numbers are drawn at their final values; no burned-in captions.
 // Load: scenes/story_kit.js,scenes/weekly50.js
 window.NO_PUSH = true; window.EX_LOGO = true;
+// transitions: a zoom-through with a light flash into and out of each part title; a soft push between other rows
+window.XF_LEN = 0.6;
+window.TRANS = (g, A, B, p, prev, row) => {
+  const e = p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2, big = /^S\d\d0$/.test(row.scene);
+  g.fillStyle = '#000'; g.fillRect(0, 0, 1920, 1080);
+  if (big) {
+    g.save(); g.globalAlpha = 1 - e; const z = 1 + 0.14 * e; g.translate(960, 540); g.scale(z, z); g.translate(-960, -540); g.drawImage(A, 0, 0); g.restore();
+    g.save(); g.globalAlpha = e; const z2 = 0.92 + 0.08 * e; g.translate(960, 540); g.scale(z2, z2); g.translate(-960, -540); g.drawImage(B, 0, 0); g.restore();
+    const f = Math.sin(Math.PI * p); g.save(); g.globalCompositeOperation = 'lighter'; const gr = g.createRadialGradient(960, 540, 0, 960, 540, 1100); gr.addColorStop(0, `rgba(255,236,170,${0.45 * f})`); gr.addColorStop(1, 'rgba(255,236,170,0)'); g.fillStyle = gr; g.fillRect(0, 0, 1920, 1080); g.restore();
+  } else {
+    const dx = 110; g.drawImage(A, -dx * e, 0); g.save(); g.globalAlpha = e; g.drawImage(B, dx * (1 - e), 0); g.restore();
+  }
+};
 (function () {
 const GOLD = '#E9C46A', GOLD2 = '#F5D300', CREAM = '#F6EBD3', NAVY = '#0A1530', NAVY2 = '#132449', INK = '#0A1530', RED = '#E5484D', TEAL = '#2BB3A3', SKY = '#7CC4F0', GRN = '#3DDC97';
 const T = (s, f) => f <= 0.04 ? Math.min(s.d * f, 0.25) : s.d * f;              // fraction of the row → seconds
 const ap = (s, f, d = 0.5) => clamp(pop(s.t, T(s, f), d));                     // pop-in amount for a fraction
 const fa = (s, f, d = 0.5) => easeOut(span(s.t, T(s, f), T(s, f) + d));        // fade-in amount
+const backOut = x => { x = clamp(x); const c = 1.70158; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const hsh = str => { let h = 7; for (const c of String(str)) h = (h * 31 + c.charCodeAt(0)) | 0; return (h >>> 0) / 4294967296; };
+// one diagonal light sweep across a rounded rect, once, between a and a+0.8 s
+function sweep(ctx, t, a, x, y, w, h, r = 18, col = 'rgba(255,244,200,0.28)') {
+  const p = span(t, a, a + 0.8); if (p <= 0 || p >= 1) return;
+  ctx.save(); rr(ctx, x, y, w, h, r); ctx.clip(); const cx = x - 200 + (w + 400) * easeOut(p);
+  const g = ctx.createLinearGradient(cx - 120, 0, cx + 120, 0); g.addColorStop(0, 'rgba(255,244,200,0)'); g.addColorStop(0.5, col); g.addColorStop(1, 'rgba(255,244,200,0)');
+  ctx.fillStyle = g; ctx.translate(cx, y + h / 2); ctx.transform(1, 0, -0.35, 1, 0, 0); ctx.fillRect(-120, -h, 240, 2 * h); ctx.restore();
+}
 function zoom(ctx, k, cx, cy, fn) { if (k <= 0) return; ctx.save(); ctx.translate(cx, cy); ctx.scale(k, k); ctx.translate(-cx, -cy); fn(); ctx.restore(); }
 
 // ---------- stage ----------
+// colourful theme (owner, 13 Dec 2026: "give colourful"): every part has its own bright background, cards cycle through colours
+const PARTBG = { 1: ['#8B2BE2', '#2A0A5E'], 2: ['#1E5BEF', '#0A1E5E'], 3: ['#0A93D8', '#05304D'], 4: ['#C42BD6', '#45064F'], 5: ['#1E9E4A', '#063A1A'],
+  6: ['#F06418', '#4A1606'], 7: ['#4F46E5', '#1A1650'], 8: ['#0FA89A', '#043632'], 9: ['#0B7BC4', '#0B1E44'], 10: ['#11897F', '#032E29'], 11: ['#E0307F', '#560828'], 12: ['#D02626', '#4A0A0A'] };
+const partOf = s => parseInt(((s && s.row && s.row.scene) || 'S01').slice(1, 3)) || 1;
+const CARDFILL = ['#7C3AED', '#DB2777', '#2563EB', '#0E9488', '#16A34A', '#4F46E5', '#0369A1', '#A21CAF', '#C2410C', '#BE123C'];
 function stage(ctx, s, tint) {
-  const g = ctx.createRadialGradient(W * 0.5, H * 0.42, 80, W * 0.5, H * 0.5, W * 0.75);
-  g.addColorStop(0, tint || NAVY2); g.addColorStop(1, '#040915'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  const pb = tint === '#0B3B3A' ? PARTBG[10] : tint === '#3A0E16' ? ['#B4233A', '#3A0710'] : (PARTBG[partOf(s)] || PARTBG[1]);
+  const g = ctx.createRadialGradient(W * 0.5, H * 0.42, 80, W * 0.5, H * 0.5, W * 0.78);
+  g.addColorStop(0, pb[0]); g.addColorStop(1, pb[1]); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
   const t = GT;
   ctx.save(); ctx.globalCompositeOperation = 'lighter';
   for (let i = 0; i < 6; i++) {                                                 // drifting smoke
@@ -27,8 +55,17 @@ function stage(ctx, s, tint) {
     const sx = (i * 397.3) % W, sy = (i * 211.7 + t * (8 + (i % 5) * 3)) % H, a = 0.25 + 0.35 * Math.abs(Math.sin(t * 0.8 + i));
     ctx.fillStyle = `rgba(233,196,106,${a * 0.5})`; ctx.beginPath(); ctx.arc(sx, H - sy, 1.4 + (i % 3) * 0.7, 0, 7); ctx.fill();
   }
+  for (let i = 0; i < 9; i++) {                                                 // soft bokeh, two depths (parallax)
+    const deep = i % 2, sp = deep ? 6 : 16, r = deep ? 70 : 34;
+    const bx = ((i * 263.7 + t * sp) % (W + 2 * r)) - r, by = H * (0.12 + ((i * 0.29) % 0.8)) + Math.sin(t * 0.4 + i) * 30;
+    const bg2 = ctx.createRadialGradient(bx, by, 0, bx, by, r); bg2.addColorStop(0, `rgba(233,196,106,${deep ? 0.05 : 0.09})`); bg2.addColorStop(1, 'rgba(233,196,106,0)');
+    ctx.fillStyle = bg2; ctx.fillRect(bx - r, by - r, 2 * r, 2 * r);
+  }
+  ctx.save(); ctx.translate(W * 0.18, -40); ctx.rotate(0.38 + Math.sin(t * 0.11) * 0.05);       // one slow light ray
+  const lr = ctx.createLinearGradient(-160, 0, 160, 0); lr.addColorStop(0, 'rgba(255,240,200,0)'); lr.addColorStop(0.5, 'rgba(255,240,200,0.035)'); lr.addColorStop(1, 'rgba(255,240,200,0)');
+  ctx.fillStyle = lr; ctx.fillRect(-160, 0, 320, H * 1.6); ctx.restore();
   ctx.restore();
-  const v = ctx.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, W * 0.72); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,0.55)');
+  const v = ctx.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, W * 0.72); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,0.32)');
   ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
 }
 function rule(ctx, y, a = 1, x0 = 120, x1 = W - 120) {
@@ -39,23 +76,32 @@ function rule(ctx, y, a = 1, x0 = 120, x1 = W - 120) {
 function spaced(ctx, str, x, y, size, col, a = 1, align = 'center') { text(ctx, str.toUpperCase(), x, y, { font: F.ui(size, 800), color: col, align, alpha: a }); }
 // the heading of every study slide: small gold label + big serif line between rules
 function heading(ctx, s, label, big, o = {}) {
-  const a = fa(s, 0.0, 0.6);
-  rule(ctx, 70, a); spaced(ctx, label, W / 2, 112, 26, GOLD, a);
-  if (big) text(ctx, big, W / 2, 190, { font: F.head(o.size || 62, 800), color: CREAM, align: 'center', alpha: a, maxW: 1700 });
-  rule(ctx, o.ruleY || 228, a);
+  const a = fa(s, 0.0, 0.6), g = easeOut(span(s.t, 0, 0.7)), hw = (W / 2 - 120) * g;
+  rule(ctx, 70, a, W / 2 - hw, W / 2 + hw); spaced(ctx, label, W / 2, 112, 26, GOLD, a);
+  if (big) { const up = (1 - easeOut(span(s.t, 0.08, 0.7))) * 34; ctx.save(); ctx.beginPath(); ctx.rect(0, 120, W, 104); ctx.clip();
+    text(ctx, big, W / 2, 190 + up, { font: F.head(o.size || 62, 800), color: CREAM, align: 'center', alpha: a, maxW: 1700 }); ctx.restore(); }
+  rule(ctx, o.ruleY || 228, a, W / 2 - hw, W / 2 + hw);
 }
 // gold-bordered card; lines: [text, size, colour, font?]
 function card(ctx, s, f, x, y, w, h, lines, o = {}) {
-  const k = ap(s, f); if (k <= 0) return;
+  const t0 = T(s, f), e = span(s.t, t0, t0 + 0.55); if (e <= 0) return;
+  const k = 0.82 + 0.18 * backOut(e), rise = (1 - easeOut(e)) * 46, fl = Math.sin(GT * 1.2 + hsh(x * 7 + y) * 6.28) * 2.5 * easeOut(span(s.t, t0 + 0.5, t0 + 1.6));
+  ctx.save(); ctx.globalAlpha *= clamp(e * 2.2); ctx.translate(0, rise + fl);
   zoom(ctx, k, x + w / 2, y + h / 2, () => {
     ctx.save(); ctx.shadowColor = o.glow || 'rgba(233,196,106,0.35)'; ctx.shadowBlur = 26;
-    rr(ctx, x, y, w, h, 18); ctx.fillStyle = o.fill || 'rgba(12,24,54,0.92)'; ctx.fill(); ctx.restore();
-    rr(ctx, x, y, w, h, 18); ctx.lineWidth = 3; ctx.strokeStyle = o.edge || GOLD; ctx.stroke();
-    if (o.inner !== false) { rr(ctx, x + 9, y + 9, w - 18, h - 18, 12); ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(233,196,106,0.35)'; ctx.stroke(); }
+    const EF = { [SKY]: '#1D4ED8', '#F4A261': '#C2410C', [RED]: '#9F1239', [TEAL]: '#0F766E', [GRN]: '#15803D' };
+    const fill = o.fill || EF[o.edge] || CARDFILL[Math.floor(hsh(Math.round(x) + ':' + Math.round(y) + ':' + partOf(s)) * CARDFILL.length)];
+    rr(ctx, x, y, w, h, 18); ctx.fillStyle = fill; ctx.fill(); ctx.restore();
+    if (!o.fill) { ctx.save(); rr(ctx, x, y, w, h, 18); ctx.clip(); const hg = ctx.createLinearGradient(0, y, 0, y + h); hg.addColorStop(0, 'rgba(255,255,255,0.18)'); hg.addColorStop(1, 'rgba(0,0,0,0.18)'); ctx.fillStyle = hg; ctx.fillRect(x, y, w, h); ctx.restore(); }
+    rr(ctx, x, y, w, h, 18); ctx.lineWidth = 3; ctx.strokeStyle = o.fill ? (o.edge || GOLD) : 'rgba(255,255,255,0.85)'; ctx.stroke();
+    if (o.inner !== false) { rr(ctx, x + 9, y + 9, w - 18, h - 18, 12); ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(255,255,255,0.3)'; ctx.stroke(); }
+    if (!o.fill) lines = lines.map(([t, z, c, fn]) => [t, z, c === GOLD ? '#FFE98A' : (c === INK ? '#FFFFFF' : c), fn]);
     let tot = 0; const L = lines.map(([t, z, c, fn]) => { ctx.save(); ctx.font = (fn || F.ui)(z, 800); const n = wrap(ctx, t, w - 56).length; ctx.restore(); tot += n * z * 1.2 + z * 0.3; return [t, z, c, fn, n]; });
     let yy = y + Math.max(26, (h - tot) / 2);
     for (const [t, z, c, fn, n] of L) { yy += z * 0.98; text(ctx, t, o.left ? x + 30 : x + w / 2, yy, { font: (fn || F.ui)(z, 800), color: c || CREAM, align: o.left ? 'left' : 'center', maxW: w - 56, lh: z * 1.2 }); yy += (n - 1) * z * 1.2 + z * 0.32; }
+    sweep(ctx, s.t, t0 + 0.45, x, y, w, h, 18, o.fill ? 'rgba(255,255,255,0.45)' : 'rgba(255,244,200,0.22)');
   });
+  ctx.restore();
 }
 const SER = (z, wt) => F.head(z, wt);
 // a link that draws itself, with a spark running along it while it grows
@@ -65,7 +111,10 @@ function link(ctx, s, f, x1, y1, x2, y2, o = {}) {
   ctx.save(); ctx.strokeStyle = o.col || GOLD; ctx.lineWidth = o.w || 4; if (o.dash) ctx.setLineDash([12, 10]);
   ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x, y); ctx.stroke(); ctx.setLineDash([]);
   if (k < 1) { const g = ctx.createRadialGradient(x, y, 0, x, y, 26); g.addColorStop(0, 'rgba(255,240,190,1)'); g.addColorStop(1, 'rgba(255,240,190,0)'); ctx.fillStyle = g; ctx.fillRect(x - 26, y - 26, 52, 52); }
-  else if (o.head !== false) { const an = Math.atan2(y2 - y1, x2 - x1); ctx.fillStyle = o.col || GOLD; ctx.translate(x2, y2); ctx.rotate(an); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-22, -12); ctx.lineTo(-22, 12); ctx.fill(); }
+  if (k >= 1 && !o.still) { const L = Math.hypot(x2 - x1, y2 - y1), ph = hsh(x1 + ',' + y1);
+    for (let q = 0; q < 2; q++) { const u = ((GT * 260 / Math.max(L, 1)) + ph + q * 0.5) % 1, px = x1 + (x2 - x1) * u, py = y1 + (y2 - y1) * u;
+      const pg = ctx.createRadialGradient(px, py, 0, px, py, 16); pg.addColorStop(0, 'rgba(255,240,190,0.9)'); pg.addColorStop(1, 'rgba(255,240,190,0)'); ctx.fillStyle = pg; ctx.fillRect(px - 16, py - 16, 32, 32); } }
+  if (k < 1) {} else if (o.head !== false) { const an = Math.atan2(y2 - y1, x2 - x1); ctx.fillStyle = o.col || GOLD; ctx.translate(x2, y2); ctx.rotate(an); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-22, -12); ctx.lineTo(-22, 12); ctx.fill(); }
   if (o.label && k >= 1) text(ctx, o.label, (x1 + x2) / 2 + (o.lx || 0), (y1 + y2) / 2 + (o.ly ?? -14), { font: F.ui(24, 800), color: o.col || GOLD, align: 'center' });
   ctx.restore();
 }
@@ -75,12 +124,16 @@ function cross(ctx, s, f, x, y, z = 40) {                                       
 }
 // big gold number with its label (final value, no count-up)
 function bignum(ctx, s, f, num, label, x = W / 2, y = 560, z = 230) {
-  const k = ap(s, f, 0.6); if (k <= 0) return;
+  const t0 = T(s, f), e = span(s.t, t0, t0 + 0.5); if (e <= 0) return;
+  const k = 1 + 0.45 * (1 - easeOut(e)), rb = span(s.t, t0 + 0.25, t0 + 1.1);
+  if (rb > 0 && rb < 1) { ctx.save(); ctx.strokeStyle = `rgba(245,211,0,${0.6 * (1 - rb)})`; ctx.lineWidth = 6 * (1 - rb) + 1; ctx.beginPath(); ctx.arc(x, y - z * 0.35, z * (0.4 + 0.9 * easeOut(rb)), 0, 7); ctx.stroke(); ctx.restore(); }
+  ctx.save(); ctx.globalAlpha *= clamp(e * 2);
   zoom(ctx, k, x, y - z * 0.35, () => {
-    ctx.save(); ctx.font = F.head(z, 800); ctx.textAlign = 'center'; ctx.shadowColor = 'rgba(245,211,0,0.55)'; ctx.shadowBlur = 40;
+    ctx.save(); ctx.font = F.head(z, 800); ctx.textAlign = 'center'; ctx.shadowColor = 'rgba(245,211,0,0.55)'; ctx.shadowBlur = 34 + 14 * Math.sin(GT * 2 + x);
     const g = ctx.createLinearGradient(0, y - z, 0, y); g.addColorStop(0, '#FFF1B8'); g.addColorStop(0.55, GOLD2); g.addColorStop(1, '#B8860B'); ctx.fillStyle = g; ctx.fillText(num, x, y); ctx.restore();
     if (label) spaced(ctx, label, x, y + 80, Math.round(z * 0.2), CREAM);
   });
+  ctx.restore();
 }
 // hand-drawn question mark (stroke grows) for the question cards
 function qmark(ctx, s, f, x, y, sc = 1) {
@@ -101,15 +154,130 @@ function chip(ctx, str, x, y, bg, fg, z = 28, a = 1) {
 const CAT = { nat: ['NATIONAL', GOLD2], int: ['INTERNATIONAL', SKY], env: ['ENVIRONMENT', GRN], aptg: ['AP–TG DESK', TEAL], misc: ['DAYS IN NEWS', CREAM], upd: ['UPDATE DESK', '#C4B5FD'], vault: ['TRAP VAULT', RED] };
 function title(n, t, cat, sub) {
   return (ctx, s) => {
-    stage(ctx, s);
-    const [lab, col] = CAT[cat]; const a = fa(s, 0.0, 0.7);
-    if (n === 1) { spaced(ctx, 'DECODE UPSC WITH MOUNIKA · DECEMBER 2nd WEEK · 7–12 DEC 2026', W / 2, 90, 26, GOLD, a); }
-    rule(ctx, 300, a); spaced(ctx, (n < 13 ? 'PART ' + n + ' · ' : '') + lab, W / 2, 360, 34, col, a);
-    zoom(ctx, ap(s, 0.03, 0.7), W / 2, 520, () => text(ctx, t, W / 2, 520, { font: F.head(104, 800), color: CREAM, align: 'center', maxW: 1700, lh: 118 }));
-    rule(ctx, 700 + (t.length > 30 ? 60 : 0), a);
-    if (sub) text(ctx, sub, W / 2, 790 + (t.length > 30 ? 60 : 0), { font: F.ui(40, 700), color: GOLD, align: 'center', alpha: fa(s, 0.25), maxW: 1600 });
+    const V = VIG[n]; const lt = s.t;
+    if (V) V(ctx, lt, s); else stage(ctx, s);
+    const pb = PARTBG[n] || PARTBG[1];                                           // coloured panel on the left for the title
+    const pg = ctx.createLinearGradient(0, 0, 1180, 0); pg.addColorStop(0, pb[1] + 'F2'); pg.addColorStop(0.72, pb[1] + 'C8'); pg.addColorStop(1, pb[1] + '00');
+    ctx.fillStyle = pg; ctx.fillRect(0, 0, 1180, H);
+    const [lab, col] = CAT[cat]; const a = fa(s, 0.0, 0.6);
+    if (n === 1) spaced(ctx, 'DECODE UPSC WITH MOUNIKA · DECEMBER 2nd WEEK · 7–12 DEC 2026', 100, 90, 24, '#FFE98A', a, 'left');
+    chip(ctx, (n < 13 ? 'PART ' + n + ' · ' : '') + lab, 100 - 40 * (1 - a), 250, '#FFFFFF', pb[1], 32, a);
+    const wipe = easeOut(span(lt, 0.1, 0.9)); ctx.save(); ctx.beginPath(); ctx.rect(0, 300, 120 + 1000 * wipe, 520); ctx.clip();
+    const th = text(ctx, t, 100, 420, { font: F.head(t.length > 34 ? 76 : 88, 800), color: '#FFFFFF', maxW: 980, lh: t.length > 34 ? 88 : 100, shadow: 18 }); ctx.restore();
+    const ry = 420 + th - 30; ctx.save(); ctx.fillStyle = '#FFE98A'; ctx.fillRect(100, ry, 260 * easeOut(span(lt, 0.5, 1.1)), 8); ctx.restore();
+    if (sub) text(ctx, sub, 100, ry + 74, { font: F.ui(36, 700), color: '#FFE98A', maxW: 960, alpha: fa(s, 0.25), lh: 46 });
   };
 }
+// ---------- logo intro and end card (the owner's channel emblem, brand/decode-upsc-logo.png) ----------
+function logoStage(ctx, s, a) {
+  const g = ctx.createRadialGradient(960, 470, 60, 960, 540, 1250); g.addColorStop(0, '#7C3AED'); g.addColorStop(0.55, '#1E3A8A'); g.addColorStop(1, '#0B1030'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  ctx.save(); ctx.translate(960, 470); ctx.rotate(GT * 0.12); ctx.globalAlpha = 0.16 * a; const cols = ['#F5D300', '#E0307F', '#2BB3A3', '#38BDF8'];
+  for (let i = 0; i < 24; i++) { ctx.rotate(Math.PI / 12); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-45, -1000); ctx.lineTo(45, -1000); ctx.closePath(); ctx.fillStyle = cols[i % 4]; ctx.fill(); } ctx.restore();
+  for (let i = 0; i < 40; i++) { const an = i * 2.4, rr2 = 380 + ((GT * 60 + i * 37) % 600); ctx.fillStyle = `rgba(255,233,138,${0.6 * a * (1 - (rr2 - 380) / 600)})`; ctx.beginPath(); ctx.arc(960 + Math.cos(an) * rr2, 470 + Math.sin(an) * rr2, 3, 0, 7); ctx.fill(); }
+}
+function logoPop(ctx, s, cy, r, at) {
+  const e = span(s.t, at, at + 0.9), a = easeOut(e), k = 0.55 + 0.45 * clamp(pop(s.t, at, 0.9));
+  const gl = ctx.createRadialGradient(960, cy, 40, 960, cy, r * 1.4); gl.addColorStop(0, `rgba(255,214,10,${0.4 * a})`); gl.addColorStop(1, 'rgba(255,214,10,0)'); ctx.fillStyle = gl; ctx.fillRect(0, 0, W, H);
+  ctx.save(); ctx.translate(960, cy); ctx.scale(k, k); ctx.rotate((1 - a) * -0.4); ctx.translate(-960, -cy); exLogo(ctx, 960, cy, r, a);
+  const sw = span(s.t, at + 1.0, at + 1.9); if (sw > 0 && sw < 1) { ctx.beginPath(); ctx.arc(960, cy, r * 0.97, 0, 7); ctx.clip(); const sx = 960 - r * 1.3 + 2.6 * r * sw, sg = ctx.createLinearGradient(sx - 90, 0, sx + 90, 0);
+    sg.addColorStop(0, 'rgba(255,255,255,0)'); sg.addColorStop(0.5, 'rgba(255,255,255,0.5)'); sg.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = sg; ctx.fillRect(sx - 90, cy - r, 180, 2 * r); }
+  ctx.restore();
+}
+SCENES.INTRO = (ctx, s) => { const a = easeOut(span(s.t, 0, 0.6)); logoStage(ctx, s, a); logoPop(ctx, s, 450, 330, 0.15);
+  const ta = easeOut(span(s.t, 1.4, 2.0)); const w = chip(ctx, 'DECEMBER 2nd WEEK · CURRENT AFFAIRS', -999, -999, '#fff', '#fff', 34, 0);
+  chip(ctx, 'DECEMBER 2nd WEEK · CURRENT AFFAIRS', 960 - w / 2, 860 + 30 * (1 - ta), '#F5D300', '#1E1B4B', 34, ta);
+  text(ctx, 'UPSC · APPSC · TGPSC Group-1', 960, 1000, { font: F.ui(34, 800), color: '#FFFFFF', align: 'center', alpha: easeOut(span(s.t, 1.8, 2.4)) }); };
+SCENES.OUTRO = (ctx, s) => { const a = easeOut(span(s.t, 0, 0.6)); logoStage(ctx, s, a); logoPop(ctx, s, 400, 250, 0.1);
+  text(ctx, 'See you next Sunday, 6 PM', 960, 760, { font: F.head(64, 800), color: '#FFFFFF', align: 'center', alpha: easeOut(span(s.t, 0.8, 1.4)), shadow: 14 });
+  const w = chip(ctx, '@decodeupscwithmounika', -999, -999, '#fff', '#fff', 36, 0); chip(ctx, '@decodeupscwithmounika', 960 - w / 2, 820, '#F5D300', '#1E1B4B', 36, easeOut(span(s.t, 1.1, 1.7))); };
+
+// ---------- the animated story scenes behind each part title (generic objects, our own drawings) ----------
+const VIG = {};
+function gsky(ctx, top, bot, h = H) { const g = ctx.createLinearGradient(0, 0, 0, h); g.addColorStop(0, top); g.addColorStop(1, bot); ctx.fillStyle = g; ctx.fillRect(0, 0, W, h); }
+function rays(ctx, x, col = 'rgba(255,255,255,0.10)') { ctx.save(); ctx.globalCompositeOperation = 'lighter'; for (let i = 0; i < 5; i++) { ctx.save(); ctx.translate(x + i * 150, -50); ctx.rotate(0.25 + i * 0.05 + Math.sin(GT * 0.3 + i) * 0.03);
+  const g = ctx.createLinearGradient(-50, 0, 50, 0); g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(0.5, col); g.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g; ctx.fillRect(-50, 0, 100, H * 1.4); ctx.restore(); } ctx.restore(); }
+function fish(ctx, x, y, sc, col, dir = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(sc * dir, sc); ctx.fillStyle = col; ctx.beginPath(); ctx.ellipse(0, 0, 30, 14, 0, 0, 7); ctx.fill();
+  const wg = Math.sin(GT * 10 + x) * 5; ctx.beginPath(); ctx.moveTo(-26, 0); ctx.lineTo(-48, -14 + wg); ctx.lineTo(-48, 14 + wg); ctx.fill(); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(14, -3, 4, 0, 7); ctx.fill(); ctx.fillStyle = '#111'; ctx.beginPath(); ctx.arc(15, -3, 2, 0, 7); ctx.fill(); ctx.restore(); }
+function bubbles(ctx, x0, w) { ctx.save(); ctx.strokeStyle = 'rgba(255,255,255,0.6)'; ctx.lineWidth = 2; for (let i = 0; i < 18; i++) { const bx = x0 + (i * 97) % w + Math.sin(GT * 2 + i) * 8, by = H - ((GT * (40 + i % 4 * 15) + i * 120) % (H + 40)); ctx.beginPath(); ctx.arc(bx, by, 4 + i % 4 * 2, 0, 7); ctx.stroke(); } ctx.restore(); }
+function plane(ctx, x, y, sc) { ctx.save(); ctx.translate(x, y); ctx.scale(sc, sc); ctx.fillStyle = '#FFFFFF'; ctx.strokeStyle = '#1E3A5F'; ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.moveTo(-20, 0); ctx.lineTo(-90, 70); ctx.lineTo(-60, 70); ctx.lineTo(40, 5); ctx.closePath(); ctx.fill(); ctx.stroke();
+  rr(ctx, -150, -22, 300, 44, 22); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.moveTo(-140, -10); ctx.lineTo(-170, -70); ctx.lineTo(-130, -70); ctx.lineTo(-100, -18); ctx.closePath(); ctx.fillStyle = '#E0307F'; ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#0B7BC4'; for (let i = 0; i < 7; i++) { ctx.beginPath(); ctx.arc(-80 + i * 30, -4, 6, 0, 7); ctx.fill(); }
+  ctx.beginPath(); ctx.moveTo(-20, -6); ctx.lineTo(-80, -60); ctx.lineTo(-55, -60); ctx.lineTo(30, -8); ctx.closePath(); ctx.fillStyle = '#DDE7F2'; ctx.fill(); ctx.stroke(); ctx.restore(); }
+function puff(ctx, x, y, s2, a = 0.95) { ctx.save(); ctx.fillStyle = `rgba(255,255,255,${a})`; [[0, 0, 50], [45, -18, 60], [100, 0, 46], [50, 16, 50]].forEach(([dx, dy, r]) => { ctx.beginPath(); ctx.arc(x + dx * s2, y + dy * s2, r * s2, 0, 7); ctx.fill(); }); ctx.restore(); }
+function stampAt(ctx, str, x, y, at, t, col = '#16A34A', rot = -0.18) { const e = span(t, at, at + 0.25); if (e <= 0) return; const k = 1 + 1.2 * (1 - easeOut(e));
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(k, k); ctx.globalAlpha *= clamp(e * 2); ctx.strokeStyle = col; ctx.lineWidth = 6; ctx.font = F.ui(34, 900); const w = ctx.measureText(str).width + 30;
+  rr(ctx, -w / 2, -30, w, 60, 10); ctx.stroke(); ctx.fillStyle = col; ctx.textAlign = 'center'; ctx.fillText(str, 0, 12); ctx.restore(); }
+// 1 · a fruit bat flies in to the toddy pot at night
+VIG[1] = (ctx, t) => { gsky(ctx, '#2A0A5E', '#B0389A'); for (let i = 0; i < 60; i++) { ctx.fillStyle = `rgba(255,255,255,${0.3 + 0.6 * Math.abs(Math.sin(GT + i))})`; ctx.fillRect((i * 271) % W, (i * 137) % (H * 0.6), 3, 3); }
+  ctx.fillStyle = '#FFF4C8'; ctx.beginPath(); ctx.arc(1640, 160, 70, 0, 7); ctx.fill(); ctx.fillStyle = '#4A1475'; ctx.fillRect(0, H * 0.86, W, H * 0.14);
+  palm(ctx, 1480, H * 0.98, 2.3, GT); pot(ctx, 1560, 520, 2.0);
+  const e = easeOut(span(t, 0, 2.6)), bx = 2050 - 710 * e, by = 160 + 270 * e - Math.sin(e * Math.PI) * 120 + (e >= 1 ? Math.sin(GT * 3) * 10 : 0); bat(ctx, bx, by, 2.0, GT); };
+// 2 · a container ship sails out along a route to Europe
+VIG[2] = (ctx, t) => { gsky(ctx, '#3B82F6', '#BFE3FF', H * 0.62); puff(ctx, (1300 + GT * 20) % (W + 300) - 150, 170, 1.1); puff(ctx, (1700 + GT * 12) % (W + 300) - 150, 260, 0.8, 0.85);
+  ctx.fillStyle = '#FDE68A'; ctx.beginPath(); ctx.arc(1780, 130, 60, 0, 7); ctx.fill(); water(ctx, H * 0.62, H * 0.38, GT, '#1E6FD9', '#0B3C8A');
+  const r = easeOut(span(t, 0.3, 2.4)); ctx.save(); ctx.setLineDash([16, 14]); ctx.strokeStyle = '#FFE98A'; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(1180, 520); ctx.quadraticCurveTo(1500, 330, 1500 + 300 * r, 520 - 120 * r * (1 - r)); ctx.stroke(); ctx.restore();
+  if (r >= 1) chip(ctx, 'EUROPEAN UNION', 1640, 300, '#FFFFFF', '#1E5BEF', 30, fa({ t, d: 9 }, 0.3));
+  ship(ctx, 1220 + 40 * t, H * 0.66, 1.25, GT); };
+// 3 · the high seas: past the 200 nm line
+VIG[3] = (ctx, t) => { gsky(ctx, '#0EA5E9', '#03243F'); rays(ctx, 1150); bubbles(ctx, 1100, 800);
+  const d = easeOut(span(t, 0.2, 1.4)); ctx.save(); ctx.setLineDash([18, 14]); ctx.strokeStyle = '#FFE98A'; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(1240, 120); ctx.lineTo(1240, 120 + 860 * d); ctx.stroke(); ctx.restore();
+  chip(ctx, '200 nm · EEZ ENDS', 1262, 130, '#FFE98A', '#05304D', 26, fa({ t, d: 9 }, 0.15)); spaced(ctx, 'HIGH SEAS', 1620, 300, 54, '#FFFFFF', fa({ t, d: 9 }, 0.25));
+  for (let i = 0; i < 9; i++) fish(ctx, 1300 + ((GT * 60 + i * 70) % 640), 470 + (i % 3) * 40 + Math.sin(GT + i) * 10, 0.9, ['#FDE047', '#FB923C', '#F472B6'][i % 3]);
+  const wx = 1560 + Math.sin(GT * 0.35) * 70, wy = 760; ctx.save(); ctx.translate(wx, wy); ctx.fillStyle = '#1E3A8A'; ctx.beginPath(); ctx.ellipse(0, 0, 230, 80, 0, 0, 7); ctx.fill();
+  const tw = Math.sin(GT * 2) * 0.25; ctx.save(); ctx.translate(-220, 0); ctx.rotate(tw); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-110, -70); ctx.lineTo(-80, 0); ctx.lineTo(-110, 70); ctx.closePath(); ctx.fill(); ctx.restore();
+  ctx.fillStyle = '#93C5FD'; ctx.beginPath(); ctx.ellipse(30, 40, 170, 32, 0, 0, Math.PI); ctx.fill(); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(150, -12, 9, 0, 7); ctx.fill(); ctx.restore(); };
+// 4 · the Decode notebook: pages turn back to earlier weeks
+VIG[4] = (ctx, t) => { stage(ctx, { row: { scene: 'S040' } }); const x0 = 1180, y0 = 260, pw = 330, ph = 520;
+  const page = (x, lab, col) => { ctx.save(); rr(ctx, x, y0, pw, ph, 12); ctx.fillStyle = '#FFF8E7'; ctx.fill(); ctx.strokeStyle = 'rgba(0,0,0,0.15)'; ctx.lineWidth = 2; for (let k = 1; k < 12; k++) { ctx.beginPath(); ctx.moveTo(x + 24, y0 + 40 * k + 20); ctx.lineTo(x + pw - 24, y0 + 40 * k + 20); ctx.stroke(); }
+    if (lab) text(ctx, lab, x + pw / 2, y0 + 120, { font: '700 64px Caveat', color: col, align: 'center' }); ctx.restore(); };
+  ctx.save(); ctx.shadowColor = 'rgba(0,0,0,0.4)'; ctx.shadowBlur = 30; rr(ctx, x0 - 20, y0 - 20, 2 * pw + 40, ph + 40, 18); ctx.fillStyle = '#7C2D12'; ctx.fill(); ctx.restore();
+  const labs = ['Week 50', 'Week 49', 'Week 45'], cyc = Math.min(2, Math.floor(t / 1.4)), f = (t % 1.4) / 1.4;
+  page(x0, labs[cyc], '#C026D3'); page(x0 + pw, cyc < 2 ? labs[cyc + 1] : '', '#2563EB');
+  if (cyc < 2 && f < 0.6) { const k = Math.cos(Math.PI * f / 0.6); ctx.save(); ctx.translate(x0 + pw, 0); ctx.scale(k, 1); page(k >= 0 ? 0 : -pw, '', '#000'); ctx.restore(); } };
+// 5 · a farm, seen from above, splits into smaller and smaller plots
+VIG[5] = (ctx, t) => { gsky(ctx, '#86EFAC', '#166534'); const x0 = 1180, y0 = 200, w = 660, h = 660, n = 1 + Math.min(4, Math.floor(t / 0.9));
+  const greens = ['#4ADE80', '#22C55E', '#A3E635', '#65A30D', '#84CC16', '#16A34A'];
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { ctx.fillStyle = greens[(i * 3 + j * 5) % 6]; ctx.fillRect(x0 + i * w / n, y0 + j * h / n, w / n, h / n); }
+  ctx.save(); ctx.strokeStyle = '#78350F'; ctx.lineWidth = 6; ctx.strokeRect(x0, y0, w, h); for (let i = 1; i < n; i++) { ctx.beginPath(); ctx.moveTo(x0 + i * w / n, y0); ctx.lineTo(x0 + i * w / n, y0 + h); ctx.moveTo(x0, y0 + i * h / n); ctx.lineTo(x0 + w, y0 + i * h / n); ctx.stroke(); } ctx.restore();
+  chip(ctx, 'average holding · 0.96 ha', 1290, 890, '#FFFFFF', '#14532D', 30, fa({ t, d: 9 }, 0.45)); };
+// 6 · four Cabinet files slide onto the table and get stamped
+VIG[6] = (ctx, t) => { gsky(ctx, '#FDBA74', '#9A3412'); ctx.fillStyle = '#7C2D12'; ctx.fillRect(1100, 640, 820, 440);
+  ['Sagarmala 2.0', 'Heritage PPP', 'PM-DevINE 2.0', 'Copra MSP'].forEach((lab, i) => { const at = 0.2 + i * 0.5, e = easeOut(span(t, at, at + 0.5)); if (e <= 0) return;
+    const x = 1220 + (i % 2) * 330 + 400 * (1 - e), y = 300 + Math.floor(i / 2) * 250; ctx.save(); ctx.translate(x, y); ctx.rotate((i % 2 ? 0.05 : -0.05)); ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 20;
+    ctx.fillStyle = ['#FDE68A', '#BFDBFE', '#FBCFE8', '#BBF7D0'][i]; rr(ctx, 0, 0, 300, 200, 12); ctx.fill(); ctx.shadowBlur = 0; ctx.fillRect(0, -22, 120, 30);
+    text(ctx, lab, 150, 70, { font: F.ui(32, 800), color: '#1F2937', align: 'center' }); ctx.restore(); stampAt(ctx, 'APPROVED', x + 150, y + 140, at + 0.7, t); }); };
+// 7 · the court's gavel comes down
+VIG[7] = (ctx, t) => { stage(ctx, { row: { scene: 'S070' } }); const hit = t > 0.9 ? 1 : 0, a = hit ? 0 : -0.9 * (1 - easeOut(span(t, 0, 0.9)) * 0) + 0.9 * easeOut(span(t, 0.5, 0.9));
+  ctx.fillStyle = '#92400E'; rr(ctx, 1380, 720, 340, 70, 16); ctx.fill(); ctx.fillStyle = '#B45309'; rr(ctx, 1410, 690, 280, 40, 12); ctx.fill();
+  const rb = span(t, 0.9, 1.9); if (rb > 0 && rb < 1) for (let k = 0; k < 3; k++) { ctx.save(); ctx.strokeStyle = `rgba(255,233,138,${(1 - rb) * 0.8})`; ctx.lineWidth = 5; ctx.beginPath(); ctx.ellipse(1550, 700, 120 + 260 * rb + k * 40, 30 + 60 * rb + k * 10, 0, 0, 7); ctx.stroke(); ctx.restore(); }
+  ctx.save(); ctx.translate(1760, 640); ctx.rotate(hit ? 0 : -0.9 + a); ctx.fillStyle = '#A16207'; rr(ctx, -330, -18, 330, 36, 18); ctx.fill(); ctx.fillStyle = '#78350F'; rr(ctx, -400, -80, 120, 160, 24); ctx.fill(); ctx.fillStyle = '#FCD34D'; ctx.fillRect(-400, -18, 120, 12); ctx.restore();
+  chip(ctx, 'EWS · 10%', 1440, 300, '#FFFFFF', '#4338CA', 40, fa({ t, d: 9 }, 0.2)); };
+// 8 · a reef: corals, fish and bubbles
+VIG[8] = (ctx, t) => { gsky(ctx, '#2DD4BF', '#064E3B'); rays(ctx, 1150); bubbles(ctx, 1100, 800);
+  const coral = (x, col, sc) => { ctx.save(); ctx.translate(x, H); ctx.scale(sc, sc); ctx.strokeStyle = col; ctx.lineCap = 'round'; const br = (l, a, d) => { if (d > 4) return; ctx.lineWidth = 26 - d * 5; ctx.save(); ctx.rotate(a + Math.sin(GT * 0.8 + d + x) * 0.04); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -l); ctx.stroke(); ctx.translate(0, -l); br(l * 0.72, -0.45, d + 1); br(l * 0.72, 0.45, d + 1); ctx.restore(); }; br(150, 0, 0); ctx.restore(); };
+  coral(1260, '#FB7185', 1.1); coral(1540, '#FDBA74', 1.4); coral(1800, '#C084FC', 1.0);
+  for (let i = 0; i < 8; i++) fish(ctx, 2000 - ((GT * 70 + i * 110) % 900), 300 + (i % 4) * 90, 1.0, ['#FDE047', '#38BDF8', '#F472B6', '#FB923C'][i % 4], -1); };
+// 9 · a plane flies the PM's tour route
+VIG[9] = (ctx, t) => { gsky(ctx, '#38BDF8', '#E0F2FE'); for (let i = 0; i < 5; i++) puff(ctx, W - ((GT * (40 + i * 15) + i * 420) % (W + 400)) + 200, 150 + i * 160, 0.7 + (i % 3) * 0.3, 0.9);
+  ctx.save(); ctx.setLineDash([14, 16]); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(1100, 560); ctx.lineTo(1500 + Math.sin(GT) * 6, 470); ctx.stroke(); ctx.restore(); plane(ctx, 1560, 450 + Math.sin(GT * 2) * 14, 1.3);
+  ['Czech Republic', 'Canada', 'United States', 'Belgium'].forEach((c, i) => chip(ctx, c, 1150 + (i % 2) * 360, 760 + Math.floor(i / 2) * 90, ['#E0307F', '#0B7BC4', '#7C3AED', '#16A34A'][i], '#FFFFFF', 30, fa({ t, d: 9 }, 0.08 + i * 0.07))); };
+// 10 · a river and its barrage (the Krishna waters)
+VIG[10] = (ctx, t) => { gsky(ctx, '#5EEAD4', '#ECFEFF', H * 0.6); ctx.fillStyle = '#FDE68A'; ctx.beginPath(); ctx.arc(1760, 140, 56, 0, 7); ctx.fill();
+  hills(ctx, H * 0.6, '#0F766E'); water(ctx, H * 0.6, H * 0.4, GT, '#0EA5E9', '#075985'); barrage(ctx, 1150, H * 0.7, 720, GT); chip(ctx, 'KRISHNA WATERS · KRMB', 1300, 260, '#FFFFFF', '#0F766E', 30, fa({ t, d: 9 }, 0.2)); };
+// 11 · calendar pages tear away: 7, 10, 11 December
+VIG[11] = (ctx, t) => { stage(ctx, { row: { scene: 'S110' } }); const days = ['7', '10', '11'], i = Math.min(2, Math.floor(t / 1.3)), f = (t % 1.3) / 1.3;
+  const pg = (d, x, y, r = 0, a = 1) => { ctx.save(); ctx.globalAlpha *= a; ctx.translate(x, y); ctx.rotate(r); ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 24; ctx.fillStyle = '#FFFFFF'; rr(ctx, -210, -250, 420, 500, 22); ctx.fill(); ctx.shadowBlur = 0;
+    ctx.fillStyle = '#E0307F'; rr(ctx, -210, -250, 420, 120, 22); ctx.fill(); ctx.fillRect(-210, -160, 420, 30); text(ctx, 'DECEMBER', 0, -175, { font: F.ui(44, 900), color: '#FFFFFF', align: 'center' });
+    text(ctx, d, 0, 130, { font: F.head(260, 800), color: '#1F2937', align: 'center' }); ctx.restore(); };
+  pg(days[Math.min(2, i + 1)], 1500, 560); if (i < 2 && f > 0.55) { const e = easeOut((f - 0.55) / 0.45); pg(days[i], 1500 + 300 * e, 560 + 500 * e * e, 0.6 * e, 1 - e); } else pg(days[i], 1500, 560); };
+// 12 · the vault door spins and opens
+VIG[12] = (ctx, t) => { stage(ctx, { row: { scene: 'S120' } }); const cx = 1500, cy = 540, op = easeOut(span(t, 1.6, 2.8));
+  const gl = ctx.createRadialGradient(cx, cy, 0, cx, cy, 340); gl.addColorStop(0, `rgba(255,233,138,${0.9 * op})`); gl.addColorStop(1, 'rgba(255,233,138,0)'); ctx.fillStyle = gl; ctx.fillRect(cx - 340, cy - 340, 680, 680);
+  ctx.save(); ctx.translate(cx - 300 * op, cy); ctx.scale(1 - 0.75 * op, 1); ctx.fillStyle = '#9CA3AF'; ctx.beginPath(); ctx.arc(0, 0, 290, 0, 7); ctx.fill(); ctx.strokeStyle = '#4B5563'; ctx.lineWidth = 14; ctx.stroke();
+  ctx.fillStyle = '#6B7280'; ctx.beginPath(); ctx.arc(0, 0, 210, 0, 7); ctx.fill(); ctx.rotate(easeOut(span(t, 0.2, 1.6)) * Math.PI * 1.5); ctx.strokeStyle = '#E5E7EB'; ctx.lineWidth = 22; ctx.lineCap = 'round';
+  for (let k = 0; k < 3; k++) { ctx.rotate(Math.PI * 2 / 3); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -170); ctx.stroke(); } ctx.fillStyle = '#E5E7EB'; ctx.beginPath(); ctx.arc(0, 0, 44, 0, 7); ctx.fill(); ctx.restore(); };
+
 // flow of cards left→right with self-drawing links: items [f, lines, opts]
 function flow(ctx, s, items, y, h, o = {}) {
   const n = items.length, gap = o.gap ?? 70, w = (W - 144 - gap * (n - 1)) / n;
@@ -149,8 +317,8 @@ function mcq(m, answer) {
     m.items.forEach((t, i) => {
       const lab = m.kind === 'single' ? t : (i + 1) + '.  ' + t; ctx.save(); ctx.font = F.ui(fs, 700); const n = wrap(ctx, lab, 1560).length; ctx.restore();
       const h = 36 + n * (fs + 12), al = answer ? 1 : fa(s, 0.08 + i * 0.12), ok = m.ok[i];
-      ctx.save(); ctx.globalAlpha *= al; rr(ctx, 96, y, 1728, h, 16); ctx.fillStyle = answer ? (ok ? 'rgba(61,220,151,0.18)' : 'rgba(229,72,77,0.16)') : 'rgba(12,24,54,0.9)'; ctx.fill();
-      ctx.lineWidth = 2.5; ctx.strokeStyle = answer ? (ok ? GRN : RED) : 'rgba(233,196,106,0.7)'; ctx.stroke(); ctx.restore();
+      ctx.save(); ctx.globalAlpha *= al; rr(ctx, 96, y, 1728, h, 16); ctx.fillStyle = answer ? (ok ? 'rgba(61,220,151,0.35)' : 'rgba(229,72,77,0.32)') : 'rgba(0,0,0,0.28)'; ctx.fill();
+      ctx.lineWidth = 2.5; ctx.strokeStyle = answer ? (ok ? GRN : RED) : 'rgba(255,255,255,0.75)'; ctx.stroke(); ctx.restore();
       text(ctx, lab, 130, y + 16 + fs, { font: F.ui(fs, 700), color: CREAM, maxW: 1560, lh: fs + 12, alpha: al });
       if (answer) text(ctx, ok ? '✓' : '✗', 1772, y + h / 2 + 22, { font: F.ui(60, 900), color: ok ? GRN : RED, align: 'center' });
       y += h + 16;
@@ -596,14 +764,12 @@ const Q = [
 ];
 // ---------- thumbnail (render as a still from a one-row timeline; scale to 1280×720) ----------
 SCENES.THUMB = (ctx, s) => {
-  const t = 2; nightSky(ctx, t);
-  const v = ctx.createLinearGradient(0, 0, W * 0.62, 0); v.addColorStop(0, 'rgba(5,10,26,0.92)'); v.addColorStop(1, 'rgba(5,10,26,0)'); ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
-  palm(ctx, 1480, H * 0.98, 2.3, t); pot(ctx, 1560, 520, 2.0); bat(ctx, 1330, 430, 2.1, 0.05);
-  ctx.save(); ctx.font = F.head(250, 800); ctx.shadowColor = 'rgba(245,211,0,0.6)'; ctx.shadowBlur = 40;
-  const g = ctx.createLinearGradient(0, 120, 0, 340); g.addColorStop(0, '#FFF1B8'); g.addColorStop(0.6, GOLD2); g.addColorStop(1, '#C99700'); ctx.fillStyle = g; ctx.fillText('NIPAH', 80, 330); ctx.restore();
+  VIG[1](ctx, 9, s);
+  const v = ctx.createLinearGradient(0, 0, W * 0.66, 0); v.addColorStop(0, 'rgba(42,10,94,0.95)'); v.addColorStop(1, 'rgba(42,10,94,0)'); ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
+  ctx.save(); ctx.font = F.head(250, 800); ctx.shadowColor = 'rgba(245,211,0,0.7)'; ctx.shadowBlur = 40;
+  const g = ctx.createLinearGradient(0, 120, 0, 340); g.addColorStop(0, '#FFF1B8'); g.addColorStop(0.6, '#F5D300'); g.addColorStop(1, '#F59E0B'); ctx.fillStyle = g; ctx.fillText('NIPAH', 80, 330); ctx.restore();
   text(ctx, '+ EU DEAL', 90, 520, { font: F.head(170, 800), color: '#FFFFFF', shadow: 20 });
-  rule(ctx, 600, 1, 90, 1000);
-  chip(ctx, 'DECODE UPSC', 70, 960, GOLD2, INK, 44);
+  exLogo(ctx, 210, 880, 150);
 };
 Q.forEach(m => { const id = 'S' + String(m.n).padStart(2, '0'); SCENES[id + '8'] = mcq(m, false); SCENES[id + '9'] = mcq(m, true); });
 })();
@@ -611,5 +777,6 @@ Q.forEach(m => { const id = 'S' + String(m.n).padStart(2, '0'); SCENES[id + '8']
 function brand(ctx) {
   const r = (typeof TL !== 'undefined' && typeof GT !== 'undefined') ? TL.rows.find(x => GT >= x.start && GT < x.end) : null;
   if (r && ['S012', 'S024', 'S051', 'S081', 'THUMB'].includes(r.scene)) return;
-  exLogo(ctx, 70, H - 52, 30); text(ctx, '@decodeupscwithmounika', 112, H - 42, { font: F.ui(24, 800), color: 'rgba(246,235,211,0.85)' });
+  if (r && (['INTRO', 'OUTRO'].includes(r.scene) || /^S\d\d[89]$/.test(r.scene))) return;   // MCQ and answer screens: the box sits there
+  exLogo(ctx, 84, H - 76, 54); text(ctx, '@decodeupscwithmounika', 150, H - 62, { font: F.ui(26, 800), color: '#FFFFFF', shadow: 8 });
 }
