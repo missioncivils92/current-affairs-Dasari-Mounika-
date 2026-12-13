@@ -183,10 +183,24 @@ function logoPop(ctx, s, cy, r, at) {
     sg.addColorStop(0, 'rgba(255,255,255,0)'); sg.addColorStop(0.5, 'rgba(255,255,255,0.5)'); sg.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = sg; ctx.fillRect(sx - 90, cy - r, 180, 2 * r); }
   ctx.restore();
 }
-SCENES.INTRO = (ctx, s) => { const a = easeOut(span(s.t, 0, 0.6)); logoStage(ctx, s, a); logoPop(ctx, s, 450, 330, 0.15);
-  const ta = easeOut(span(s.t, 1.4, 2.0)); const w = chip(ctx, 'DECEMBER 2nd WEEK · CURRENT AFFAIRS', -999, -999, '#fff', '#fff', 34, 0);
-  chip(ctx, 'DECEMBER 2nd WEEK · CURRENT AFFAIRS', 960 - w / 2, 860 + 30 * (1 - ta), '#F5D300', '#1E1B4B', 34, ta);
-  text(ctx, 'UPSC · APPSC · TGPSC Group-1', 960, 1000, { font: F.ui(34, 800), color: '#FFFFFF', align: 'center', alpha: easeOut(span(s.t, 1.8, 2.4)) }); };
+// intro v2 (owner: "not good"): a clean, calm reveal: a moving colour gradient, the emblem fading up with a soft glow and one shine, then a single title line
+SCENES.INTRO = (ctx, s) => {
+  const t = s.t, sh = Math.sin(GT * 0.6) * 160;
+  const g = ctx.createLinearGradient(sh, 0, W + sh, H); g.addColorStop(0, '#3B0A7A'); g.addColorStop(0.5, '#7A1FC9'); g.addColorStop(1, '#C42B7A'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  for (let i = 0; i < 14; i++) { const r = 40 + (i % 4) * 30, bx = (i * 173 + GT * (10 + i % 3 * 8)) % (W + 2 * r) - r, by = 120 + (i * 97) % 860;
+    const bg2 = ctx.createRadialGradient(bx, by, 0, bx, by, r); bg2.addColorStop(0, 'rgba(255,233,170,0.10)'); bg2.addColorStop(1, 'rgba(255,233,170,0)'); ctx.fillStyle = bg2; ctx.fillRect(bx - r, by - r, 2 * r, 2 * r); }
+  const v = ctx.createRadialGradient(960, 540, 300, 960, 540, 1150); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,0.45)'); ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
+  const e = easeOut(span(t, 0.1, 1.2)), cy = 440, r = 300, k = 0.88 + 0.12 * e;
+  const gl = ctx.createRadialGradient(960, cy, 60, 960, cy, r * 1.6); gl.addColorStop(0, `rgba(255,214,90,${0.38 * e})`); gl.addColorStop(1, 'rgba(255,214,90,0)'); ctx.fillStyle = gl; ctx.fillRect(0, 0, W, H);
+  ctx.save(); ctx.translate(960, cy); ctx.scale(k, k); ctx.translate(-960, -cy); exLogo(ctx, 960, cy, r, e);
+  const sw = span(t, 1.1, 2.0); if (sw > 0 && sw < 1) { ctx.beginPath(); ctx.arc(960, cy, r * 0.96, 0, 7); ctx.clip(); const sx = 960 - r * 1.3 + 2.6 * r * easeOut(sw), sg = ctx.createLinearGradient(sx - 80, 0, sx + 80, 0);
+    sg.addColorStop(0, 'rgba(255,255,255,0)'); sg.addColorStop(0.5, 'rgba(255,255,255,0.42)'); sg.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = sg; ctx.fillRect(sx - 80, cy - r, 160, 2 * r); }
+  ctx.restore();
+  const ta = easeOut(span(t, 1.3, 2.0)), up = 24 * (1 - ta);
+  text(ctx, 'December 2nd Week · Current Affairs', 960, 880 + up, { font: F.head(64, 800), color: '#FFFFFF', align: 'center', alpha: ta, shadow: 16 });
+  ctx.save(); ctx.globalAlpha = ta; ctx.fillStyle = '#F5D300'; const lw = 360 * easeOut(span(t, 1.6, 2.3)); ctx.fillRect(960 - lw / 2, 912, lw, 6); ctx.restore();
+  text(ctx, 'UPSC · APPSC · TGPSC', 960, 985, { font: F.ui(32, 800), color: '#FFE98A', align: 'center', alpha: easeOut(span(t, 1.9, 2.5)) });
+};
 SCENES.OUTRO = (ctx, s) => { const a = easeOut(span(s.t, 0, 0.6)); logoStage(ctx, s, a); logoPop(ctx, s, 400, 250, 0.1);
   text(ctx, 'See you next Sunday, 6 PM', 960, 760, { font: F.head(64, 800), color: '#FFFFFF', align: 'center', alpha: easeOut(span(s.t, 0.8, 1.4)), shadow: 14 });
   const w = chip(ctx, '@decodeupscwithmounika', -999, -999, '#fff', '#fff', 36, 0); chip(ctx, '@decodeupscwithmounika', 960 - w / 2, 820, '#F5D300', '#1E1B4B', 36, easeOut(span(s.t, 1.1, 1.7))); };
