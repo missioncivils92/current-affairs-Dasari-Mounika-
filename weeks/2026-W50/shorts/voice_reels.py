@@ -111,6 +111,7 @@ def wc(s): return len(s.split())
 # 1. master script (romanised Telugu, numbers in words)
 pack = ['# Voice-Only Story Reels — 2026-W50 (Mon 7 – Sat 12 Dec 2026)', '',
  '**Owner request, Sun 13 Dec 2026:** "This week I want to give one voice over, this kind of videos." Reference reels: a case-story explainer (cream diagram that builds character by character) and a dark gold "constitutional battle" explainer (title card → document → big-number card → principle flowchart → closing question).', '',
+'**Use (decision 56):** these five story chains are the visual plan for the voice-only weekly (Parts 7, 1, 2, 3 and 5). Daily reels keep the camera-plus-voice format, so these are not recorded as separate reels.', '',
  '**Format for all five:** voice only, no camera. Each reel follows one story chain: title-card hook → story scene → the diagram builds node by node on its keyword → big-number card → static fact → red Prelims Trap → closing question for comments. Captions are keyword lines (2–6 words), not word-by-word (§6.2). There are no drawn faces of real people, only generic figures, places, documents and diagrams. English with Telugu key lines (decision 42).', '',
  '**Creative idea logged for the Monday review:** the "closing comment question": every reel ends on an open question whose answer we pin after 24 h, to test whether comments lift reach.', '']
 for r in R:

@@ -1,3 +1,5 @@
+> **Not needed this week (decision 56, 13 Dec 2026):** the W50 weekly is voice only. Record only `Voice-Over-Script-Dec-2nd-Week.pdf`.
+
 <div class="cover">
 <div class="brand">DECODE UPSC <span>with Mounika</span></div>
 <h1>December 2nd Week: Camera Lines Only</h1>
