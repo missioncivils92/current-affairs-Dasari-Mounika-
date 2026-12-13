@@ -778,20 +778,25 @@ const Q = [
 ];
 // ---------- thumbnail (render as a still from a one-row timeline; scale to 1280×720) ----------
 // three cleaner thumbnail designs (owner: "not good"); the photo is laid on the right by w50/thumb_face.py
+// owner (13 Dec): no photo on the thumbnail; the channel emblem is the hero on the right instead
+function heroLogo(ctx, cx = 1560, cy = 530, r = 350) {
+  const gl = ctx.createRadialGradient(cx, cy, r * 0.5, cx, cy, r * 1.45); gl.addColorStop(0, 'rgba(255,214,90,0.55)'); gl.addColorStop(1, 'rgba(255,214,90,0)'); ctx.fillStyle = gl; ctx.fillRect(0, 0, W, H);
+  exLogo(ctx, cx, cy, r);
+}
 function tbig(ctx, str, x, y, z, fill, o = {}) { ctx.save(); ctx.font = F.head(z, 800); ctx.lineJoin = 'round'; if (o.stroke) { ctx.lineWidth = o.sw || 16; ctx.strokeStyle = o.stroke; ctx.strokeText(str, x, y); }
   ctx.shadowColor = o.shadow || 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 6; ctx.fillStyle = fill; ctx.fillText(str, x, y); ctx.restore(); }
 SCENES.THUMBA = (ctx, s) => {           // A: deep purple, big yellow NIPAH, white line, red tag
   const g = ctx.createRadialGradient(1400, 500, 100, 1200, 540, 1300); g.addColorStop(0, '#B03CE0'); g.addColorStop(0.5, '#5B17A8'); g.addColorStop(1, '#1B0640'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
   tbig(ctx, 'NIPAH', 70, 330, 300, '#FFD60A', { stroke: '#1B0640', sw: 22 }); tbig(ctx, 'IN TELANGANA', 80, 500, 120, '#FFFFFF', { stroke: '#1B0640', sw: 14 });
   ctx.save(); rr(ctx, 80, 570, 760, 110, 20); ctx.fillStyle = '#E5484D'; ctx.fill(); ctx.restore(); text(ctx, '+ India–EU trade deal', 120, 645, { font: F.ui(56, 900), color: '#FFFFFF' });
-  exLogo(ctx, 175, 930, 115);
+  heroLogo(ctx);
 };
 SCENES.THUMBB = (ctx, s) => {           // B: yellow panel with a diagonal edge, black text; purple behind the photo
   const g = ctx.createLinearGradient(900, 0, W, H); g.addColorStop(0, '#7A1FC9'); g.addColorStop(1, '#E0307F'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
   ctx.fillStyle = '#FFD60A'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(1120, 0); ctx.lineTo(900, H); ctx.lineTo(0, H); ctx.closePath(); ctx.fill();
   tbig(ctx, 'NIPAH', 70, 300, 280, '#111111', { shadow: 'rgba(0,0,0,0)' }); tbig(ctx, '+ EU DEAL', 80, 500, 170, '#7A1FC9', { shadow: 'rgba(0,0,0,0)' });
   text(ctx, 'December 2nd Week · UPSC', 84, 610, { font: F.ui(52, 900), color: '#111111' });
-  exLogo(ctx, 175, 900, 125);
+  heroLogo(ctx);
 };
 SCENES.THUMBC = (ctx, s) => {           // C: navy and gold, two stacked story chips
   const g = ctx.createRadialGradient(1450, 520, 80, 1200, 540, 1300); g.addColorStop(0, '#24407A'); g.addColorStop(1, '#070E24'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
@@ -799,7 +804,7 @@ SCENES.THUMBC = (ctx, s) => {           // C: navy and gold, two stacked story c
   tbig(ctx, 'NIPAH', 80, 320, 280, '#FFE08A', { stroke: '#070E24', sw: 18 });
   tbig(ctx, 'EU DEAL', 80, 560, 220, '#FFFFFF', { stroke: '#070E24', sw: 16 });
   chip(ctx, 'DECEMBER 2nd WEEK', 86, 640, '#E9C46A', '#070E24', 48);
-  exLogo(ctx, 180, 900, 120);
+  heroLogo(ctx);
 };
 // thumbnail background for the presenter version: the owner's photo is laid on the right by w50/thumb_face.py
 SCENES.THUMBF = (ctx, s) => {
