@@ -763,6 +763,17 @@ const Q = [
  { n: 11, kind: 'single', stem: 'The Universal Declaration of Human Rights was adopted in which year?', items: ['(a) 1945', '(b) 1948', '(c) 1966', '(d) 1993'], opts: '', ans: '(b) 1948', ok: [0, 1, 0, 0], why: '1966: the two international covenants · 1993: India\'s Protection of Human Rights Act.' },
 ];
 // ---------- thumbnail (render as a still from a one-row timeline; scale to 1280×720) ----------
+// thumbnail background for the presenter version: the owner's photo is laid on the right by w50/thumb_face.py
+SCENES.THUMBF = (ctx, s) => {
+  const g = ctx.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#2A0A5E'); g.addColorStop(0.55, '#8B2BE2'); g.addColorStop(1, '#E0307F'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  ctx.save(); ctx.translate(1450, 520); ctx.globalAlpha = 0.18; for (let i = 0; i < 24; i++) { ctx.rotate(Math.PI / 12); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-60, -1400); ctx.lineTo(60, -1400); ctx.closePath(); ctx.fillStyle = i % 2 ? '#F5D300' : '#FFFFFF'; ctx.fill(); } ctx.restore();
+  const gl = ctx.createRadialGradient(1450, 520, 50, 1450, 520, 600); gl.addColorStop(0, 'rgba(255,214,10,0.45)'); gl.addColorStop(1, 'rgba(255,214,10,0)'); ctx.fillStyle = gl; ctx.fillRect(0, 0, W, H);
+  ctx.save(); ctx.font = F.head(230, 800); ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 8;
+  const tg = ctx.createLinearGradient(0, 110, 0, 320); tg.addColorStop(0, '#FFF6C2'); tg.addColorStop(0.6, '#F5D300'); tg.addColorStop(1, '#F59E0B'); ctx.fillStyle = tg; ctx.fillText('NIPAH', 70, 310); ctx.restore();
+  text(ctx, '+ EU DEAL', 80, 500, { font: F.head(160, 800), color: '#FFFFFF', shadow: 24 });
+  bat(ctx, 330, 690, 1.6, 0.1); pot(ctx, 560, 740, 1.5);
+  exLogo(ctx, 190, 900, 140);
+};
 SCENES.THUMB = (ctx, s) => {
   VIG[1](ctx, 9, s);
   const v = ctx.createLinearGradient(0, 0, W * 0.66, 0); v.addColorStop(0, 'rgba(42,10,94,0.95)'); v.addColorStop(1, 'rgba(42,10,94,0)'); ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
@@ -776,7 +787,7 @@ Q.forEach(m => { const id = 'S' + String(m.n).padStart(2, '0'); SCENES[id + '8']
 // channel handle bottom-left on every slide except the story drawings
 function brand(ctx) {
   const r = (typeof TL !== 'undefined' && typeof GT !== 'undefined') ? TL.rows.find(x => GT >= x.start && GT < x.end) : null;
-  if (r && ['S012', 'S024', 'S051', 'S081', 'THUMB'].includes(r.scene)) return;
+  if (r && ['S012', 'S024', 'S051', 'S081', 'THUMB', 'THUMBF'].includes(r.scene)) return;
   if (r && (['INTRO', 'OUTRO'].includes(r.scene) || /^S\d\d[89]$/.test(r.scene))) return;   // MCQ and answer screens: the box sits there
   exLogo(ctx, 84, H - 76, 54); text(ctx, '@decodeupscwithmounika', 150, H - 62, { font: F.ui(26, 800), color: '#FFFFFF', shadow: 8 });
 }
