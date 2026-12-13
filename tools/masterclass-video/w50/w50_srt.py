@@ -24,7 +24,8 @@ for r in tl['rows']:
     a = r['start'] + (r['wt'][0][1] if r['wt'] else 0) + 0.05; b = r['start'] + (r['wt'][-1][1] if r['wt'] else r['end'] - r['start']) + 0.5
     b = min(b, r['end'] - 0.05); L = sum(len(p) for p in ps); x = a
     for p in ps: d = (b - a) * len(p) / L; cues.append((x, x + d, p)); x += d
-def ts(t): h, rm = divmod(t, 3600); m, s = divmod(rm, 60); return f'{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s % 1) * 1000)) % 1000:03d}'
+INTRO = 3.5   # the logo intro clip is prepended to the final video (13 Dec), so every cue moves by its length
+def ts(t): t += INTRO; h, rm = divmod(t, 3600); m, s = divmod(rm, 60); return f'{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s % 1) * 1000)) % 1000:03d}'
 with open(sys.argv[2], 'w') as fo:
     for i, (a, b, p) in enumerate(cues, 1):
         if i < len(cues): b = min(b, cues[i][0] - 0.02)
