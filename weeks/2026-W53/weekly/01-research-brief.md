@@ -2,7 +2,7 @@
 
 Sunday release: **3 Jan 2027, 6:00 PM IST**. Format: **voice + camera** (owner, 31 Dec): camera takes for the opening, topic titles, bridges and closing ([FACE]/[SPLIT]/[CORNER], decision 41); the explanations are voice only over the slides. Colourful theme and emblem (decision 57). Thumbnail: the emblem, no photo (owner, Dec).
 
-**Status: PROPOSED RUNDOWN, awaiting owner approval.** The sweep covers Mon 28 – Thu 31 Dec. Fri 1 and Sat 2 Jan are added on Saturday morning (watch list at the end).
+**Status: REVISED RUNDOWN v2 (after the owner's "deep search more", 31 Dec), awaiting approval. Content style: story first, then facts, then the exam angle (decision 58).** The sweep covers Mon 28 – Thu 31 Dec. Fri 1 and Sat 2 Jan are added on Saturday morning (watch list at the end).
 
 ## Sweep
 Four parallel sweeps (national polity and economy; international; environment, science and defence; AP–TG and miscellaneous), followed by direct checks on the top stories. Primary sites (PIB, MEA, PRS, RBI, psc.ap.gov.in) were not reachable from this session, so the verification log below lists what still has to be checked against the primary document before recording.
@@ -59,3 +59,35 @@ W50 Part 2 says "India is contesting the EU's green rules at the World Trade Org
 India–Pakistan nuclear-list and prisoner-list exchange (1 Jan); December GST collections (1 Jan); IMD annual climate statement 2026; RBI Financial Stability Report; small-savings rates for Jan–Mar 2027; CGA fiscal data; whether the CME produced a geomagnetic storm; any Nipah end-of-outbreak notice; the Pinaka test confirmation.
 
 Sources (sweep): LiveLaw, Tribune, India TV (Delimitation Commission); ANI, Deccan Chronicle, Newsmeter (Telangana resolution); Deccan Herald, The Week/PTI (GST Bills); AIR, Hans India, Legal500 (Vayuyan Niyam); UN News, AIR (UNSC); Business Today, ThePrint (BRICS); AIR, DD India (Kimberley); Down To Earth (Ganga); Policy Edge (BBNJ); WTO DS639, GKToday (CBAM); DD India, Kashmir Observer (Drass); DD India (ISRO 2027); Chess.com, Gulf News (Pranav V); Telangana Today, Siasat, UNI, Deccan Chronicle (AP–TG).
+
+## Second, deeper sweep (31 Dec) and revised rundown v2
+
+The owner asked for a deeper search. A further sweep of about 100 searches covered courts, Parliament, appointments, reports, PIB Year-End Reviews, environment, defence, international, economy, AP–TG and days. New items found, all [VERIFY] against primary text:
+
+- **Delimitation: the Act is the Constitution (107th Amendment) Act 2026.** The bill was the 132nd (PIB backgrounder, 12 Dec). This is a ready trap: amendment *bills* and amendment *Acts* are numbered separately. The future Lok Sabha strength differs by source (824 vs 850) [VERIFY].
+- **Parliament's last week:** GI Amendment Bill 2026 (RS 29 Dec). It makes GI registration perpetual, with no 10-year renewal; adds s.23A (a GI cannot become generic); and lets the Centre recognise foreign GIs under an agreement, which links to the India–EU FTA. Also: the National Anti-Doping (Amendment) Bill (WADA Code 2027 from 1 Jan); the Motor Vehicles (Amendment) Bill (points system), sent to a Standing Committee; the Tobacco Board (Amendment) Bill (the Board sits at Guntur, AP, under Commerce). Winter Session: 7 sittings, 7 bills, about 141% (LS) and 119% (RS) productivity.
+- **RBI:** Trend and Progress of Banking 2025-26 (28 Dec): GNPA 1.5% (Sep 2026), a multi-decade low; fraud cases down 23,707 → 10,085 but value up to ₹48,379 cr. FSR Dec 2026 (30 Dec): GNPA baseline 1.6% to Mar 2028; stress tests become annual (June FSR only). #RBI-ESI.
+- **The world on 1 Jan:** Catherine Pollard (Guyana) is Caretaker UN Secretary-General, 1 Jan–28 Feb 2027, the first woman to lead the UN (UN News); Art 97. UNIFIL's mandate ends 31 Dec (Res 2844; withdrawal by 31 Dec 2027; Indian battalion about 900, single source). Lithuania holds the EU Council presidency; 2027 is the UN Year of Sustainable and Resilient Tourism.
+- **Climate:** Copernicus reports November 2026 as the first month above 2 °C over pre-industrial levels. One month is not a breach of the Paris goal (20-year average). The annual verdicts are due about 5–10 Jan.
+- **Defence:** the Pinaka advanced LRGR test on 29 Dec now has two more reports (SSBCrack, Defence Watch) besides the cited PIB release. It moves from held to a Glimpse [VERIFY on PIB]. DRDO Foundation Day, 1 Jan (est. 1958).
+- **AP–TG:** 7th National Water Awards (28 Dec; **AP first in Jal Sanchay Jan Bhagidari**; HMWSSB recognised); AP toor dal at ₹100/kg through ration shops (30 Dec); AP cabinet (24 Dec): AP Rare Earth Development Corporation, Anakapalli data centres; SC contempt warning in *Prajwala v. UoI* (Prajwala is a Hyderabad NGO; Art 23).
+- **Appointments:** Sunil Kumar Singh, CBDT Chairman from 1 Jan (CBDT is statutory, Central Boards of Revenue Act 1963).
+- **Year 2026 in review:** a 25-item list with sources is held for a separate "Top 100 Current Affairs 2026" video (see `docs/research/2026-12-reaching-maximum-aspirants.md`).
+- **Still not usable:** SMBC–YES Bank 62% (unconfirmed); Godavari Pushkaralu 2027 dates (conflicting, no GO); INO closure (single digest); Hasina at the border (sensitive, unverified).
+
+### Rundown v2 (≈ 29 min)
+
+| Part | Topic | Tier |
+|---|---|---|
+| 1 | Delimitation Commission + Telangana Assembly resolution (107th Amendment Act; Art 82/170/329; APRA s.26) | Deep Dive (lead) |
+| 2 | Parliament's last week: GST Bills (no arrest, ₹5 cr), GI Amendment (perpetual GI), Anti-Doping, MV Bill to committee, Tobacco Board (Guntur) | Focus + Glimpses |
+| 3 | RBI's two report cards: Trend and Progress + FSR | Focus |
+| 4 | New rules from 1 Jan: Vayuyan Niyam, e-commerce dark patterns, SIM binding, KCC revamp, bank SMS alerts | Glimpses |
+| 5 | The world changes chairs: UNSC, caretaker UN SG (first woman), UNIFIL ends, BRICS to China, Kimberley to Ghana, India–Pak nuclear lists | Glimpses |
+| 6 | Ganga treaty: the first lean season without a treaty | Update (Deep) |
+| 7 | Update Desk: BBNJ binds India 3 Jan; Nipah; EU FTA + CBAM correction; SHANTI Act in force | Updates |
+| 8 | Winter and climate: Drass avalanches (Zoji La), cold wave, western disturbance, Copernicus 2 °C month | Focus |
+| 9 | Science and defence: ISRO's 14 launches, Gaganyaan G1, Pinaka LRGR, CME and Aditya-L1, cloud seeding, new species | Glimpses |
+| 10 | AP–TG Desk: Telangana bills (SC/ST commissions, fire services), drought and VB-G RAM G, NTR Bharosa direct credit, National Water Awards (AP first), toor dal ₹100, AP Rare Earth Corporation, Polavaram, Prajwala | AP–TG Desk |
+| 11 | Persons and firsts: Pranav V, Pavan Kapoor, CBDT chair, DRDO Day, Census phase II | Glimpses |
+| 12 | Trap Vault | |
