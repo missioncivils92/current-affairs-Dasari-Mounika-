@@ -91,3 +91,13 @@ The owner asked for a deeper search. A further sweep of about 100 searches cover
 | 10 | AP–TG Desk: Telangana bills (SC/ST commissions, fire services), drought and VB-G RAM G, NTR Bharosa direct credit, National Water Awards (AP first), toor dal ₹100, AP Rare Earth Corporation, Polavaram, Prajwala | AP–TG Desk |
 | 11 | Persons and firsts: Pranav V, Pavan Kapoor, CBDT chair, DRDO Day, Census phase II | Glimpses |
 | 12 | Trap Vault | |
+
+## Recording files (31 Dec)
+`voice-over-script.md` (12 parts, about 3,580 words, about 26.5 min of voice) and `camera-lines.md` (16 takes, about 3 min), with their PDFs built by `make_pdfs.sh`. Projected runtime is about 30 min with the question holds. To stay at 30 min or less, these were cut: cloud seeding, CBDT chair, the Ganga Mains Lens, the Motor Vehicles bill and the avalanche-warning agency.
+
+**Checks made before scripting (31 Dec):**
+- The 107th Amendment Act name is confirmed: PIB backgrounder, PRS, Deccan Herald.
+- The GI Amendment Bill was **introduced** in the Rajya Sabha on 28 Dec (PTI). Its passage is not confirmed, so the script says "introduced".
+- RBI fraud figures differ between outlets (10,085 or 10,114 cases; ₹48,021 or ₹48,379 crore), so the script uses rounded figures ("about 10,000", "about 48,000 crore").
+- Catherine Pollard is confirmed as caretaker Secretary-General: UN General Assembly, 23 Dec.
+- The Pinaka LRGR test of 29 Dec is now carried by a cited PIB release plus two defence outlets. The script attributes it ("DRDO reported").
