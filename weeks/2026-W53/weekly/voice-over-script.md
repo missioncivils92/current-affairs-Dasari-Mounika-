@@ -234,7 +234,7 @@ Pranav V won the FIDE World Rapid Chess Championship in Istanbul on December 28t
 
 Pavan Kapoor, a 1990-batch officer of the Indian Foreign Service and until now a Deputy National Security Adviser, took charge as Foreign Secretary on December 30th. The Foreign Secretary is the senior-most civil servant in the External Affairs Ministry, an executive post, not a constitutional one.
 
-January 1st is also DRDO's Foundation Day; DRDO was formed in 1958. And the population count of Census 2027 begins later this month, with house-to-house enumeration from January 25th; the reference date for the count is March 1st, 2027.
+January 1st is also DRDO's Foundation Day; DRDO was formed in 1958. And the population count of Census 2027 begins in the coming weeks; the reference date for the count is March 1st, 2027.
 
 Prelims trap: Pranav is not the first Indian world rapid champion. Anand won it before him, and Koneru Humpy has won the women's world rapid title.
 
