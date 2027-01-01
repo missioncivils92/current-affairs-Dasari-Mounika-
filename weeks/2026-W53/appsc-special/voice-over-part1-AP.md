@@ -111,9 +111,9 @@ The answer is C, the Andhra Pradesh Reorganisation Act, 2014.
 
 ### Section 6 · Cyclones and drought
 
-On October 28th, 2026, a very severe cyclone named Arnab crossed the coast near Kakinada. About 1 lakh people had been moved to safety before it arrived.
+On October 28th, 2026, a very severe cyclone named Arnab crossed the Godavari delta coast. About 1 lakh people had been moved to safety before it arrived.
 
-Cyclone Arnab made landfall near Kakinada, just south of Yanam. Its name was given by Bangladesh. Less than a month later, on November 20th, Cyclone Akvan crossed close to Gopalpur in Odisha, with red alerts in Srikakulam and Vizianagaram. Akvan was a name given by Iran.
+Cyclone Arnab made landfall on the Godavari delta coast, near Kakinada and Yanam. Its name was given by Bangladesh. Less than a month later, on November 20th, Cyclone Akvan crossed close to Gopalpur in Odisha, with red alerts in Srikakulam and Vizianagaram. Akvan was a name given by Iran.
 
 Write this down: cyclone names are used in a fixed order from a list of 169 names made by 13 countries in 2020, and the regional centre at New Delhi, run by the IMD, assigns them. The country that is hit does not choose the name.
 
