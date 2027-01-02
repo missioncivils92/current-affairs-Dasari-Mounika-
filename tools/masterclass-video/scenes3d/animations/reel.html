@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;overflow:hidden;font-family:Inter,sans-serif}
+#bg{position:absolute;inset:0}canvas{position:absolute;inset:0}
+.lab{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font:800 32px Inter;color:#1B2A4A;background:#fff;padding:9px 20px;border-radius:14px;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.lab small{display:block;font:600 21px Inter;color:#5d6470;margin-top:2px}
+.lab.gold{background:#F5C542}.lab.teal{background:#2BB3A3;color:#fff}.lab.teal small{color:#e6fffb}.lab.red{background:#E63946;color:#fff}.lab.red small{color:#ffe3e5}.lab.big{font-size:42px}.lab.navy{background:#1B2A4A;color:#fff}.lab.navy small{color:#c9d3e6}
+#top{position:absolute;left:0;right:0;top:50px;text-align:center}
+.kick{color:#1B2A4A;opacity:.75;font:700 26px Inter;letter-spacing:5px;text-transform:uppercase}
+.title{color:#1B2A4A;font:900 76px 'Inter Display',Inter;letter-spacing:-1px}.title span{color:#F5C542;background:#1B2A4A;padding:0 18px;border-radius:14px}
+#ctr{position:absolute;left:50%;transform:translateX(-50%);top:192px;font:900 50px 'Inter Display';color:#fff;text-shadow:0 6px 0 rgba(27,42,74,.35)}
+.key{position:absolute;left:50%;transform:translateX(-50%);bottom:64px;background:#1B2A4A;color:#fff;font:700 38px Inter;padding:14px 34px;border-radius:16px;white-space:nowrap}
+.key span{color:#F5C542}.key b{color:#FF6B6B}
+#brand{position:absolute;left:40px;top:36px;color:#1B2A4A;font:800 28px Inter;letter-spacing:2px}#brand span{color:#E63946}
+#logo{position:absolute;right:40px;top:30px;width:96px;height:96px;border-radius:50%;background:url(../../brand/decode-upsc-logo.png) center/cover;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+#sec{position:absolute;left:40px;top:76px;color:#1B2A4A;opacity:.6;font:600 22px Inter}
+</style></head><body><div id="bg"></div><div id="labs"></div><div id="top"></div><div id="ctr"></div><div id="keyw"></div><div id="brand">DECODE <span>UPSC</span></div><div id="sec"></div><div id="logo"></div>
+<script type="importmap">{"imports":{"three":"../../node_modules/three/build/three.module.js","three/addons/":"../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three';import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+const Q=new URLSearchParams(location.search);const V=Q.get('v')=='1';const W=V?1080:1920,H=V?1920:1080;
+const R=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setClearColor(0,0);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.1;R.outputColorSpace=T.SRGBColorSpace;document.body.insertBefore(R.domElement,document.getElementById('labs'));
+// ---------- kit
+const K={T};
+K.clay=c=>new T.MeshStandardMaterial({color:c,roughness:.55});
+K.shiny=c=>new T.MeshStandardMaterial({color:c,roughness:.25,metalness:.6,emissive:c,emissiveIntensity:.15});
+K.glass=(c=0xffffff,o=.25)=>new T.MeshPhysicalMaterial({color:c,roughness:.05,transmission:.6,transparent:true,opacity:o,thickness:.5});
+K.glow=c=>new T.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:1.2});
+K.mk=(g,m,p,par,r)=>{const x=new T.Mesh(g,m);x.castShadow=x.receiveShadow=true;if(p)x.position.set(...p);if(r)x.rotation.set(...r);par.add(x);return x};
+K.rb=(w,h,d,r=.15)=>new RoundedBoxGeometry(w,h,d,4,Math.min(r,w/2-.001,h/2-.001,d/2-.001));
+K.grp=(par,p=[0,0,0])=>{const g=new T.Group();g.position.set(...p);par.add(g);return g};
+K.cl=x=>Math.max(0,Math.min(1,x));K.oe=x=>1-Math.pow(1-x,3);K.io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;K.eb=x=>{x=K.cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+K.pop=(o,L,t0,d=.45)=>{const e=K.eb((L-t0)/d);o.visible=L>=t0;o.scale.setScalar(Math.max(.0001,e));return e};
+K.V=(x,y,z)=>new T.Vector3(x,y,z);
+K.tex=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t};
+K.face=(w,h,d,col,tex)=>{const m=K.clay(col);return new T.Mesh(K.rb(w,h,d,.04),[m,m,m,m,new T.MeshStandardMaterial({map:tex,roughness:.5}),m])};
+K.textTex=(txt,{bg='#2BB3A3',fg='#fff',w=256,h=128,font=52}={})=>K.tex(w,h,(g)=>{g.fillStyle=bg;g.fillRect(0,0,w,h);g.fillStyle=fg;g.font=`800 ${font}px Inter`;g.textAlign='center';g.textBaseline='middle';g.fillText(txt,w/2,h/2+3)});
+K.building=(par,p,col,roof,h=2.4,w=2.4)=>{const g=K.grp(par,p);K.mk(K.rb(w,h,w*.8,.15),K.clay(col),[0,h/2,0],g);K.mk(new T.ConeGeometry(w*.8,1,4),K.clay(roof),[0,h+.5,0],g,[0,Math.PI/4,0]);for(let i=0;i<4;i++)K.mk(new T.CylinderGeometry(.12,.12,h*.7,12),K.clay(0xffffff),[-w*.33+i*w*.22,h*.35+.05,w*.41],g);return g};
+K.coin=(par,col)=>{const g=K.grp(par);K.mk(new T.CylinderGeometry(.9,.9,.28,40),K.shiny(col),[0,0,0],g);K.mk(new T.TorusGeometry(.75,.05,8,40),K.shiny(0xffffff),[0,.15,0],g,[Math.PI/2,0,0]);return g};
+K.tree=(par,p,s=1,col=0x52b788)=>{const g=K.grp(par,p);g.scale.setScalar(s);K.mk(new T.CylinderGeometry(.12,.16,.9,8),K.clay(0x8b5e3c),[0,.45,0],g);K.mk(new T.SphereGeometry(.55,16,12),K.clay(col),[0,1.2,0],g);return g};
+K.ground=(par,col=0xbde0a8,w=30,d=16)=>K.mk(K.rb(w,.6,d,.3),K.clay(col),[0,-.3,0],par);
+K.tank=(par,p,r=1,h=3,liq=0x2b6cb0,glassCol=0xffffff)=>{const g=K.grp(par,p);const l=K.mk(new T.CylinderGeometry(r*.92,r*.92,1,40),K.clay(liq),[0,0,0],g);K.mk(new T.CylinderGeometry(r,r,h,40,1,true),K.glass(glassCol,.3),[0,h/2,0],g);K.mk(new T.CylinderGeometry(r*1.05,r*1.05,.15,40),K.clay(0xffffff),[0,.07,0],g);
+ g.userData.set=f=>{f=Math.max(.001,f);l.scale.y=f*h*.95;l.position.y=f*h*.95/2+.1};g.userData.set(0);g.userData.liq=l;return g};
+K.bar=(par,p,w,d,col)=>{const g=K.grp(par,p);const b=K.mk(K.rb(w,1,d,.12),K.clay(col),[0,.5,0],g);g.userData.set=h=>{h=Math.max(.001,h);b.scale.y=h;b.position.y=h/2};return g};
+K.starGeo=()=>{const s=new T.Shape();for(let i=0;i<10;i++){const r=i%2?.45:1,a=i/10*Math.PI*2+Math.PI/2;i?s.lineTo(Math.cos(a)*r,Math.sin(a)*r):s.moveTo(Math.cos(a)*r,Math.sin(a)*r)}const g=new T.ExtrudeGeometry(s,{depth:.3,bevelEnabled:true,bevelThickness:.12,bevelSize:.1,bevelSegments:4});g.center();return g};
+K.burst=(par,n=24,cols=[0xF5C542,0xffffff,0xff8fab])=>{const ps=[];for(let i=0;i<n;i++){const p=K.mk(new T.SphereGeometry(.12,8,6),K.clay(cols[i%cols.length]),[0,0,0],par);p.visible=false;p.userData.v=new T.Vector3().randomDirection().multiplyScalar(2+Math.random()*2);ps.push(p)}
+ return (L,t0,at)=>ps.forEach(p=>{const bt=L-t0;p.visible=bt>0&&bt<1.2;if(p.visible){p.position.copy(at).addScaledVector(p.userData.v,K.oe(bt/1.2));p.scale.setScalar(1-bt/1.2)}})};
+K.stage=()=>{const S=new T.Scene();S.add(new T.HemisphereLight(0xffffff,0xb0a0c0,1.5));const d=new T.DirectionalLight(0xffffff,2.2);d.position.set(-6,12,8);d.castShadow=true;d.shadow.mapSize.set(2048,2048);Object.assign(d.shadow.camera,{left:-18,right:18,top:18,bottom:-18});d.shadow.radius=6;S.add(d);
+ const sh=new T.Mesh(new T.PlaneGeometry(90,90),new T.ShadowMaterial({opacity:.18}));sh.rotation.x=-Math.PI/2;sh.receiveShadow=true;S.add(sh);return S};
+K.inr=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+K.BG={blue:'linear-gradient(160deg,#9bd7ff,#c8b6ff)',mint:'linear-gradient(160deg,#b9fbc0,#72ddf7)',peach:'linear-gradient(160deg,#ffd6a5,#ffadad)',lemon:'linear-gradient(160deg,#fdffb6,#caffbf)',lilac:'linear-gradient(160deg,#e0c3fc,#8ec5fc)',sky:'linear-gradient(160deg,#a1c4fd,#c2e9fb)',sand:'linear-gradient(160deg,#fbe7c6,#f6bd60)',rose:'linear-gradient(160deg,#fbc2eb,#a6c1ee)',sea:'linear-gradient(160deg,#89f7fe,#66a6ff)',storm:'linear-gradient(160deg,#cfd9df,#8e9eab)'};
+// ---------- engine
+const cam=new T.PerspectiveCamera(V?58:36,W/H,.1,300);
+const bgEl=document.getElementById('bg'),labs=document.getElementById('labs'),top=document.getElementById('top'),ctr=document.getElementById('ctr'),keyw=document.getElementById('keyw'),secEl=document.getElementById('sec');
+const proj=v=>{cam.updateMatrixWorld();const p=v.clone().project(cam);return [(p.x+1)/2*W,(1-p.y)/2*H]};
+const mod=await import('./moments-'+(Q.get('m')||'p1')+'.js');const MS=mod.default(K);
+let acc=0;for(const m of MS){m.a=acc;acc+=m.dur;m.b=acc;m.S=K.stage();m.up=m.build(m.S)}window.TOTAL=acc;window.MOMENTS=MS.map(m=>({id:m.id,a:m.a,dur:m.dur}));
+window.frame=t=>{const m=MS.find(x=>t>=x.a&&t<x.b)||MS[MS.length-1];const L=t-m.a,fade=Math.min(K.cl(L/.3),K.cl((m.b-t)/.3));
+ bgEl.style.background=K.BG[m.bg]||m.bg;top.innerHTML=`<div style="opacity:${fade};transform:translateY(${(1-K.oe(K.cl(L/.5)))*-30}px)"><div class="kick">${m.kick}</div><div class="title">${m.title}</div></div>`;secEl.textContent=m.sec||'';
+ R.domElement.style.opacity=fade;const [cp,cl]=m.cam||[[0,7.5,19],[0,2.2,0]];const u=L/m.dur;cam.position.set(cp[0]+Math.sin(u*1.2-.6)*2.2,cp[1]+(V?2:0),cp[2]*(V?1.35:1)-u*1.2);cam.lookAt(...cl);cam.updateMatrixWorld();
+ let h='',c='',k='';const api={lab:(v,html,cls='',op=1)=>{if(op<=0)return;const [x,y]=proj(v);h+=`<div class="lab ${cls}" style="left:${x}px;top:${y}px;opacity:${op}">${html}</div>`},ctr:s=>c=`<span style="opacity:${K.cl(L/.4)}">${s}</span>`,key:(s,t0)=>{if(L>=t0)k=`<div class="key" style="opacity:${Math.min(K.cl((L-t0)/.3),fade)}">${s}</div>`},t};
+ m.up(L,api);R.render(m.S,cam);labs.innerHTML=h;ctr.innerHTML=c;keyw.innerHTML=k;};
+window.ready=true;
+</script></body></html>

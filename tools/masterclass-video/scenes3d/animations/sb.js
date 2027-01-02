@@ -1,0 +1,4 @@
+const { chromium } = require('playwright');(async()=>{const [,,m,out,frac]=process.argv;const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--allow-file-access-from-files']});
+const p=await b.newPage({viewport:{width:1920,height:1080}});p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',x=>{if(x.type()=='error')console.log('CON',x.text())});
+await p.goto('file://'+process.cwd()+'/reel.html?m='+m);await p.waitForFunction('window.ready',null,{timeout:60000});const ms=await p.evaluate(()=>window.MOMENTS);
+for(let i=0;i<ms.length;i++){await p.evaluate(t=>window.frame(t),ms[i].a+ms[i].dur*(+frac||.85));await p.screenshot({path:`${out}-${String(i+1).padStart(2,'0')}.png`})}console.log(ms.length,'moments',ms.reduce((s,x)=>s+x.dur,0),'s');await b.close()})()
