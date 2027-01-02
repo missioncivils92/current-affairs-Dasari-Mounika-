@@ -13,7 +13,7 @@ return [
  const st=[];for(let i=0;i<28;i++){const r=Math.floor(i/7),c=i%7;st.push(mk(rb(.8,.3,.8,.1),clay(0xdddddd),[1.5+c*.95,.15,(r-1.5)*.95],S))}
  const court=K.building(S,[-2,0,4],0xffffff,0xcccccc,1.4,1.8);const bar=mk(rb(2.6,.25,.25,.1),clay(0xE63946),[-2,1,5.3],S,[0,0,.6]);
  return (L,api)=>{const f=cl((L-1)/.6);b.rotation.x=f*Math.PI;a.rotation.x=(f-1)*Math.PI;b.visible=f<.5;a.visible=f>=.5;let k=0;st.forEach((s,i)=>{const on=L>2.4+i*.08&&i<14;s.material=on?(s.userData.g||(s.userData.g=clay(0x2BB3A3))):s.material;if(on)k++});
-  pop(court,L,5);pop(bar,L,5.6);api.ctr(L>2.4?`${k} / 28 states ratified`:'');api.lab(V(4.35,1,2.2),'Half the states must ratify','teal',cl((L-3.6)/.3));api.lab(V(-5.6,.6,4.4),'Article 329<small>courts cannot question delimitation</small>','red',cl((L-5.8)/.3));
+  pop(court,L,5);pop(bar,L,5.6);api.ctr(L>2.4?'Needs at least 14 of 28 states':'');api.lab(V(4.35,1,2.2),'Half the states must ratify','teal',cl((L-3.6)/.3));api.lab(V(-5.6,.6,4.4),'Article 329<small>courts cannot question delimitation</small>','red',cl((L-5.8)/.3));
   api.key('<b>Trap:</b> Bill number ≠ Act number',7)}}},
 // 3 AP TG seats
 {id:'ap-tg',sec:'Section 1 · Telugu States Lens',dur:8,bg:'mint',kick:'APRA 2014, Section 26 · subject to Article 170',title:'ASSEMBLY SEATS <span>GROW</span>',cam:[[0,6.5,17],[0,2.4,0]],build(S){
